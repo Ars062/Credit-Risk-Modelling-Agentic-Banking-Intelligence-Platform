@@ -1,0 +1,17 @@
+# Project runtime dependencies for the modelling phases (Phase 3).
+# Versions below are the ACTUAL versions of the active project environment
+# (project .venv on Python 3.14.4) that produced the Phase 3 results.
+# Python: 3.14.4 (record separately; see docs/PHASE_3_CORRECTION_REPORT.md)
+#
+# Core modelling / data stack:
+pandas==3.0.3
+numpy==2.3.5
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
+#
+# Optional — only needed to re-ingest the raw .xls/.xlsx sources in Phase 1/2.
+# NOT installed in, and NOT required by, the Phase 3 modelling environment.
+# Uncomment only if rerunning raw-data preprocessing:
+# xlrd==2.0.2
+# openpyxl>=3.1.0

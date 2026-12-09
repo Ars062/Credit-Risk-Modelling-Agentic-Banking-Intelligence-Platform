@@ -1,0 +1,122 @@
+==============================================================================
+PHASE 5.2 - FINAL HELD-OUT TEST EVALUATION (ONE-TIME)
+==============================================================================
+Timestamp (UTC): 2026-12-08T23:24:47.302640+00:00
+Project root   : /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking
+Mode           : single scoring of the held-out test partition; predict_proba only; NO fit/refit/tuning/calibration/threshold search.
+
+------------------------------------------------------------------------------
+1. PRE-EVALUATION CHECKS
+------------------------------------------------------------------------------
+  [PASS] Transfer verification report exists & reports PASS  :: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase5_2_test_transfer_verification.txt (8074 chars)
+  [PASS] Test CSV SHA-256 == expected  :: 8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3
+  [PASS] Test CSV size (bytes) > 0  :: 1105879 bytes
+  [PASS] Model artifact SHA-256 == frozen hash  :: 1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6
+  [PASS] Model artifact MD5 == frozen hash (verification report)  :: 4c856f3a339398b66219f2afc007fab7
+  [PASS] Model artifact size == frozen size  :: 124126 bytes
+  [PASS] train.csv MD5 unchanged  :: 3afc4ca2f92380edc3c67bc7bcb9bcc0
+  [PASS] validation.csv MD5 unchanged  :: 95546464692ed8a52ef7e0020e2db24d
+  [PASS] feature_lists.json MD5 unchanged  :: 83529c2595ad34b08a5c5530b00a17fa
+  [PASS] Test shape == 4,511 x 54  :: (4511, 54)
+  [PASS] Test TARGET=1 count == 998  :: 998
+  [PASS] Test TARGET=0 count == 3,513  :: 3513
+  [PASS] Test target values == {0,1}  :: [0, 1]
+  [PASS] Test unique group_hash == 4,492  :: 4492
+  [PASS] Test missing cells == 0  :: 0
+  [PASS] Test unique ID == 4,511  :: 4511
+  [PASS] Column order identical across train/val/test
+  [PASS] Required contract columns present (ID/TARGET/group_hash)
+  [PASS] Feature contract: 42 num + 9 cat + 3 meta  :: 42/9/3
+  [PASS] Zero group_hash overlap test vs train  :: 0
+  [PASS] Zero group_hash overlap test vs validation  :: 0
+  Environment: {"python": "3.14.4", "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43", "numpy": "2.3.5", "pandas": "3.0.3", "scikit-learn": "1.9.0", "scipy": "1.18.0", "joblib": "1.5.3", "matplotlib": "3.11.0"}
+  Random seed: 42 (numpy default_rng; 1,000 group-bootstrap replicates)
+  Evaluation script SHA-256: 32a66ba44fef2e3016a8d2b1555feaa1345a6b5fc8244a67c16a5a7ba6f89083
+  Script path: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/scripts/phase5_2_final_test_evaluation.py
+
+ALL PRE-EVALUATION CHECKS PASSED -> proceeding to one-time scoring.
+
+------------------------------------------------------------------------------
+2. FROZEN MODEL (load-only)
+------------------------------------------------------------------------------
+  Pipeline type : Pipeline
+  Steps         : ['prep', 'clf']
+  Preprocessors : ['num', 'cat']
+  Classifier    : HistGradientBoostingClassifier
+  Classifier params: {"categorical_features": "from_dtype", "class_weight": null, "early_stopping": "auto", "interaction_cst": null, "l2_regularization": 0.1, "learning_rate": 0.05, "loss": "log_loss", "max_bins": 255, "max_depth": 12, "max_features": 1.0, "max_iter": 350, "max_leaf_nodes": 15, "min_samples_leaf": 30, "monotonic_cst": null, "n_iter_no_change": 10, "random_state": 42, "scoring": "loss", "tol": 1e-07, "validation_fraction": 0.1, "verbose": 0, "warm_start": false}
+  classes_      : [np.int64(0), np.int64(1)]
+
+------------------------------------------------------------------------------
+3. HELD-OUT TEST SCORING (single pass)
+------------------------------------------------------------------------------
+  Scored rows   : 4511
+  proba finite  : True
+  proba range   : [0.018272, 0.804307]
+  Warnings during scoring: 0
+
+------------------------------------------------------------------------------
+4. METRICS (threshold = 0.29)
+------------------------------------------------------------------------------
+  Average Precision (PR-AUC) : 0.585616   <-- PRIMARY
+  ROC-AUC                    : 0.795028
+  Brier score                : 0.130864
+  ECE (10 equal-width bins)  : 0.014109
+  Precision @0.29            : 0.553907
+  Recall @0.29               : 0.561122
+  F1 @0.29                   : 0.557491
+  Accuracy @0.29             : 0.802926
+  Confusion: TN=3062 FP=451 FN=438 TP=560
+  Classification report:
+                     precision    recall  f1-score   support
+    
+    non-default (0)       0.87      0.87      0.87      3513
+        default (1)       0.55      0.56      0.56       998
+    
+           accuracy                           0.80      4511
+          macro avg       0.71      0.72      0.72      4511
+       weighted avg       0.80      0.80      0.80      4511
+
+------------------------------------------------------------------------------
+5. GROUP-AWARE BOOTSTRAP (groups resampled; all rows of a group kept)
+------------------------------------------------------------------------------
+  Groups: 4492 | rows: 4511 | replicates: 1000 | seed: 42
+  PR-AUC 95% CI : [0.550668, 0.617865] (n_valid=1000, invalid=0)
+  ROC-AUC 95% CI: [0.777574, 0.811088] (n_valid=1000, invalid=0)
+  Brier 95% CI  : [0.124583, 0.136941] (n_valid=1000, invalid=0)
+
+------------------------------------------------------------------------------
+6. PERSISTING EVIDENCE
+------------------------------------------------------------------------------
+  Wrote /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase5_2_test_predictions.csv (211245 bytes, 4511 rows)
+  Reproducibility from persisted predictions: AP|d|=0.00e+00 ROC|d|=0.00e+00 Brier|d|=0.00e+00 CM_equal=True class==(p>=0.29)=True -> PASS
+  Wrote /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase5_2_test_metrics.json
+  Wrote /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase5_2_test_metrics.csv
+  Wrote /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase5_2_group_bootstrap_ci.json
+
+------------------------------------------------------------------------------
+7. PLOTS
+------------------------------------------------------------------------------
+  Wrote phase5_2_confusion_matrix.png
+  Wrote phase5_2_roc_curve.png
+  Wrote phase5_2_precision_recall_curve.png
+  Wrote phase5_2_calibration_curve.png
+
+------------------------------------------------------------------------------
+8. POST-EVALUATION AUDIT
+------------------------------------------------------------------------------
+  [PASS] model_sha256_unchanged
+  [PASS] test_sha256_unchanged
+  [PASS] train_md5_unchanged
+  [PASS] validation_md5_unchanged
+  [PASS] features_md5_unchanged
+  [PASS] reproducible_from_predictions
+
+==============================================================================
+PHASE 5.2 FINAL TEST EVALUATION COMPLETE
+  PR-AUC           : 0.585616  95% CI [0.5507, 0.6179]
+  ROC-AUC          : 0.795028  95% CI [0.7776, 0.8111]
+  Brier            : 0.130864  95% CI [0.1246, 0.1369]
+  ECE (10 bins)    : 0.014109
+  @0.29 P/R/F1     : 0.5539 / 0.5611 / 0.5575
+  Confusion        : TN=3062 FP=451 FN=438 TP=560
+==============================================================================

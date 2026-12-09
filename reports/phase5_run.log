@@ -1,0 +1,47 @@
+==============================================================================
+PHASE 5 - Validation evaluation (pre-test gate)
+==============================================================================
+Test partition present in workspace: False (must be False; never read)
+Validation: rows=4500 features=51 (42 num + 9 cat) positives=996 negatives=3504 rate=0.2213 unique_groups=4492
+Group overlap train<->validation: 0 (must be 0)
+Preprocessing: each saved Pipeline applies its own train-fitted StandardScaler + OneHotEncoder(handle_unknown='ignore').
+
+==============================================================================
+CANDIDATE: HistGradientBoosting (unweighted)  (hist_gb_unweighted)
+==============================================================================
+  @0.50: ROC=0.7806 PR-AUC=0.5446 P=0.6412 R=0.3785 F1=0.4760 Brier=0.1358
+  confusion@0.50: TP=377 FP=211 TN=3293 FN=619 | ECE=0.0103 | pred_time=0.030s
+  95% bootstrap CI (1000): PR-AUC [0.5127, 0.5762]  ROC-AUC [0.7637, 0.7967]
+  vs Phase 3 val (hist_gb_None): dPR=-0.0036 dROC=+0.0020 dF1=+0.0042 dBrier=-0.0003
+  vs Phase 4 CV: dPR=-0.0142 dROC=-0.0039 dBrier=+0.0018
+  best-F1 threshold=0.29 (F1=0.5469 P=0.5407 R=0.5532)
+
+==============================================================================
+CANDIDATE: HistGradientBoosting (balanced)  (hist_gb_balanced)
+==============================================================================
+  @0.50: ROC=0.7798 PR-AUC=0.5483 P=0.4493 R=0.6496 F1=0.5312 Brier=0.1800
+  confusion@0.50: TP=647 FP=793 TN=2711 FN=349 | ECE=0.1988 | pred_time=0.014s
+  95% bootstrap CI (1000): PR-AUC [0.5154, 0.5808]  ROC-AUC [0.7621, 0.7958]
+  vs Phase 3 val (hist_gb_balanced): dPR=+0.0065 dROC=+0.0003 dF1=-0.0047 dBrier=-0.0010
+  vs Phase 4 CV: dPR=-0.0084 dROC=-0.0032 dBrier=+0.0028
+  best-F1 threshold=0.56 (F1=0.5494 P=0.5108 R=0.5944)
+
+==============================================================================
+CANDIDATE: RandomForest (unweighted)  (random_forest_unweighted)
+==============================================================================
+  @0.50: ROC=0.7768 PR-AUC=0.5442 P=0.6505 R=0.3645 F1=0.4672 Brier=0.1361
+  confusion@0.50: TP=363 FP=195 TN=3309 FN=633 | ECE=0.0107 | pred_time=0.081s
+  95% bootstrap CI (1000): PR-AUC [0.5108, 0.5768]  ROC-AUC [0.7590, 0.7930]
+  vs Phase 3 val (random_forest_None): dPR=+0.0175 dROC=+0.0123 dF1=-0.0061 dBrier=-0.0032
+  vs Phase 4 CV: dPR=-0.0169 dROC=-0.0079 dBrier=+0.0023
+  best-F1 threshold=0.33 (F1=0.5439 P=0.5677 R=0.5221)
+
+==============================================================================
+HEAD-TO-HEAD (validation, threshold-free)
+==============================================================================
+  1. HistGradientBoosting (balanced)        PR-AUC=0.5483 ROC=0.7798 Brier=0.1800 F1@0.5=0.5312
+  2. HistGradientBoosting (unweighted)      PR-AUC=0.5446 ROC=0.7806 Brier=0.1358 F1@0.5=0.4760
+  3. RandomForest (unweighted)              PR-AUC=0.5442 ROC=0.7768 Brier=0.1361 F1@0.5=0.4672
+
+Wrote phase5_validation_metrics.csv/.json, phase5_threshold_analysis.csv, 5 PNGs. Total wall time: 8.22s
+Test partition never read. No tuning performed.

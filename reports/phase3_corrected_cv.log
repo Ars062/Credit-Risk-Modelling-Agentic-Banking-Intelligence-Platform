@@ -1,0 +1,87 @@
+Features: 51 raw/derived (42 numerical + 9 categorical)
+Train rows: 20989 | positive rate: 0.2212 | unique groups: 20960
+CV: StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42), groups=group_hash
+Preprocessing: fold-local ColumnTransformer(StandardScaler[num], OneHotEncoder[cat]) in Pipeline
+Not reading validation or test partitions.
+
+Folds created: 5
+
+--- fold / group / preprocessing verification ---
+  fold 1: train=16791 test=4198 group_overlap=0 test_pos_rate=0.2211
+  fold 2: train=16791 test=4198 group_overlap=0 test_pos_rate=0.2211
+  fold 3: train=16791 test=4198 group_overlap=0 test_pos_rate=0.2213
+  fold 4: train=16791 test=4198 group_overlap=0 test_pos_rate=0.2213
+  fold 5: train=16792 test=4197 group_overlap=0 test_pos_rate=0.2211
+  scaler check: max|fold_mean - fold_train_mean| = 1.64e-14 (must be ~0)
+  scaler check: differs from GLOBAL train mean by 847.0274 (expected > 0 -> not global)
+  OHE check: fold-1 categorical vocab sizes = [2, 7, 4, 11, 10, 11, 10, 9, 10]
+
+=== dummy_stratified ===
+  fold 1: roc_auc=0.5094 pr_auc=0.2245 f1=0.2353 brier=0.3375 fit=0.04s
+  fold 2: roc_auc=0.5080 pr_auc=0.2240 f1=0.2331 brier=0.3385 fit=0.04s
+  fold 3: roc_auc=0.4878 pr_auc=0.2174 f1=0.2017 brier=0.3525 fit=0.04s
+  fold 4: roc_auc=0.4954 pr_auc=0.2198 f1=0.2136 brier=0.3473 fit=0.03s
+  fold 5: roc_auc=0.4872 pr_auc=0.2171 f1=0.2008 brier=0.3529 fit=0.04s
+=== logreg_None ===
+  fold 1: roc_auc=0.7655 pr_auc=0.5444 f1=0.4591 brier=0.1362 fit=2.01s
+  fold 2: roc_auc=0.7761 pr_auc=0.5338 f1=0.4755 brier=0.1350 fit=1.87s
+  fold 3: roc_auc=0.7838 pr_auc=0.5563 f1=0.4913 brier=0.1328 fit=1.69s
+  fold 4: roc_auc=0.7650 pr_auc=0.5319 f1=0.4592 brier=0.1375 fit=1.73s
+  fold 5: roc_auc=0.7601 pr_auc=0.5181 f1=0.4665 brier=0.1385 fit=2.56s
+=== logreg_balanced ===
+  fold 1: roc_auc=0.7662 pr_auc=0.5442 f1=0.5197 brier=0.1824 fit=2.82s
+  fold 2: roc_auc=0.7745 pr_auc=0.5305 f1=0.5390 brier=0.1848 fit=2.25s
+  fold 3: roc_auc=0.7836 pr_auc=0.5514 f1=0.5325 brier=0.1830 fit=2.49s
+  fold 4: roc_auc=0.7650 pr_auc=0.5293 f1=0.5286 brier=0.1856 fit=2.05s
+  fold 5: roc_auc=0.7611 pr_auc=0.5182 f1=0.5146 brier=0.1862 fit=1.79s
+=== random_forest_None ===
+  fold 1: roc_auc=0.7695 pr_auc=0.5443 f1=0.4683 brier=0.1372 fit=0.97s
+  fold 2: roc_auc=0.7717 pr_auc=0.5347 f1=0.4785 brier=0.1371 fit=0.97s
+  fold 3: roc_auc=0.7802 pr_auc=0.5555 f1=0.4864 brier=0.1353 fit=0.95s
+  fold 4: roc_auc=0.7609 pr_auc=0.5361 f1=0.4748 brier=0.1386 fit=0.95s
+  fold 5: roc_auc=0.7658 pr_auc=0.5218 f1=0.4646 brier=0.1396 fit=0.98s
+=== random_forest_balanced_subsample ===
+  fold 1: roc_auc=0.7694 pr_auc=0.5455 f1=0.4585 brier=0.1368 fit=1.03s
+  fold 2: roc_auc=0.7737 pr_auc=0.5300 f1=0.4572 brier=0.1374 fit=1.04s
+  fold 3: roc_auc=0.7838 pr_auc=0.5570 f1=0.4563 brier=0.1346 fit=1.03s
+  fold 4: roc_auc=0.7650 pr_auc=0.5345 f1=0.4499 brier=0.1384 fit=1.05s
+  fold 5: roc_auc=0.7616 pr_auc=0.5181 f1=0.4441 brier=0.1404 fit=1.06s
+=== extra_trees_None ===
+  fold 1: roc_auc=0.7602 pr_auc=0.5259 f1=0.4625 brier=0.1412 fit=0.69s
+  fold 2: roc_auc=0.7493 pr_auc=0.5075 f1=0.4628 brier=0.1441 fit=0.65s
+  fold 3: roc_auc=0.7547 pr_auc=0.5305 f1=0.4649 brier=0.1416 fit=0.68s
+  fold 4: roc_auc=0.7409 pr_auc=0.4922 f1=0.4624 brier=0.1466 fit=0.67s
+  fold 5: roc_auc=0.7384 pr_auc=0.4956 f1=0.4561 brier=0.1459 fit=0.67s
+=== extra_trees_balanced_subsample ===
+  fold 1: roc_auc=0.7599 pr_auc=0.5230 f1=0.4562 brier=0.1413 fit=0.73s
+  fold 2: roc_auc=0.7528 pr_auc=0.5079 f1=0.4606 brier=0.1435 fit=0.68s
+  fold 3: roc_auc=0.7565 pr_auc=0.5324 f1=0.4660 brier=0.1411 fit=0.67s
+  fold 4: roc_auc=0.7448 pr_auc=0.4950 f1=0.4520 brier=0.1458 fit=0.67s
+  fold 5: roc_auc=0.7338 pr_auc=0.4908 f1=0.4482 brier=0.1464 fit=0.69s
+=== hist_gb_None ===
+  fold 1: roc_auc=0.7780 pr_auc=0.5602 f1=0.4808 brier=0.1342 fit=0.27s
+  fold 2: roc_auc=0.7893 pr_auc=0.5475 f1=0.4778 brier=0.1339 fit=0.23s
+  fold 3: roc_auc=0.7982 pr_auc=0.5745 f1=0.4907 brier=0.1307 fit=0.19s
+  fold 4: roc_auc=0.7746 pr_auc=0.5439 f1=0.4758 brier=0.1360 fit=0.24s
+  fold 5: roc_auc=0.7692 pr_auc=0.5292 f1=0.4628 brier=0.1378 fit=0.25s
+=== hist_gb_balanced ===
+  fold 1: roc_auc=0.7759 pr_auc=0.5613 f1=0.5308 brier=0.1762 fit=1.96s
+  fold 2: roc_auc=0.7883 pr_auc=0.5489 f1=0.5397 brier=0.1751 fit=2.01s
+  fold 3: roc_auc=0.7959 pr_auc=0.5798 f1=0.5445 brier=0.1726 fit=2.03s
+  fold 4: roc_auc=0.7720 pr_auc=0.5475 f1=0.5208 brier=0.1769 fit=1.99s
+  fold 5: roc_auc=0.7650 pr_auc=0.5192 f1=0.5185 brier=0.1779 fit=2.01s
+
+================ CORRECTED CV (fold-local preprocessing) ================
+                           model  cv_roc_auc_mean  cv_pr_auc_mean  cv_f1_mean  cv_brier_mean
+                hist_gb_balanced         0.779423        0.551335    0.530836       0.175734
+                    hist_gb_None         0.781864        0.551076    0.477586       0.134525
+              random_forest_None         0.769642        0.538476    0.474513       0.137568
+random_forest_balanced_subsample         0.770712        0.537031    0.453213       0.137495
+                     logreg_None         0.770105        0.536900    0.470337       0.135982
+                 logreg_balanced         0.770064        0.534697    0.526865       0.184386
+                extra_trees_None         0.748718        0.510331    0.461737       0.143891
+  extra_trees_balanced_subsample         0.749575        0.509799    0.456600       0.143620
+                dummy_stratified         0.497529        0.220548    0.216901       0.345753
+
+Wrote: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase3_corrected_cv.csv
+Wrote: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase3_corrected_cv.json

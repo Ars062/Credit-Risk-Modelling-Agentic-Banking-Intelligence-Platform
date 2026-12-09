@@ -1,0 +1,38 @@
+{
+  "selected": "tree_path_dependent/raw",
+  "reliable": true,
+  "tests": {
+    "tree_path_dependent/raw": {
+      "ok": true,
+      "seconds": 0.01849326500087045,
+      "shape": [
+        60,
+        117
+      ],
+      "base_value": -1.538155077047449,
+      "max_abs_additivity_error_vs_margin": 2.220446049250313e-15,
+      "max_abs_additivity_error_vs_probability": 3.3384316998044685,
+      "warnings": []
+    },
+    "tree_path_dependent/probability": {
+      "ok": false,
+      "error": "ValueError: Only model_output=\"raw\" is supported for feature_perturbation=\"tree_path_dependent\""
+    },
+    "interventional/raw": {
+      "ok": false,
+      "error": "ExplainerError: Additivity check failed in TreeExplainer! Please ensure the data matrix you passed to the explainer is the same shape that the model was trained on. If your data shape is correct then please report this on GitHub. This check failed because for one of the samples the sum of the SHAP values was -1.957103, while the model output was -1.688977. If this difference is acceptable you can set check_additivity=False to disable this check."
+    },
+    "interventional/probability": {
+      "ok": true,
+      "seconds": 0.08228621699890937,
+      "shape": [
+        60,
+        117
+      ],
+      "base_value": 0.23326701954434764,
+      "max_abs_additivity_error_vs_margin": 3.33894249782099,
+      "max_abs_additivity_error_vs_probability": 0.03739198104378649,
+      "warnings": []
+    }
+  }
+}

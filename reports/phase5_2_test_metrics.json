@@ -1,0 +1,224 @@
+{
+  "phase": "5.2",
+  "evaluated_at_utc": "2026-12-08T23:24:50.482537+00:00",
+  "model": "hist_gb_unweighted",
+  "model_path": "/home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/models/phase4/hist_gb_unweighted.joblib",
+  "model_sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6",
+  "model_md5": "4c856f3a339398b66219f2afc007fab7",
+  "model_bytes": 124126,
+  "threshold": 0.29,
+  "primary_metric": "average_precision",
+  "n_test_rows": 4511,
+  "n_positive": 998,
+  "n_negative": 3513,
+  "n_groups": 4492,
+  "metrics": {
+    "average_precision": 0.5856157698995103,
+    "roc_auc": 0.7950278581643788,
+    "brier": 0.13086371839445085,
+    "ece_10_equal_width": 0.01410866763226226,
+    "precision_at_0.29": 0.5539070227497527,
+    "recall_at_0.29": 0.561122244488978,
+    "f1_at_0.29": 0.5574912891986062,
+    "accuracy_at_0.29": 0.8029261804477943
+  },
+  "confusion_matrix": {
+    "labels": [
+      0,
+      1
+    ],
+    "matrix": [
+      [
+        3062,
+        451
+      ],
+      [
+        438,
+        560
+      ]
+    ],
+    "TN": 3062,
+    "FP": 451,
+    "FN": 438,
+    "TP": 560
+  },
+  "classification_report": {
+    "non-default (0)": {
+      "precision": 0.8748571428571429,
+      "recall": 0.8716196982635924,
+      "f1-score": 0.8732354199344076,
+      "support": 3513.0
+    },
+    "default (1)": {
+      "precision": 0.5539070227497527,
+      "recall": 0.561122244488978,
+      "f1-score": 0.5574912891986062,
+      "support": 998.0
+    },
+    "accuracy": 0.8029261804477943,
+    "macro avg": {
+      "precision": 0.7143820828034477,
+      "recall": 0.7163709713762851,
+      "f1-score": 0.7153633545665069,
+      "support": 4511.0
+    },
+    "weighted avg": {
+      "precision": 0.8038511087478156,
+      "recall": 0.8029261804477943,
+      "f1-score": 0.8033811431721976,
+      "support": 4511.0
+    }
+  },
+  "calibration_bins": [
+    {
+      "bin": 0,
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 1330,
+      "mean_prob": 0.06659685566067497,
+      "frac_pos": 0.06315789473684211,
+      "gap": 0.0034389609238328622
+    },
+    {
+      "bin": 1,
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 1606,
+      "mean_prob": 0.1439752099813365,
+      "frac_pos": 0.1444582814445828,
+      "gap": 0.000483071463246304
+    },
+    {
+      "bin": 2,
+      "lo": 0.2,
+      "hi": 0.30000000000000004,
+      "n": 594,
+      "mean_prob": 0.24458892843434235,
+      "frac_pos": 0.21717171717171718,
+      "gap": 0.02741721126262517
+    },
+    {
+      "bin": 3,
+      "lo": 0.30000000000000004,
+      "hi": 0.4,
+      "n": 280,
+      "mean_prob": 0.3420988818738773,
+      "frac_pos": 0.3892857142857143,
+      "gap": 0.047186832411836965
+    },
+    {
+      "bin": 4,
+      "lo": 0.4,
+      "hi": 0.5,
+      "n": 121,
+      "mean_prob": 0.4431762147069298,
+      "frac_pos": 0.45454545454545453,
+      "gap": 0.011369239838524725
+    },
+    {
+      "bin": 5,
+      "lo": 0.5,
+      "hi": 0.6000000000000001,
+      "n": 147,
+      "mean_prob": 0.5465546517565085,
+      "frac_pos": 0.4897959183673469,
+      "gap": 0.0567587333891616
+    },
+    {
+      "bin": 6,
+      "lo": 0.6000000000000001,
+      "hi": 0.7000000000000001,
+      "n": 233,
+      "mean_prob": 0.6550202721166622,
+      "frac_pos": 0.648068669527897,
+      "gap": 0.00695160258876526
+    },
+    {
+      "bin": 7,
+      "lo": 0.7000000000000001,
+      "hi": 0.8,
+      "n": 197,
+      "mean_prob": 0.7417938681558816,
+      "frac_pos": 0.8274111675126904,
+      "gap": 0.08561729935680884
+    },
+    {
+      "bin": 8,
+      "lo": 0.8,
+      "hi": 0.9,
+      "n": 3,
+      "mean_prob": 0.8030369599972705,
+      "frac_pos": 1.0,
+      "gap": 0.19696304000272946
+    },
+    {
+      "bin": 9,
+      "lo": 0.9,
+      "hi": 1.0,
+      "n": 0,
+      "mean_prob": null,
+      "frac_pos": null,
+      "gap": null
+    }
+  ],
+  "bootstrap_ci": {
+    "average_precision": {
+      "ci95_low": 0.5506678968574672,
+      "ci95_high": 0.6178649222407313,
+      "mean": 0.585912450317209,
+      "std": 0.01727506329911751,
+      "n_valid": 1000
+    },
+    "roc_auc": {
+      "ci95_low": 0.7775741657845231,
+      "ci95_high": 0.8110879949439986,
+      "mean": 0.7949807082056706,
+      "std": 0.008516279440089983,
+      "n_valid": 1000
+    },
+    "brier": {
+      "ci95_low": 0.12458337613202122,
+      "ci95_high": 0.13694127281389196,
+      "mean": 0.13071050875915352,
+      "std": 0.0032343491299213277,
+      "n_valid": 1000
+    }
+  },
+  "reproducibility_check": {
+    "ap_abs_diff": 0.0,
+    "roc_abs_diff": 0.0,
+    "brier_abs_diff": 0.0,
+    "confusion_equal": true,
+    "predicted_class_matches_threshold": true
+  },
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "numpy": "2.3.5",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.11.0"
+  },
+  "random_seed": 42,
+  "script_sha256": "32a66ba44fef2e3016a8d2b1555feaa1345a6b5fc8244a67c16a5a7ba6f89083",
+  "warnings_during_scoring": [],
+  "test_sha256": "8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3",
+  "data_protection": {
+    "no_fit_or_refit": true,
+    "no_tuning": true,
+    "no_recalibration": true,
+    "no_threshold_search": true,
+    "no_model_selection": true,
+    "test_used_once": true
+  },
+  "post_evaluation_audit": {
+    "model_sha256_unchanged": true,
+    "test_sha256_unchanged": true,
+    "train_md5_unchanged": true,
+    "validation_md5_unchanged": true,
+    "features_md5_unchanged": true,
+    "reproducible_from_predictions": true
+  }
+}

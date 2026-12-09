@@ -1,0 +1,244 @@
+{
+  "project": "Banking Credit Risk Modelling and Agentic Banking Intelligence System",
+  "package_name": "BANKING_AI_PROJECT_PHASE3_TRANSFER.zip",
+  "created_from": "D:\\credit-risk-agentic-banking",
+  "created_on_utc": "2026-12-08T15:42:36Z",
+  "total_included_files": 22,
+  "total_size_bytes": 36370766,
+  "files": [
+    {
+      "path": "data/processed/train.csv",
+      "size_bytes": 5139112,
+      "sha256": "fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d",
+      "rows": 20989
+    },
+    {
+      "path": "data/processed/validation.csv",
+      "size_bytes": 1100789,
+      "sha256": "0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63",
+      "rows": 4500
+    },
+    {
+      "path": "data/processed/train_encoded.csv",
+      "size_bytes": 24677986,
+      "sha256": "255ed5e08516fad22e9b29069582a612b2fc759b5930f1aa7a6098c43233cdb0",
+      "rows": 20989
+    },
+    {
+      "path": "data/processed/validation_encoded.csv",
+      "size_bytes": 5291926,
+      "sha256": "0da789c2e1c97e8cad5c1333a50863fca87ec732f63d26f9464efe7368b6d708",
+      "rows": 4500
+    },
+    {
+      "path": "data/processed/feature_lists.json",
+      "size_bytes": 3227,
+      "sha256": "5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828",
+      "rows": null
+    },
+    {
+      "path": "data/processed/transformers/onehot_encoder.pkl",
+      "size_bytes": 1227,
+      "sha256": "1a94f6f8798ccf5d20a65f99875d650ddd7ff09f8818d54e89cfb2a8da40f8b1",
+      "rows": null
+    },
+    {
+      "path": "data/processed/transformers/standard_scaler.pkl",
+      "size_bytes": 2276,
+      "sha256": "2b641334f9d255f2c858bced13609523aa6f7ecc28eff3bab46a0e895e1e9f04",
+      "rows": null
+    },
+    {
+      "path": "docs/PROJECT_OVERVIEW.md",
+      "size_bytes": 5068,
+      "sha256": "058a2a5589a0dbeb423974c73549993ed71ce44301d3de4e4fd8c2f50cb9200c",
+      "rows": null
+    },
+    {
+      "path": "docs/PROJECT_PROGRESS_AND_PHASES.md",
+      "size_bytes": 9798,
+      "sha256": "84392869b4c700b7c4cc0856e6b5bddd9a9280a0ce36e60120a43fb82e00e503",
+      "rows": null
+    },
+    {
+      "path": "docs/PHASE_3_EXECUTION_GUIDE.md",
+      "size_bytes": 7077,
+      "sha256": "83309b0d0c9a4692f4afb0a688df70f06e1f23dbfd910cb875f019282eae5845",
+      "rows": null
+    },
+    {
+      "path": "docs/FEATURE_DICTIONARY.md",
+      "size_bytes": 7759,
+      "sha256": "0cb2528838e3b5b7676424b9862ec442a0e72f39ec9a420133ab7fbf821780e9",
+      "rows": null
+    },
+    {
+      "path": "docs/EDA_REPORT.md",
+      "size_bytes": 7471,
+      "sha256": "37657c841d5b3e64476c7a0bead00bb9b762d833cd6279401f64a9d96902a4cd",
+      "rows": null
+    },
+    {
+      "path": "docs/GPU_LAPTOP_SETUP.md",
+      "size_bytes": 8339,
+      "sha256": "dc7d6fc733f07248028cda78ec606c9f1bbf30cf93b7e38c3db4b0fab0880cdd",
+      "rows": null
+    },
+    {
+      "path": "docs/TRANSFER_README.md",
+      "size_bytes": 6461,
+      "sha256": "222c9e95cf7dfcd8793e29b303e60648ef3ec65b8613c022a9fafc35c86bd856",
+      "rows": null
+    },
+    {
+      "path": "docs/PHASE_2_DATA_PREPARATION.md",
+      "size_bytes": 9753,
+      "sha256": "317f8df55572cbb0ebd69bf32c322c6da0d8d064866ecaf5d82ef6d3ade2329f",
+      "rows": null
+    },
+    {
+      "path": "reports/partition_verification.json",
+      "size_bytes": 962,
+      "sha256": "686ebd89394efc7fd3f445f226617ce20e47a541cad87e460fab325cd378adce",
+      "rows": null
+    },
+    {
+      "path": "reports/eda/EDA_REPORT.md",
+      "size_bytes": 15470,
+      "sha256": "2a329c87fb396ec53abb6f3e19e552d6f099ebef66a03a77d9273301bfba8269",
+      "rows": null
+    },
+    {
+      "path": "reports/eda/eda_statistics.json",
+      "size_bytes": 12315,
+      "sha256": "66242a22a39edac9e1035acc10ff2bd6b949d4cace4fdeb0776076f6666851f9",
+      "rows": null
+    },
+    {
+      "path": "scripts/preprocess.py",
+      "size_bytes": 22072,
+      "sha256": "c0759a8a5b4c659fedf6affed7a5799da897476ec34d7823dfbad732f9310509",
+      "rows": null
+    },
+    {
+      "path": "scripts/eda_report.py",
+      "size_bytes": 13909,
+      "sha256": "3d7492a5c5cbba69f2c2792d08579d9b0ff1c4146353d3395d5d7a033712f34c",
+      "rows": null
+    },
+    {
+      "path": "scripts/inspect_dataset.py",
+      "size_bytes": 27490,
+      "sha256": "121d895e2afa90395202a110cbd3d9e1f21f7cd17eb6fb0e9a92af1031e1b0cb",
+      "rows": null
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 279,
+      "sha256": "473bdae07dd589e72437db36c163f89e533bc7e52c2c3d41e985bbf2964cacec",
+      "rows": null
+    },
+    {
+      "path": "TRANSFER_MANIFEST.json",
+      "size_bytes": 8379,
+      "sha256": "f3644ebcbb2e796182b597864668bd370beb537e73743cae70dadac99e0528c5",
+      "rows": null
+    }
+  ],
+  "excluded_directories_and_reasons": [
+    {
+      "path": "data/raw/",
+      "reason": "Original source ZIP and extracted .xls remain on the CPU laptop; not needed for Phase 3 training on the GPU laptop"
+    },
+    {
+      "path": "data/processed/test.csv",
+      "reason": "Test set must remain untouched until Phase 5 final evaluation; intentionally excluded from transfer"
+    },
+    {
+      "path": "data/processed/test_encoded.csv",
+      "reason": "Test set must remain untouched until Phase 5 final evaluation; intentionally excluded from transfer"
+    },
+    {
+      "path": ".venv/ (or any virtual environment)",
+      "reason": "Virtual environments are machine-specific; must be recreated on the GPU laptop per GPU_LAPTOP_SETUP.md"
+    },
+    {
+      "path": "__pycache__/ and *.pyc",
+      "reason": "Compiled Python cache; regenerated automatically"
+    },
+    {
+      "path": "reports/dataset_audit.json",
+      "reason": "Phase 1 audit report; not required for Phase 3 (kept on CPU laptop)"
+    },
+    {
+      "path": "reports/dataset_audit_summary.md",
+      "reason": "Phase 1 audit summary; not required for Phase 3 (kept on CPU laptop)"
+    },
+    {
+      "path": "docs/DATASET_AUDIT.md",
+      "reason": "Phase 1 audit document; retained on CPU laptop for reference"
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "reason": "Superseded by docs/FEATURE_DICTIONARY.md for Phase 3; retained on CPU laptop"
+    },
+    {
+      "path": "docs/DATA_QUALITY_REPORT.md",
+      "reason": "Phase 1 data quality report; retained on CPU laptop for reference"
+    },
+    {
+      "path": "docs/PROJECT_STRUCTURE.md",
+      "reason": "Phase 1 project structure document; retained on CPU laptop for reference"
+    }
+  ],
+  "dataset_row_counts": {
+    "data/processed/train.csv": 20989,
+    "data/processed/validation.csv": 4500,
+    "note": "test.csv excluded; row count 4511 known locally but not in package"
+  },
+  "project_structure": {
+    "top_level": "credit-risk-agentic-banking/",
+    "included_roots": [
+      "data/processed/",
+      "docs/",
+      "reports/partition_verification.json",
+      "reports/eda/",
+      "scripts/",
+      "requirements.txt",
+      "TRANSFER_MANIFEST.json",
+      "TRANSFER_README.md"
+    ]
+  },
+  "environment_source_machine": {
+    "os": "Windows 11",
+    "python": "3.12.10",
+    "packages": {
+      "pandas": "2.3.3",
+      "numpy": "2.4.3",
+      "scikit-learn": "1.9.0",
+      "xlrd": "2.0.2",
+      "joblib": "1.5.3",
+      "scipy": "1.18.0",
+      "torch": "2.7.1+cpu (CPU-only)",
+      "xgboost": "not installed",
+      "lightgbm": "not installed",
+      "catboost": "not installed"
+    }
+  },
+  "hardware_assumptions": {
+    "source": "CPU laptop: Intel processor, 8 GB RAM, ~70 GB free storage",
+    "target": "Separate RTX 4060 GPU laptop (Windows or Linux)",
+    "gpu_compatibility_notes": [
+      "scikit-learn models run on CPU regardless of GPU",
+      "XGBoost / LightGBM / CatBoost GPU support must be verified on the target",
+      "PyTorch on source is CPU-only (+cpu); CUDA-matched wheel may be installed on target",
+      "Do not force package upgrades or replace system Python"
+    ]
+  },
+  "restrictions": [
+    "Do not start Phase 3 training until environment and data verification are complete",
+    "Test set (test.csv / test_encoded.csv) excluded; must remain untouched until Phase 5",
+    "No hyperparameter tuning, no SHAP, no test-set evaluation in Phase 3",
+    "ID, target, and group_hash must never be model features"
+  ]
+}

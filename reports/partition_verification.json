@@ -1,0 +1,43 @@
+{
+  "split_strategy": "70/15/15 stratified grouped by feature-profile hash",
+  "fractions": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "group_crossing_detected": false,
+  "crossing_details": [],
+  "class_distribution": {
+    "train": {
+      "total": 20989,
+      "non_default_0": 16347,
+      "default_1": 4642,
+      "default_pct": 22.1163
+    },
+    "validation": {
+      "total": 4500,
+      "non_default_0": 3504,
+      "default_1": 996,
+      "default_pct": 22.1333
+    },
+    "test": {
+      "total": 4511,
+      "non_default_0": 3513,
+      "default_1": 998,
+      "default_pct": 22.1237
+    }
+  },
+  "both_classes_in_every_partition": {
+    "train": true,
+    "validation": true,
+    "test": true
+  },
+  "all_both_classes": true,
+  "id_excluded_from_features": true,
+  "total_groups": 29944,
+  "groups_per_partition": {
+    "train": 20960,
+    "validation": 4492,
+    "test": 4492
+  }
+}

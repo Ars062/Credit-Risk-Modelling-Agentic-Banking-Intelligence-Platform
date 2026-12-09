@@ -1,0 +1,229 @@
+PHASE 6 — SHAP DOCUMENTATION AND VISUALISATION AUDIT
+=====================================================
+Date: 2026-12-09
+Scope: audit and correct Phase 6 SHAP documentation/visualisation claims only.
+Constraints honoured: no model fit/retrain/recalibration; no parameter or threshold change;
+no test data, test labels, test predictions, or Phase 5.2 prediction artifacts read; no change
+to train/validation data or preprocessing; no alteration of computed SHAP values; frozen model
+not overwritten; existing Phase 6 results preserved except the documentation corrections and
+this audit record. No Phase 7 work performed.
+
+OVERALL RESULT: PASS — three documentation corrections and two visualisation/units audits.
+No plot regeneration was required. No uncorrectable issue was found.
+
+------------------------------------------------------------------------------
+1. BASE-VALUE INTERPRETATION (corrected)
+------------------------------------------------------------------------------
+Issue found
+  docs/PHASE_6_SHAP_EXPLAINABILITY.md, Section 2.3, described base value −1.538155 as
+  "the reference/training prior in log-odds".
+
+Evidence from code
+  scripts/phase6_shap_analysis.py:394-395
+    explainer = shap.TreeExplainer(clf, model_output="raw",
+                                   feature_perturbation="tree_path_dependent")
+    base = float(np.asarray(explainer.expected_value).ravel()[-1])
+  With feature_perturbation="tree_path_dependent", the explainer is background-free and
+  expected_value is the TreeSHAP expected raw model output (base value), derived from the
+  fitted tree structure / path-dependent background distribution. It is not the training
+  prevalence log-odds.
+
+Independent check
+  Training prevalence = 4,642 / 20,989 = 0.2211634666
+  Prevalence log-odds = ln(p/(1-p)) = -1.2588990864
+  TreeSHAP base value          = -1.5381550770
+  These differ, so the "training prior" description was false.
+
+Correction made
+  Section 2.3 now calls −1.538155 the "TreeSHAP base value / expected raw model output",
+  explicitly states it is not the training-set prior or prevalence log-odds, and records the
+  independently computed prevalence log-odds (−1.25890) for comparison.
+
+------------------------------------------------------------------------------
+2. STABILITY TERMINOLOGY (corrected)
+------------------------------------------------------------------------------
+Issue found
+  The report described the comparison of SHAP rankings on 1,000 training reference rows vs the
+  4,500 validation rows as "stability" and "stable to the reference sample".
+
+Evidence from code
+  scripts/phase6_shap_analysis.py:394-406 — the selected TreeSHAP explainer is
+  feature_perturbation="tree_path_dependent" (background-free); the 1,000-row sample does not
+  change the validation SHAP values.
+  scripts/phase6_shap_analysis.py:595-628 — the comparison computes mean|SHAP| on
+  the training reference rows and on the validation rows, then compares rankings (Spearman,
+  top-20/top-10 overlap). No background perturbation is involved.
+
+Correction made
+  Sections 3, 9, 10 and 12 now describe this as "train-versus-validation ranking consistency"
+  and explicitly state it is not a test of sensitivity to the 1,000-row background/reference
+  sample. The artifact filename phase6_shap_stability.json is retained (legacy name) and is
+  explicitly re-described as a ranking-consistency comparison; its content was not modified.
+
+------------------------------------------------------------------------------
+3. CATEGORICAL AGGREGATION TERMINOLOGY (corrected)
+------------------------------------------------------------------------------
+Issue found
+  The report called summed one-hot SHAP values "the categorical total effect" and "the correct
+  way", implying a categorical-level Shapley value.
+
+Evidence from code
+  scripts/phase6_shap_analysis.py:445-460 — for each original feature the code sums
+  sv_val[:, cols] over that feature's one-hot columns. The one-hot columns are separate model
+  inputs (the model has 117 transformed features); the sum is a post-hoc grouping of their
+  individual TreeSHAP values.
+
+Correction made
+  Sections 4.2, 6, 7, 8.2 and 12 now call these "grouped transformed-feature contributions" and
+  explicitly state they are not mathematically identical to a single Shapley value computed with
+  the original categorical feature as one player. Local narrative tables now flag grouped
+  categorical sums; e.g. the high-risk row's individual PAY_0_2 column is +0.508 while the
+  grouped PAY_0 contribution is +0.561.
+
+------------------------------------------------------------------------------
+4. BEESWARM COLOUR / DISPLAY-MATRIX AUDIT (no plot change required)
+------------------------------------------------------------------------------
+Audit question
+  Do numerical feature colours use original-scale validation values or the standardized
+  transformed matrix?
+
+Evidence from code
+  scripts/phase6_shap_analysis.py:95-101 — build_display_frame() concatenates
+    [df[num].to_numpy(dtype=float)]            (original-scale numerical values)
+    with the transformed one-hot blocks from prep.transform (0/1).
+  The caller passes df=validation (line 419), then the display matrix is passed to
+  shap.summary_plot as features=display (lines 187-200, 469). Column order matches
+  prep.get_feature_names_out().
+
+Read-only verification
+  Reconstructed the display matrix from validation.csv + frozen prep.transform (no fit):
+    - all 42 numerical display columns exactly equal the original validation.csv values;
+    - one-hot blocks contain only 0/1;
+    - per-categorical one-hot row sums are 1 for every row except one unseen PAY_2 row and one
+      unseen PAY_5 row (documented in Phase 6).
+  Conclusion: the beeswarm colour matrix is original-scale, not standardized; it is correctly
+  aligned with the SHAP values. No regeneration or relabelling was required. Section 5 now
+  records this audit and the alignment check.
+
+------------------------------------------------------------------------------
+5. DEPENDENCE PLOTS AND LOCAL WATERFALLS (no plot change required)
+------------------------------------------------------------------------------
+Evidence from code
+  - Numeric dependence: scripts/phase6_shap_analysis.py:223-237 uses
+    validation[feature] in original units for x; label "original units"; y = "SHAP value
+    (log-odds)".
+  - Categorical dependence: lines 240-264 use the original category strings for x and the
+    grouped SHAP total for y.
+  - Waterfalls: lines 522-533 use data=display_val (original-scale numerical values, one-hot
+    0/1) and base_values=base (raw log-odds).
+  - The narrative local tables use grouped categorical sums; the waterfall/CSV/JSON expose the
+    individual one-hot columns. This distinction is now documented in Section 6.
+
+Read-only verification
+  Local examples match the report:
+    low  ID5500  p=0.0476 margin=-2.9966; medium ID6954 p=0.1526 margin=-1.7147;
+    high ID10468 p=0.6839 margin=+0.7719.
+  Grouped PAY_0 sums: low -0.0203, medium -0.0911, high +0.5612
+  (the high row's individual PAY_0_2 = +0.508).
+  Dependence summary values match the report (e.g. PAY_0=2 mean grouped SHAP +0.6186;
+  avg_repayment_delay >1 bin +1.0358; max_repayment_delay 2-8 bin +0.7341).
+  Conclusion: no inaccurate feature-unit, base-value, or categorical-attribution claim remained
+  in these plots; only the documentation was clarified.
+
+------------------------------------------------------------------------------
+6. VISUAL-INSPECTION LIMITATION
+------------------------------------------------------------------------------
+The PNG pixel content could not be viewed in this environment (image input unsupported by the
+model). The audit therefore verified the plotting code, the display-matrix construction, and
+the underlying data/artifacts, which deterministically determine the plots. No visual-only claim
+remains uncorrected. The PNG files themselves are unchanged from Phase 6; a human visual check
+can be performed on the existing files if required.
+
+------------------------------------------------------------------------------
+7. HASH / INTEGRITY VERIFICATION
+------------------------------------------------------------------------------
+Frozen model (unchanged):
+  models/phase4/hist_gb_unweighted.joblib
+  MD5    4c856f3a339398b66219f2afc007fab7
+  SHA256 1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6
+  bytes  124126
+
+Data / preprocessing / script (unchanged):
+  data/processed/train.csv
+    MD5 3afc4ca2f92380edc3c67bc7bcb9bcc0
+    SHA256 fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d
+  data/processed/validation.csv
+    MD5 95546464692ed8a52ef7e0020e2db24d
+    SHA256 0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63
+  data/processed/feature_lists.json
+    MD5 83529c2595ad34b08a5c5530b00a17fa
+    SHA256 5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828
+  scripts/phase6_shap_analysis.py
+    MD5 9cd9dbd3adb57039afc7d0cc81bc0eda
+    SHA256 350799a6501ea92e0b24517ffed55d648814405c2e6a550452163e8299ade118
+
+Updated documentation (this audit):
+  docs/PHASE_6_SHAP_EXPLAINABILITY.md
+    MD5 da5939659d83b8cb28d1032db6266a19
+    SHA256 52d2ffbb3da047b6e7bc459fbeadc7fb8c13bd5a0005ca35f8b2019772e2eded
+    bytes 39883
+
+Phase 6 artifacts — all unchanged (mtimes remain the Phase 6 run times; no write occurred):
+  reports/phase6_shap_summary.png                 d1c00e4b2e051bdbb6a872c83dd6f505
+  reports/phase6_shap_bar.png                     9778e1f8532935216c25040402b4566b
+  reports/phase6_shap_bar_by_original_feature.png 92ea2db78a4ccdb6be264fd885580b9d
+  reports/phase6_shap_global_importance.csv       30880dda458edceaa35799caf441640c
+  reports/phase6_shap_global_importance_by_original_feature.csv 0bf2da4094a789e7ae92634bb9f07b88
+  reports/phase6_shap_method_compatibility.json   2baf58c243cfadd4ab186121ce112b1d
+  reports/phase6_shap_values.npz                  0cb56701f212ac6ee81994d1e7dedab9
+  reports/phase6_shap_sample_metadata.csv         3191387b50a6a7bc29b4254a3f03a44d
+  reports/phase6_shap_reference_values.npz        1ecb1c69adf7019507df14d562277770
+  reports/phase6_shap_reference_sample.csv        144db0b4f242b00e00fccc25d435f3aa
+  reports/phase6_shap_stability.json              d16c7cc1264436d786f9732403b7aa84
+  reports/phase6_shap_run.log                     410e8cc02dc017e0ef35a0217deae0a5
+  reports/phase6_shap_dependence/phase6_shap_dependence_summary.csv 87aded2488d8ac5394af79e4621228be
+  reports/phase6_shap_dependence/top5_avg_repayment_delay.png   cbc276ed1df304792a71ae726d9ae904
+  reports/phase6_shap_dependence/top5_max_repayment_delay.png   11d69c51394d873f84717ab3c7372e48
+  reports/phase6_shap_dependence/top5_PAY_0.png                 9aaa4a9d38c70f8df4b85b9ab0a83420
+  reports/phase6_shap_dependence/top5_avg_credit_utilisation.png bf425e4f2ab5edf186583d6665442db7
+  reports/phase6_shap_dependence/top5_LIMIT_BAL.png              5276ea67ee78150282104d3c7bd4b36e
+  reports/phase6_shap_dependence/supplementary_PAY_AMT1.png      073d6b3c6e3db5e399b381aa7ea0a834
+  reports/phase6_local_explanations/phase6_local_explanations.csv 11c977ef3ec7df3266d708a6151571b6
+  reports/phase6_local_explanations/phase6_local_explanations.json c18b8fb893bb4c8d3549216f593fcc39
+  reports/phase6_local_explanations/low_predicted_risk_ID5500.png    d44bed234096cb80a4130b96ed19249c
+  reports/phase6_local_explanations/medium_predicted_risk_ID6954.png 703d06165279da1a7b6f634912fdea40
+  reports/phase6_local_explanations/high_predicted_risk_ID10468.png  c02c46db40ade9b9ea1e8e7e74cac1b9
+
+Not read / not hashed in this audit (per constraint):
+  data/processed/test.csv and all Phase 5.2 test artifacts. The Phase 6 report's recorded test
+  hashes remain the reference; this audit performed no read or write of those files.
+
+Safety checks
+  - scripts/phase6_shap_analysis.py contains no .fit, set_params, threshold 0.29 usage, test.csv
+    reference, or Phase 5.2 prediction reference.
+  - Frozen model hash unchanged before/after this audit.
+  - Train/validation/feature hashes unchanged.
+  - No SHAP value artifact was rewritten.
+
+------------------------------------------------------------------------------
+8. FILES CHANGED BY THIS AUDIT
+------------------------------------------------------------------------------
+  docs/PHASE_6_SHAP_EXPLAINABILITY.md  (documentation corrections only)
+  reports/phase6_shap_audit_corrections.txt  (this record)
+No model, data, preprocessing, plot, or SHAP-value file was modified.
+
+------------------------------------------------------------------------------
+9. UNRESOLVED ITEMS
+------------------------------------------------------------------------------
+None requiring correction.
+  - The legacy filename phase6_shap_stability.json is retained to preserve artifact references;
+    its content is correctly re-described as train-versus-validation ranking consistency.
+  - The frozen Phase 6 run log still contains the label "stability:"; it was not rewritten to
+    avoid invalidating the recorded script hash and run evidence. The corrected documentation
+    re-interprets it.
+  - PNG pixels were not visually inspected (environment limitation); code/data verification was
+    used instead, as described in Section 6.
+
+VERDICT: PASS. The three specified terminology corrections are applied, the beeswarm colour
+source is verified as original-scale validation values, dependence/waterfall units and base
+values are verified, and all frozen model/data/SHAP artifacts remain unchanged.

@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large Phase 3 model artefacts (regenerable; several files exceed GitHub's 100 MB limit)
+models/phase3/
+
+# Note: Phase 4 frozen models are kept (small), and processed data/encoded
+# CSVs are kept for reproducibility.

@@ -1,0 +1,254 @@
+[
+  {
+    "example": "low_predicted_risk",
+    "ID": 5500,
+    "group_hash": "af37a16f1b28e219",
+    "TARGET": 0,
+    "predicted_probability": 0.04757793192214964,
+    "raw_margin": -2.9966392467088014,
+    "base_value": -1.538155077047449,
+    "probability_quantile_target": 0.04757587452050838,
+    "top_positive": [
+      {
+        "transformed_feature": "PAY_AMT1",
+        "original_feature": "PAY_AMT1",
+        "category": "",
+        "feature_value": 2000.0,
+        "shap_value": 0.07122366110555482
+      },
+      {
+        "transformed_feature": "MARRIAGE_1",
+        "original_feature": "MARRIAGE",
+        "category": "1",
+        "feature_value": 1.0,
+        "shap_value": 0.044493464866976924
+      },
+      {
+        "transformed_feature": "pay_to_bill_ratio_1",
+        "original_feature": "pay_to_bill_ratio_1",
+        "category": "",
+        "feature_value": 0.041308,
+        "shap_value": 0.04307789694949449
+      },
+      {
+        "transformed_feature": "PAY_0_0",
+        "original_feature": "PAY_0",
+        "category": "0",
+        "feature_value": 0.0,
+        "shap_value": 0.04291703994158991
+      },
+      {
+        "transformed_feature": "bill_change_2_to_3",
+        "original_feature": "bill_change_2_to_3",
+        "category": "",
+        "feature_value": 96786.0,
+        "shap_value": 0.023298301148567048
+      }
+    ],
+    "top_negative": [
+      {
+        "transformed_feature": "avg_repayment_delay",
+        "original_feature": "avg_repayment_delay",
+        "category": "",
+        "feature_value": 0.0,
+        "shap_value": -0.2959207465425551
+      },
+      {
+        "transformed_feature": "PAY_AMT2",
+        "original_feature": "PAY_AMT2",
+        "category": "",
+        "feature_value": 97472.0,
+        "shap_value": -0.25466250277195696
+      },
+      {
+        "transformed_feature": "max_repayment_delay",
+        "original_feature": "max_repayment_delay",
+        "category": "",
+        "feature_value": 0.0,
+        "shap_value": -0.21774109000957434
+      },
+      {
+        "transformed_feature": "avg_credit_utilisation",
+        "original_feature": "avg_credit_utilisation",
+        "category": "",
+        "feature_value": 0.236306,
+        "shap_value": -0.15351573788635778
+      },
+      {
+        "transformed_feature": "bill_change_1_to_2",
+        "original_feature": "bill_change_1_to_2",
+        "category": "",
+        "feature_value": -32887.0,
+        "shap_value": -0.09864296104307226
+      }
+    ]
+  },
+  {
+    "example": "medium_predicted_risk",
+    "ID": 6954,
+    "group_hash": "cc3037570bbc594f",
+    "TARGET": 0,
+    "predicted_probability": 0.15255020109073542,
+    "raw_margin": -1.7147378738174441,
+    "base_value": -1.538155077047449,
+    "probability_quantile_target": 0.15254878008175832,
+    "top_positive": [
+      {
+        "transformed_feature": "avg_credit_utilisation",
+        "original_feature": "avg_credit_utilisation",
+        "category": "",
+        "feature_value": 0.76795,
+        "shap_value": 0.35258234084561835
+      },
+      {
+        "transformed_feature": "LIMIT_BAL",
+        "original_feature": "LIMIT_BAL",
+        "category": "",
+        "feature_value": 70000.0,
+        "shap_value": 0.07742783237120443
+      },
+      {
+        "transformed_feature": "pay_to_bill_ratio_2",
+        "original_feature": "pay_to_bill_ratio_2",
+        "category": "",
+        "feature_value": 0.035005,
+        "shap_value": 0.07204848835364439
+      },
+      {
+        "transformed_feature": "pay_to_bill_ratio_3",
+        "original_feature": "pay_to_bill_ratio_3",
+        "category": "",
+        "feature_value": 0.029973,
+        "shap_value": 0.052001702957071766
+      },
+      {
+        "transformed_feature": "MARRIAGE_1",
+        "original_feature": "MARRIAGE",
+        "category": "1",
+        "feature_value": 1.0,
+        "shap_value": 0.046045355385154786
+      }
+    ],
+    "top_negative": [
+      {
+        "transformed_feature": "avg_repayment_delay",
+        "original_feature": "avg_repayment_delay",
+        "category": "",
+        "feature_value": 0.0,
+        "shap_value": -0.2659269191092632
+      },
+      {
+        "transformed_feature": "max_repayment_delay",
+        "original_feature": "max_repayment_delay",
+        "category": "",
+        "feature_value": 0.0,
+        "shap_value": -0.17739740425453712
+      },
+      {
+        "transformed_feature": "PAY_0_2",
+        "original_feature": "PAY_0",
+        "category": "2",
+        "feature_value": 0.0,
+        "shap_value": -0.06050279282668321
+      },
+      {
+        "transformed_feature": "total_bill_amount",
+        "original_feature": "total_bill_amount",
+        "category": "",
+        "feature_value": 322539.0,
+        "shap_value": -0.04301421619492646
+      },
+      {
+        "transformed_feature": "total_payment_amount",
+        "original_feature": "total_payment_amount",
+        "category": "",
+        "feature_value": 13041.0,
+        "shap_value": -0.0404511358888344
+      }
+    ]
+  },
+  {
+    "example": "high_predicted_risk",
+    "ID": 10468,
+    "group_hash": "ccb0dc98b2a18c21",
+    "TARGET": 0,
+    "predicted_probability": 0.6839309219814144,
+    "raw_margin": 0.7718961302455857,
+    "base_value": -1.538155077047449,
+    "probability_quantile_target": 0.6839356027922824,
+    "top_positive": [
+      {
+        "transformed_feature": "avg_repayment_delay",
+        "original_feature": "avg_repayment_delay",
+        "category": "",
+        "feature_value": 2.0,
+        "shap_value": 0.9430011424779554
+      },
+      {
+        "transformed_feature": "max_repayment_delay",
+        "original_feature": "max_repayment_delay",
+        "category": "",
+        "feature_value": 2.0,
+        "shap_value": 0.8092366604153877
+      },
+      {
+        "transformed_feature": "PAY_0_2",
+        "original_feature": "PAY_0",
+        "category": "2",
+        "feature_value": 1.0,
+        "shap_value": 0.5077171165042225
+      },
+      {
+        "transformed_feature": "avg_credit_utilisation",
+        "original_feature": "avg_credit_utilisation",
+        "category": "",
+        "feature_value": 0.947115,
+        "shap_value": 0.12564896020114913
+      },
+      {
+        "transformed_feature": "bill_change_1_to_2",
+        "original_feature": "bill_change_1_to_2",
+        "category": "",
+        "feature_value": 3476.0,
+        "shap_value": 0.05563128719432851
+      }
+    ],
+    "top_negative": [
+      {
+        "transformed_feature": "PAY_AMT1",
+        "original_feature": "PAY_AMT1",
+        "category": "",
+        "feature_value": 6600.0,
+        "shap_value": -0.12568560369499424
+      },
+      {
+        "transformed_feature": "bill_change_5_to_6",
+        "original_feature": "bill_change_5_to_6",
+        "category": "",
+        "feature_value": -4669.0,
+        "shap_value": -0.08602753858424819
+      },
+      {
+        "transformed_feature": "bill_change_3_to_4",
+        "original_feature": "bill_change_3_to_4",
+        "category": "",
+        "feature_value": -3105.0,
+        "shap_value": -0.052323423294830584
+      },
+      {
+        "transformed_feature": "pay_to_bill_ratio_1",
+        "original_feature": "pay_to_bill_ratio_1",
+        "category": "",
+        "feature_value": 0.065087,
+        "shap_value": -0.029416833608433817
+      },
+      {
+        "transformed_feature": "MARRIAGE_1",
+        "original_feature": "MARRIAGE",
+        "category": "1",
+        "feature_value": 0.0,
+        "shap_value": -0.026846545042519904
+      }
+    ]
+  }
+]

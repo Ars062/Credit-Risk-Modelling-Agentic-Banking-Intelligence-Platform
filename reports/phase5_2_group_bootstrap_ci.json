@@ -1,0 +1,38 @@
+{
+  "method": "group-aware bootstrap",
+  "description": "Resample unique group_hash values with replacement; include ALL rows belonging to each sampled group (a group drawn k times contributes its rows k times). No row-level resampling.",
+  "n_groups": 4492,
+  "n_rows": 4511,
+  "n_bootstrap": 1000,
+  "random_seed": 42,
+  "ci_type": "percentile (2.5th, 97.5th)",
+  "intervals": {
+    "average_precision": {
+      "ci95_low": 0.5506678968574672,
+      "ci95_high": 0.6178649222407313,
+      "mean": 0.585912450317209,
+      "std": 0.01727506329911751,
+      "n_valid": 1000
+    },
+    "roc_auc": {
+      "ci95_low": 0.7775741657845231,
+      "ci95_high": 0.8110879949439986,
+      "mean": 0.7949807082056706,
+      "std": 0.008516279440089983,
+      "n_valid": 1000
+    },
+    "brier": {
+      "ci95_low": 0.12458337613202122,
+      "ci95_high": 0.13694127281389196,
+      "mean": 0.13071050875915352,
+      "std": 0.0032343491299213277,
+      "n_valid": 1000
+    }
+  },
+  "invalid_replicates": {
+    "average_precision": 0,
+    "roc_auc": 0,
+    "brier": 0,
+    "reason": "A replicate is invalid for AP/ROC when the resampled groups contain only one class. Brier is always computable."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "reference_n": 1000,
+  "reference_selection": "random without replacement, numpy default_rng seed=42",
+  "validation_n": 4500,
+  "transformed_feature_spearman_rho": 0.9997007876562777,
+  "transformed_feature_spearman_p": 3.508204387986864e-187,
+  "top20_overlap": 20,
+  "original_feature_spearman_rho": 0.9981854472872436,
+  "original_feature_spearman_p": 1.823123111328701e-61,
+  "top10_overlap": 9
+}

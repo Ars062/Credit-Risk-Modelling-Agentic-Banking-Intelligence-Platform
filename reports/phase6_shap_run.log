@@ -1,0 +1,72 @@
+==============================================================================
+PHASE 6 - SHAP EXPLAINABILITY
+==============================================================================
+shap=0.54.1 sklearn=1.9.0 numpy=2.3.5 pandas=3.0.3 python=3.14.4
+model=/home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/models/phase4/hist_gb_unweighted.joblib
+model sha256=1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6 md5=4c856f3a339398b66219f2afc007fab7 bytes=124126
+features: 42 numerical + 9 categorical; target='default payment next month'; group='group_hash'
+pipeline: ColumnTransformer -> HistGradientBoostingClassifier; 117 transformed features
+frozen params verified: {"min_samples_leaf": 30, "max_leaf_nodes": 15, "max_iter": 350, "max_depth": 12, "learning_rate": 0.05, "l2_regularization": 0.1, "random_state": 42}
+classes_=[np.int64(0), np.int64(1)] n_features_in_=117
+train rows=20989 | validation rows=4500 | holdout partition not read
+train reference sample n=1000 (random, seed=42, without replacement)
+validation explanation sample n=4500 (full validation partition)
+transformed shapes: reference=(1000, 117) validation=(4500, 117)
+Compatibility test (100 train-reference rows as candidate background; 60 validation rows):
+  tree_path_dependent/raw: OK shape=[60, 117] base=-1.538155 additivity_vs_margin=2.220e-15 additivity_vs_probability=3.338e+00 0.018s warnings=0
+  tree_path_dependent/probability: FAILED ValueError: Only model_output="raw" is supported for feature_perturbation="tree_path_dependent"
+  interventional/raw: FAILED ExplainerError: Additivity check failed in TreeExplainer! Please ensure the data matrix you passed to the explainer is the same shape that the model was trained on. If your data shape is correct then please report this on GitHub. This check failed because for one of the samples the sum of the SHAP values was -1.957103, while the model output was -1.688977. If this difference is acceptable you can set check_additivity=False to disable this check.
+  interventional/probability: OK shape=[60, 117] base=0.233267 additivity_vs_margin=3.339e+00 additivity_vs_probability=3.739e-02 0.082s warnings=0
+wrote phase6_shap_method_compatibility.json
+selected method: tree_path_dependent/raw (exact additivity in raw log-odds space)
+SHAP values shape=(4500, 117) base_value=-1.538155 runtime=0.55s
+additivity max|base+sum-margin|=3.997e-15 | probability-link error=1.110e-16
+validation predicted probability range [0.018124, 0.808006]
+main SHAP warnings=0 reference SHAP warnings=0
+wrote phase6_shap_global_importance.csv (117 transformed features)
+Top 10 transformed features by mean |SHAP| (log-odds):
+   1. avg_repayment_delay          mean|SHAP|=0.3481 meanSHAP=+0.0100 original=avg_repayment_delay
+   2. max_repayment_delay          mean|SHAP|=0.2966 meanSHAP=+0.0527 original=max_repayment_delay
+   3. PAY_0_2                      mean|SHAP|=0.1408 meanSHAP=-0.0347 original=PAY_0
+   4. avg_credit_utilisation       mean|SHAP|=0.1387 meanSHAP=+0.0029 original=avg_credit_utilisation
+   5. LIMIT_BAL                    mean|SHAP|=0.1007 meanSHAP=+0.0088 original=LIMIT_BAL
+   6. PAY_AMT1                     mean|SHAP|=0.0810 meanSHAP=+0.0027 original=PAY_AMT1
+   7. total_payment_amount         mean|SHAP|=0.0749 meanSHAP=+0.0001 original=total_payment_amount
+   8. bill_change_1_to_2           mean|SHAP|=0.0687 meanSHAP=+0.0059 original=bill_change_1_to_2
+   9. PAY_AMT2                     mean|SHAP|=0.0447 meanSHAP=-0.0005 original=PAY_AMT2
+  10. total_bill_amount            mean|SHAP|=0.0424 meanSHAP=-0.0037 original=total_bill_amount
+wrote phase6_shap_global_importance_by_original_feature.csv (51 original features)
+Top 10 original features (one-hot columns aggregated):
+   1. avg_repayment_delay      type=numerical   mean|SHAP|=0.3481 meanSHAP=+0.0100
+   2. max_repayment_delay      type=numerical   mean|SHAP|=0.2966 meanSHAP=+0.0527
+   3. PAY_0                    type=categorical mean|SHAP|=0.1643 meanSHAP=-0.0446
+   4. avg_credit_utilisation   type=numerical   mean|SHAP|=0.1387 meanSHAP=+0.0029
+   5. LIMIT_BAL                type=numerical   mean|SHAP|=0.1007 meanSHAP=+0.0088
+   6. PAY_AMT1                 type=numerical   mean|SHAP|=0.0810 meanSHAP=+0.0027
+   7. total_payment_amount     type=numerical   mean|SHAP|=0.0749 meanSHAP=+0.0001
+   8. bill_change_1_to_2       type=numerical   mean|SHAP|=0.0687 meanSHAP=+0.0059
+   9. PAY_AMT2                 type=numerical   mean|SHAP|=0.0447 meanSHAP=-0.0005
+  10. total_bill_amount        type=numerical   mean|SHAP|=0.0424 meanSHAP=-0.0037
+wrote phase6_shap_summary.png, phase6_shap_bar.png, phase6_shap_bar_by_original_feature.png
+dependence (top5): avg_repayment_delay rank=1 mean|SHAP|=0.3481 -> top5_avg_repayment_delay.png
+dependence (top5): max_repayment_delay rank=2 mean|SHAP|=0.2966 -> top5_max_repayment_delay.png
+dependence (top5): PAY_0 rank=3 mean|SHAP|=0.1643 -> top5_PAY_0.png
+dependence (top5): avg_credit_utilisation rank=4 mean|SHAP|=0.1387 -> top5_avg_credit_utilisation.png
+dependence (top5): LIMIT_BAL rank=5 mean|SHAP|=0.1007 -> top5_LIMIT_BAL.png
+dependence (supplementary): PAY_AMT1 rank=6 mean|SHAP|=0.0810 -> supplementary_PAY_AMT1.png
+wrote /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase6_shap_dependence/phase6_shap_dependence_summary.csv
+local example low_predicted_risk: ID=5500 TARGET=0 p(default)=0.0476 margin=-2.9966
+local example medium_predicted_risk: ID=6954 TARGET=0 p(default)=0.1526 margin=-1.7147
+local example high_predicted_risk: ID=10468 TARGET=0 p(default)=0.6839 margin=+0.7719
+wrote local explanations for 3 validation examples to /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase6_local_explanations
+stability: feature-level spearman=0.9997 top20 overlap=20/20; original-level spearman=0.9982 top10 overlap=9/10
+wrote phase6_shap_values.npz, phase6_shap_sample_metadata.csv, phase6_shap_reference_values.npz, phase6_shap_reference_sample.csv
+integrity: model, train, validation and feature-list hashes unchanged after run
+model sha256=1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6
+train md5=3afc4ca2f92380edc3c67bc7bcb9bcc0 validation md5=95546464692ed8a52ef7e0020e2db24d feature_lists md5=83529c2595ad34b08a5c5530b00a17fa
+runtime=4.30s peak_rss=347.9MB
+script sha256=350799a6501ea92e0b24517ffed55d648814405c2e6a550452163e8299ade118
+main warnings=[]
+reference warnings=[]
+PHASE 6 COMPLETE - stopping before Phase 7
+==============================================================================

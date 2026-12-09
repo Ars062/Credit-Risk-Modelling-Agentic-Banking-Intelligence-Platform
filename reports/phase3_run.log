@@ -1,0 +1,94 @@
+Features: 117 | train (20989, 117) | val (4500, 117)
+Train default rate: 0.2212 | Val default rate: 0.2213
+StratifiedGroupKFold folds: 5
+[info] xgboost not installed - skipping
+[info] lightgbm not installed - skipping
+[info] catboost not installed - skipping
+
+=== dummy_stratified ===
+  fold 1: roc_auc=0.5094 pr_auc=0.2245
+  fold 2: roc_auc=0.5080 pr_auc=0.2240
+  fold 3: roc_auc=0.4878 pr_auc=0.2174
+  fold 4: roc_auc=0.4954 pr_auc=0.2198
+  fold 5: roc_auc=0.4872 pr_auc=0.2171
+  VALIDATION: roc_auc=0.5018 pr_auc=0.2220 f1=0.2230 brier=0.3422 fittime=0.00s
+
+=== logreg_None ===
+  fold 1: roc_auc=0.7654 pr_auc=0.5440
+  fold 2: roc_auc=0.7761 pr_auc=0.5333
+  fold 3: roc_auc=0.7837 pr_auc=0.5560
+  fold 4: roc_auc=0.7650 pr_auc=0.5319
+  fold 5: roc_auc=0.7600 pr_auc=0.5180
+  VALIDATION: roc_auc=0.7628 pr_auc=0.5234 f1=0.4570 brier=0.1386 fittime=1.80s
+
+=== logreg_balanced ===
+  fold 1: roc_auc=0.7662 pr_auc=0.5441
+  fold 2: roc_auc=0.7744 pr_auc=0.5295
+  fold 3: roc_auc=0.7836 pr_auc=0.5510
+  fold 4: roc_auc=0.7650 pr_auc=0.5297
+  fold 5: roc_auc=0.7611 pr_auc=0.5180
+  VALIDATION: roc_auc=0.7637 pr_auc=0.5187 f1=0.5276 brier=0.1898 fittime=2.22s
+
+=== random_forest_None ===
+  fold 1: roc_auc=0.7676 pr_auc=0.5422
+  fold 2: roc_auc=0.7671 pr_auc=0.5303
+  fold 3: roc_auc=0.7802 pr_auc=0.5553
+  fold 4: roc_auc=0.7631 pr_auc=0.5346
+  fold 5: roc_auc=0.7649 pr_auc=0.5234
+  VALIDATION: roc_auc=0.7645 pr_auc=0.5267 f1=0.4733 brier=0.1393 fittime=1.17s
+
+=== random_forest_balanced_subsample ===
+  fold 1: roc_auc=0.7685 pr_auc=0.5449
+  fold 2: roc_auc=0.7720 pr_auc=0.5300
+  fold 3: roc_auc=0.7844 pr_auc=0.5573
+  fold 4: roc_auc=0.7640 pr_auc=0.5296
+  fold 5: roc_auc=0.7634 pr_auc=0.5194
+  VALIDATION: roc_auc=0.7665 pr_auc=0.5286 f1=0.4531 brier=0.1385 fittime=1.25s
+
+=== extra_trees_None ===
+  fold 1: roc_auc=0.7566 pr_auc=0.5188
+  fold 2: roc_auc=0.7528 pr_auc=0.5122
+  fold 3: roc_auc=0.7545 pr_auc=0.5304
+  fold 4: roc_auc=0.7429 pr_auc=0.4988
+  fold 5: roc_auc=0.7379 pr_auc=0.4961
+  VALIDATION: roc_auc=0.7480 pr_auc=0.5113 f1=0.4681 brier=0.1445 fittime=0.81s
+
+=== extra_trees_balanced_subsample ===
+  fold 1: roc_auc=0.7625 pr_auc=0.5247
+  fold 2: roc_auc=0.7542 pr_auc=0.5092
+  fold 3: roc_auc=0.7565 pr_auc=0.5321
+  fold 4: roc_auc=0.7427 pr_auc=0.4944
+  fold 5: roc_auc=0.7331 pr_auc=0.4922
+  VALIDATION: roc_auc=0.7489 pr_auc=0.5129 f1=0.4645 brier=0.1440 fittime=0.83s
+
+=== hist_gb_None ===
+  fold 1: roc_auc=0.7780 pr_auc=0.5602
+  fold 2: roc_auc=0.7893 pr_auc=0.5475
+  fold 3: roc_auc=0.7982 pr_auc=0.5745
+  fold 4: roc_auc=0.7746 pr_auc=0.5439
+  fold 5: roc_auc=0.7692 pr_auc=0.5292
+  VALIDATION: roc_auc=0.7786 pr_auc=0.5482 f1=0.4718 brier=0.1361 fittime=0.28s
+
+=== hist_gb_balanced ===
+  fold 1: roc_auc=0.7759 pr_auc=0.5613
+  fold 2: roc_auc=0.7883 pr_auc=0.5489
+  fold 3: roc_auc=0.7959 pr_auc=0.5798
+  fold 4: roc_auc=0.7720 pr_auc=0.5475
+  fold 5: roc_auc=0.7650 pr_auc=0.5192
+  VALIDATION: roc_auc=0.7795 pr_auc=0.5418 f1=0.5359 brier=0.1810 fittime=2.15s
+
+================ TOP MODELS (by validation PR-AUC) ================
+                           model  val_pr_auc  val_roc_auc  val_precision  val_recall   val_f1  val_brier  cv_pr_auc_mean  cv_pr_auc_std
+                    hist_gb_None    0.548218     0.778554       0.640275    0.373494 0.471782   0.136099        0.551076       0.015315
+                hist_gb_balanced    0.541790     0.779527       0.454545    0.652610 0.535862   0.181015        0.551335       0.019816
+random_forest_balanced_subsample    0.528563     0.766454       0.644444    0.349398 0.453125   0.138480        0.536218       0.013308
+              random_forest_None    0.526658     0.764549       0.634064    0.377510 0.473254   0.139272        0.537159       0.010908
+                     logreg_None    0.523449     0.762752       0.642987    0.354418 0.456958   0.138596        0.536630       0.012727
+                 logreg_balanced    0.518706     0.763743       0.455208    0.627510 0.527649   0.189768        0.534482       0.011694
+  extra_trees_balanced_subsample    0.512929     0.748913       0.611475    0.374498 0.464508   0.144016        0.510514       0.015929
+                extra_trees_None    0.511279     0.748029       0.602848    0.382530 0.468059   0.144536        0.511259       0.012746
+                dummy_stratified    0.221956     0.501783       0.224138    0.221888 0.223007   0.342222        0.220548       0.003142
+
+Wrote: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase3_model_comparison.csv
+Wrote: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/reports/phase3_model_comparison.json
+Artifacts: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/models/phase3

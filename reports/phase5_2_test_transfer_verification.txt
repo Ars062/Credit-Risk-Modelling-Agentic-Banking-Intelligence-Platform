@@ -1,0 +1,159 @@
+Phase 5.2 - Final Test Partition Verification (READ-ONLY)
+================================================================
+Recorded: 2026-12-09
+Host: CPU laptop, project .venv (Python 3.14.4; sklearn 1.9.0, numpy 2.3.5,
+pandas 3.0.3, scipy 1.18.0, joblib 1.5.3)
+Mode: verification + one unchanged file copy. NO model training, tuning,
+encoding, or evaluation.
+Frozen plan unchanged: primary = HistGradientBoosting (unweighted),
+threshold = 0.29, metrics/analysis plan untouched.
+
+OVERALL RESULT: PASS
+All required checks passed. test.csv was copied unchanged into
+data/processed/test.csv and the destination hash matches the expected hash.
+
+----------------------------------------------------------------
+1. SOURCE FILES (as transferred, read-only inspected)
+----------------------------------------------------------------
+Source dir        : /home/abdur/TEST_PARTITION_TRANSFER/   ($HOME/TEST_PARTITION_TRANSFER/)
+  test.csv                      1,105,879 bytes
+  TEST_PARTITION_TRANSFER_MANIFEST.txt   2,418 bytes
+
+Source SHA-256 (test.csv):
+  8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3
+
+Manifest reports:
+  Original path  : D:\credit-risk-agentic-banking\data\processed\test.csv
+  Original size  : 1,105,879 bytes
+  Original SHA-256: (same as above)
+  Copy method    : byte-for-byte Copy-Item, no modification, no regeneration
+  Partition      : original Phase 2 70/15/15 stratified grouped split
+  Group crossing : FALSE (no group crosses partitions)
+
+----------------------------------------------------------------
+2. MANIFEST READ + INTERNAL CONSISTENCY ............. PASS
+----------------------------------------------------------------
+Manifest read successfully (56 lines). It states: rows=4,511; columns=54;
+TARGET=1 count=998; TARGET=0 count=3,513; unique group_hash=4,492;
+missing cells=0; SHA-256 + size identical between original and copied file.
+Manifest values agree with the independently computed values below.
+
+----------------------------------------------------------------
+3. SHA-256 VERIFICATION ............................... PASS
+----------------------------------------------------------------
+Expected : 8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3
+Actual   : 8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3
+Result   : MATCH
+
+----------------------------------------------------------------
+4. DIMENSIONS (rows x columns) ....................... PASS
+----------------------------------------------------------------
+Expected : 4,511 rows x 54 columns
+Actual   : 4,511 rows x 54 columns
+
+----------------------------------------------------------------
+5. TARGET DISTRIBUTION ............................... PASS
+----------------------------------------------------------------
+TARGET = 1 (default)     : 998   (expected 998)
+TARGET = 0 (non-default) : 3,513 (expected 3,513)
+Total                    : 4,511
+Target values observed   : [0, 1]  (PASS)
+
+----------------------------------------------------------------
+6. UNIQUE GROUP_HASH VALUES .......................... PASS
+----------------------------------------------------------------
+Expected : 4,492
+Actual   : 4,492
+(Supplemental: unique ID = 4,511, consistent with one row per record.)
+
+----------------------------------------------------------------
+7. MISSING CELLS ..................................... PASS
+----------------------------------------------------------------
+Total NaN/missing cells across the 54 columns : 0
+
+----------------------------------------------------------------
+8. SCHEMA COMPATIBILITY (vs train.csv / validation.csv) ... PASS
+----------------------------------------------------------------
+  - Column order identical to train.csv  : TRUE
+  - Column order identical to validation.csv : TRUE
+  - Column set identical to train.csv    : TRUE
+  - Column set identical to validation.csv : TRUE
+  - Per-column dtype mismatches vs train : NONE
+  - Per-column dtype mismatches vs val   : NONE
+  - Required contract columns present    : ID, default payment next month,
+                                           group_hash (all present)
+  - Feature contract shape               : 42 numerical + 9 categorical +
+                                           3 metadata = 54 columns  (PASS)
+
+----------------------------------------------------------------
+9. GROUP_HASH OVERLAP ................................ PASS
+----------------------------------------------------------------
+  test INTERSECT train      : 0 shared group_hash values  (expected 0)
+  test INTERSECT validation : 0 shared group_hash values  (expected 0)
+No group leakage across partitions.
+
+----------------------------------------------------------------
+10. COPY TO data/processed/test.csv ................. PASS (COPIED)
+----------------------------------------------------------------
+Destination before copy : ABSENT (no overwrite; strict rule honoured)
+Method                  : cp -p (byte-for-byte, metadata preserved)
+Source -> Destination   : /home/abdur/TEST_PARTITION_TRANSFER/test.csv
+                          -> credit-risk-agentic-banking/data/processed/test.csv
+Byte comparison (cmp)   : IDENTICAL
+Source size             : 1,105,879 bytes
+Destination size        : 1,105,879 bytes
+
+----------------------------------------------------------------
+11. DESTINATION SHA-256 VERIFICATION ................ PASS
+----------------------------------------------------------------
+Destination : data/processed/test.csv
+Expected    : 8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3
+Actual      : 8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3
+Result      : MATCH (and byte-identical to source)
+
+----------------------------------------------------------------
+12. UNTOUCHED-FILE INTEGRITY (hashes only; nothing loaded)
+----------------------------------------------------------------
+MD5 matches recorded pre-task values:
+  train.csv       3afc4ca2f92380edc3c67bc7bcb9bcc0  (MATCH)
+  validation.csv  95546464692ed8a52ef7e0020e2db24d  (MATCH)
+  feature_lists.json 83529c2595ad34b08a5c5530b00a17fa  (MATCH)
+Frozen model artifact (hash only, NOT loaded/scored):
+  models/phase4/hist_gb_unweighted.joblib
+  MD5 4c856f3a339398b66219f2afc007fab7  (MATCH)
+Transformers (data/processed/transformers/): onehot_encoder.pkl,
+  standard_scaler.pkl - not modified.
+No encoded test partition was created.
+
+----------------------------------------------------------------
+CHECK SUMMARY
+----------------------------------------------------------------
+  1  Read/verify manifest                  PASS
+  2  SHA-256 vs expected                   PASS
+  3  4,511 rows / 54 columns               PASS
+  4  TARGET=1 998, TARGET=0 3,513          PASS
+  5  4,492 unique group_hash               PASS
+  6  Zero missing cells                    PASS
+  7  Schema compatible with train/val      PASS
+  8  Zero group_hash overlap (train & val) PASS
+  9  Copy unchanged to data/processed      PASS (copied)
+ 10  Destination SHA-256 matches expected  PASS
+ 11  Report saved                           PASS (this file)
+
+STRICT-RULE COMPLIANCE
+----------------------------------------------------------------
+  - No retraining / tuning:                satisfied (none performed)
+  - No encode/regenerate of test data:     satisfied (byte copy only)
+  - train/validation/transformers/models:  unchanged (hashes/timestamps OK)
+  - No model evaluation:                   satisfied (none performed)
+  - Frozen primary model & threshold 0.29: unchanged
+  - Stop if any check fails:               N/A (all checks passed)
+  - Stop after verification:               satisfied (stopped here)
+
+NOTE: an earlier transfer-verification attempt was BLOCKED because the files
+were not yet present; that failed record has been superseded by this PASS
+report after the files were placed at $HOME/TEST_PARTITION_TRANSFER/.
+
+STATUS: VERIFIED. test.csv is present at data/processed/test.csv with the
+expected SHA-256. STOPPED. Awaiting approval before the Phase 5.2 final
+test evaluation (frozen model = Phase 4 HistGB unweighted, threshold 0.29).

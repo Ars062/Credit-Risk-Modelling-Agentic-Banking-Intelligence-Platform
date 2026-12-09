@@ -1,0 +1,72 @@
+==============================================================================
+PHASE 4 - Controlled Hyperparameter Optimisation
+==============================================================================
+Environment: {"python": "3.14.4", "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43", "sklearn": "1.9.0", "numpy": "2.3.5", "pandas": "3.0.3", "scipy": "1.18.0", "joblib": "1.5.3", "cpu": "AMD Ryzen 7 8845HS", "n_cpu_os": 16, "torch": "2.12.1+cu130", "cuda_available": true, "cuda_version": "13.0", "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"}
+Note: sklearn HistGradientBoostingClassifier and RandomForestClassifier are CPU-only;
+      the RTX 4060 is NOT used to accelerate these estimators.
+
+Data: train.csv rows=20989 features=51 (42 num + 9 cat) | positive rate=0.2212 | unique groups=20960
+CV: StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42), groups=group_hash
+Folds precomputed once, reused by all models/configs: 5 folds
+  fold 1: train=16791 test=4198 group_overlap=0 test_pos_rate=0.2211
+  fold 2: train=16791 test=4198 group_overlap=0 test_pos_rate=0.2211
+  fold 3: train=16791 test=4198 group_overlap=0 test_pos_rate=0.2213
+  fold 4: train=16791 test=4198 group_overlap=0 test_pos_rate=0.2213
+  fold 5: train=16792 test=4197 group_overlap=0 test_pos_rate=0.2211
+
+Runtime estimate (from Phase 3 corrected-CV timings):
+  Hist unweighted ~0.24 s/fit, Hist balanced ~2.0 s/fit, RF ~1.0 s/fit (300 trees).
+  Budgets 30/30/20 configs x 5 folds -> approx 8-14 min total on this CPU.
+  Running searches sequentially (n_jobs=1) to avoid memory exhaustion.
+
+==============================================================================
+CANDIDATE: HistGradientBoosting (unweighted)  (budget=30 configs)
+==============================================================================
+  warnings raised during search: 0
+  configs evaluated: 30 | failed (non-finite AP): 0 | search time: 61.3s
+  BEST params: {'clf__min_samples_leaf': 30, 'clf__max_leaf_nodes': 15, 'clf__max_iter': 350, 'clf__max_depth': 12, 'clf__learning_rate': 0.05, 'clf__l2_regularization': 0.1}
+  BEST CV average_precision = 0.55881 ± 0.01516
+       ROC-AUC=0.78447 F1=0.47588 Brier=0.13395
+  Saved compressed best estimator: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/models/phase4/hist_gb_unweighted.joblib (0.12 MB)
+
+==============================================================================
+CANDIDATE: HistGradientBoosting (balanced)  (budget=30 configs)
+==============================================================================
+  warnings raised during search: 0
+  configs evaluated: 30 | failed (non-finite AP): 0 | search time: 320.7s
+  BEST params: {'clf__min_samples_leaf': 20, 'clf__max_leaf_nodes': 63, 'clf__max_iter': 150, 'clf__max_depth': 5, 'clf__learning_rate': 0.1, 'clf__l2_regularization': 1.0}
+  BEST CV average_precision = 0.55668 ± 0.01980
+       ROC-AUC=0.78303 F1=0.53379 Brier=0.17723
+  Saved compressed best estimator: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/models/phase4/hist_gb_balanced.joblib (0.12 MB)
+
+==============================================================================
+CANDIDATE: RandomForest (unweighted)  (budget=20 configs)
+==============================================================================
+  warnings raised during search: 0
+  configs evaluated: 20 | failed (non-finite AP): 0 | search time: 195.1s
+  BEST params: {'clf__n_estimators': 500, 'clf__min_samples_split': 5, 'clf__min_samples_leaf': 10, 'clf__max_features': 0.5, 'clf__max_depth': 10, 'clf__bootstrap': True}
+  BEST CV average_precision = 0.56108 ± 0.01684
+       ROC-AUC=0.78469 F1=0.47844 Brier=0.13381
+  Saved compressed best estimator: /home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking/models/phase4/random_forest_unweighted.joblib (7.48 MB)
+
+==============================================================================
+SUMMARY - baseline vs tuned (CV means)
+==============================================================================
+HistGradientBoosting (unweighted):
+   AP    baseline=0.55108 -> tuned=0.55881 (Δ=+0.00773)
+   ROC   baseline=0.78186 -> tuned=0.78447 (Δ=+0.00260)
+   F1    baseline=0.47759 -> tuned=0.47588 (Δ=-0.00170)
+   Brier baseline=0.13453 -> tuned=0.13395 (Δ=-0.00057)
+HistGradientBoosting (balanced):
+   AP    baseline=0.55134 -> tuned=0.55668 (Δ=+0.00535)
+   ROC   baseline=0.77942 -> tuned=0.78303 (Δ=+0.00361)
+   F1    baseline=0.53084 -> tuned=0.53379 (Δ=+0.00295)
+   Brier baseline=0.17573 -> tuned=0.17723 (Δ=+0.00149)
+RandomForest (unweighted):
+   AP    baseline=0.53848 -> tuned=0.56108 (Δ=+0.02260)
+   ROC   baseline=0.76964 -> tuned=0.78469 (Δ=+0.01505)
+   F1    baseline=0.47451 -> tuned=0.47844 (Δ=+0.00392)
+   Brier baseline=0.13757 -> tuned=0.13381 (Δ=-0.00375)
+
+Total wall time: 580.7s
+Wrote phase4_search_results.csv/.json, phase4_best_models.json, 2 PNGs.
