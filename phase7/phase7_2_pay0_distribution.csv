@@ -1,0 +1,127 @@
+partition,segment_id,segment_name,PAY_0,n,pct_of_segment
+train,S1,Severe delinquency,-2,57,0.9769
+train,S1,Severe delinquency,-1,665,11.3967
+train,S1,Severe delinquency,0,1550,26.5638
+train,S1,Severe delinquency,1,1390,23.8218
+train,S1,Severe delinquency,2,1840,31.5338
+train,S1,Severe delinquency,3,225,3.856
+train,S1,Severe delinquency,4,60,1.0283
+train,S1,Severe delinquency,5,20,0.3428
+train,S1,Severe delinquency,6,6,0.1028
+train,S1,Severe delinquency,7,8,0.1371
+train,S1,Severe delinquency,8,14,0.2399
+train,S2,Moderate delinquency,-2,0,0.0
+train,S2,Moderate delinquency,-1,0,0.0
+train,S2,Moderate delinquency,0,0,0.0
+train,S2,Moderate delinquency,1,1177,100.0
+train,S2,Moderate delinquency,2,0,0.0
+train,S2,Moderate delinquency,3,0,0.0
+train,S2,Moderate delinquency,4,0,0.0
+train,S2,Moderate delinquency,5,0,0.0
+train,S2,Moderate delinquency,6,0,0.0
+train,S2,Moderate delinquency,7,0,0.0
+train,S2,Moderate delinquency,8,0,0.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",-2,2,0.1248
+train,S3,"High utilisation, weak payment (no negative-bill months)",-1,24,1.4972
+train,S3,"High utilisation, weak payment (no negative-bill months)",0,1577,98.378
+train,S3,"High utilisation, weak payment (no negative-bill months)",1,0,0.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",2,0,0.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",3,0,0.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",4,0,0.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",5,0,0.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",6,0,0.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",7,0,0.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",8,0,0.0
+train,S4,Lower credit-limit segment,-2,112,5.0337
+train,S4,Lower credit-limit segment,-1,390,17.5281
+train,S4,Lower credit-limit segment,0,1723,77.4382
+train,S4,Lower credit-limit segment,1,0,0.0
+train,S4,Lower credit-limit segment,2,0,0.0
+train,S4,Lower credit-limit segment,3,0,0.0
+train,S4,Lower credit-limit segment,4,0,0.0
+train,S4,Lower credit-limit segment,5,0,0.0
+train,S4,Lower credit-limit segment,6,0,0.0
+train,S4,Lower credit-limit segment,7,0,0.0
+train,S4,Lower credit-limit segment,8,0,0.0
+train,S5,Low utilisation,-2,1722,24.8234
+train,S5,Low utilisation,-1,2793,40.2624
+train,S5,Low utilisation,0,2422,34.9142
+train,S5,Low utilisation,1,0,0.0
+train,S5,Low utilisation,2,0,0.0
+train,S5,Low utilisation,3,0,0.0
+train,S5,Low utilisation,4,0,0.0
+train,S5,Low utilisation,5,0,0.0
+train,S5,Low utilisation,6,0,0.0
+train,S5,Low utilisation,7,0,0.0
+train,S5,Low utilisation,8,0,0.0
+train,S6,Other behavioural profiles,-2,48,1.4944
+train,S6,Other behavioural profiles,-1,124,3.8605
+train,S6,Other behavioural profiles,0,3040,94.6451
+train,S6,Other behavioural profiles,1,0,0.0
+train,S6,Other behavioural profiles,2,0,0.0
+train,S6,Other behavioural profiles,3,0,0.0
+train,S6,Other behavioural profiles,4,0,0.0
+train,S6,Other behavioural profiles,5,0,0.0
+train,S6,Other behavioural profiles,6,0,0.0
+train,S6,Other behavioural profiles,7,0,0.0
+train,S6,Other behavioural profiles,8,0,0.0
+validation,S1,Severe delinquency,-2,12,0.9167
+validation,S1,Severe delinquency,-1,133,10.1604
+validation,S1,Severe delinquency,0,356,27.1963
+validation,S1,Severe delinquency,1,318,24.2934
+validation,S1,Severe delinquency,2,420,32.0856
+validation,S1,Severe delinquency,3,51,3.8961
+validation,S1,Severe delinquency,4,8,0.6112
+validation,S1,Severe delinquency,5,3,0.2292
+validation,S1,Severe delinquency,6,4,0.3056
+validation,S1,Severe delinquency,8,4,0.3056
+validation,S2,Moderate delinquency,-2,0,0.0
+validation,S2,Moderate delinquency,-1,0,0.0
+validation,S2,Moderate delinquency,0,0,0.0
+validation,S2,Moderate delinquency,1,258,100.0
+validation,S2,Moderate delinquency,2,0,0.0
+validation,S2,Moderate delinquency,3,0,0.0
+validation,S2,Moderate delinquency,4,0,0.0
+validation,S2,Moderate delinquency,5,0,0.0
+validation,S2,Moderate delinquency,6,0,0.0
+validation,S2,Moderate delinquency,8,0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",-2,0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",-1,4,1.1696
+validation,S3,"High utilisation, weak payment (no negative-bill months)",0,338,98.8304
+validation,S3,"High utilisation, weak payment (no negative-bill months)",1,0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",2,0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",3,0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",4,0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",5,0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",6,0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",8,0,0.0
+validation,S4,Lower credit-limit segment,-2,27,5.4326
+validation,S4,Lower credit-limit segment,-1,84,16.9014
+validation,S4,Lower credit-limit segment,0,386,77.666
+validation,S4,Lower credit-limit segment,1,0,0.0
+validation,S4,Lower credit-limit segment,2,0,0.0
+validation,S4,Lower credit-limit segment,3,0,0.0
+validation,S4,Lower credit-limit segment,4,0,0.0
+validation,S4,Lower credit-limit segment,5,0,0.0
+validation,S4,Lower credit-limit segment,6,0,0.0
+validation,S4,Lower credit-limit segment,8,0,0.0
+validation,S5,Low utilisation,-2,360,25.641
+validation,S5,Low utilisation,-1,557,39.6724
+validation,S5,Low utilisation,0,487,34.6866
+validation,S5,Low utilisation,1,0,0.0
+validation,S5,Low utilisation,2,0,0.0
+validation,S5,Low utilisation,3,0,0.0
+validation,S5,Low utilisation,4,0,0.0
+validation,S5,Low utilisation,5,0,0.0
+validation,S5,Low utilisation,6,0,0.0
+validation,S5,Low utilisation,8,0,0.0
+validation,S6,Other behavioural profiles,-2,14,2.029
+validation,S6,Other behavioural profiles,-1,22,3.1884
+validation,S6,Other behavioural profiles,0,654,94.7826
+validation,S6,Other behavioural profiles,1,0,0.0
+validation,S6,Other behavioural profiles,2,0,0.0
+validation,S6,Other behavioural profiles,3,0,0.0
+validation,S6,Other behavioural profiles,4,0,0.0
+validation,S6,Other behavioural profiles,5,0,0.0
+validation,S6,Other behavioural profiles,6,0,0.0
+validation,S6,Other behavioural profiles,8,0,0.0

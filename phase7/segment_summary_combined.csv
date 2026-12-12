@@ -1,0 +1,13 @@
+partition,segment_id,segment_name,raw_match_n,raw_match_pct,final_n,final_pct,size_band,default_count,default_rate_pct,limit_mean,limit_median,avg_utilisation_mean,avg_utilisation_median,avg_repayment_delay_mean,avg_repayment_delay_median,max_repayment_delay_mean,max_repayment_delay_median,n_delayed_months_mean,pct_pay0_ge1,pct_pay0_ge2,avg_payment_to_bill_ratio_mean,avg_payment_to_bill_ratio_median,pct_negative_bill_months
+train,S1,Severe delinquency,5835,27.8003,5835,27.8003,OK,2717,46.5638,113098.89,80000.0,0.515675,0.549789,0.9718,0.6667,2.243,2.0,2.7798,61.0626,37.2408,-0.024887,0.054174,3.2734
+train,S2,Moderate delinquency,1177,5.6077,1177,5.6077,OK,288,24.469,200977.06,180000.0,0.034659,0.001833,0.169,0.1667,1.0,1.0,1.0136,100.0,0.0,-13.861873,0.0,24.2991
+train,S3,"High utilisation, weak payment (no negative-bill months)",3164,15.0746,1603,7.6373,OK,218,13.5995,120734.67,90000.0,0.927465,0.907833,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.046099,0.041062,0.0
+train,S4,Lower credit-limit segment,5334,25.4133,2225,10.6008,OK,368,16.5393,38332.58,50000.0,0.441779,0.4677,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.646155,0.083486,6.1573
+train,S5,Low utilisation,10722,51.0839,6937,33.0506,OK,747,10.7683,251262.79,230000.0,0.068745,0.032741,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.415914,0.656392,9.9611
+train,S6,Other behavioural profiles,20989,100.0,3212,15.3033,OK,304,9.4645,190140.1,160000.0,0.560432,0.558771,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.428898,0.044542,1.868
+validation,S1,Severe delinquency,1309,29.0889,1309,29.0889,OK,587,44.8434,112406.42,80000.0,0.530721,0.573263,0.9665,0.6667,2.2483,2.0,2.7372,61.7265,37.4332,1.497184,0.052392,3.5905
+validation,S2,Moderate delinquency,258,5.7333,258,5.7333,OK,67,25.969,215000.0,200000.0,0.032964,0.001503,0.1712,0.1667,1.0,1.0,1.0271,100.0,0.0,-6.29669,0.0,25.1938
+validation,S3,"High utilisation, weak payment (no negative-bill months)",708,15.7333,342,7.6,OK,54,15.7895,131140.35,100000.0,0.929243,0.910934,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.04588,0.041098,0.0
+validation,S4,Lower credit-limit segment,1186,26.3556,497,11.0444,OK,74,14.8893,38752.52,50000.0,0.41948,0.419483,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.76428,0.10581,4.6278
+validation,S5,Low utilisation,2244,49.8667,1404,31.2,OK,159,11.3248,240576.92,210000.0,0.068847,0.033463,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-22.026346,0.571778,8.6182
+validation,S6,Other behavioural profiles,4500,100.0,690,15.3333,OK,55,7.971,192014.49,160000.0,0.559185,0.562388,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.464198,0.045182,2.1739

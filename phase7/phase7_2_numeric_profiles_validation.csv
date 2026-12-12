@@ -1,0 +1,73 @@
+partition,segment_id,segment_name,feature,feature_label,n,mean,std,min,p25,median,p75,p90,max
+validation,S1,Severe delinquency,LIMIT_BAL,Credit limit,1309,112406.417112,102916.639563,10000.0,40000.0,80000.0,160000.0,250000.0,580000.0
+validation,S1,Severe delinquency,avg_credit_utilisation,Average utilisation,1309,0.530721,0.351117,-0.017622,0.188478,0.573263,0.849923,0.958928,1.786336
+validation,S1,Severe delinquency,max_repayment_delay,Maximum repayment delay,1309,2.248281,0.800568,2.0,2.0,2.0,2.0,3.0,8.0
+validation,S1,Severe delinquency,avg_repayment_delay,Average repayment delay,1309,0.966504,0.823162,0.3333,0.3333,0.6667,1.3333,2.0,6.0
+validation,S1,Severe delinquency,n_delayed_months,Delayed months,1309,2.737204,1.779427,1.0,1.0,2.0,4.0,6.0,6.0
+validation,S1,Severe delinquency,n_revolving_months,Revolving months,1309,2.568373,1.917474,0.0,0.0,3.0,4.0,5.0,5.0
+validation,S1,Severe delinquency,avg_payment_to_bill_ratio,Average payment-to-bill ratio,1309,1.497184,57.362167,-671.680402,0.037074,0.052392,0.124533,0.984233,1909.017724
+validation,S1,Severe delinquency,n_negative_bill_months,Negative-bill months,1309,0.056532,0.345146,0.0,0.0,0.0,0.0,0.0,5.0
+validation,S1,Severe delinquency,total_bill_amount,Total bill amount,1309,284854.721161,356417.602178,-3172.0,65836.0,166556.0,352958.0,708233.4,2973797.0
+validation,S1,Severe delinquency,total_payment_amount,Total payment amount,1309,19420.937357,29499.479991,0.0,6400.0,10810.0,21449.0,39857.2,387943.0
+validation,S1,Severe delinquency,BILL_AMT1,Latest bill amount,1309,50790.682964,64514.883307,-1883.0,9739.0,26846.0,66459.0,128730.4,548551.0
+validation,S1,Severe delinquency,PAY_AMT1,Latest payment amount,1309,3362.251337,9357.44664,0.0,0.0,1700.0,3500.0,7248.6,232557.0
+validation,S2,Moderate delinquency,LIMIT_BAL,Credit limit,258,215000.0,134185.103582,10000.0,110000.0,200000.0,300000.0,380000.0,720000.0
+validation,S2,Moderate delinquency,avg_credit_utilisation,Average utilisation,258,0.032964,0.100461,-0.1,0.0,0.001503,0.015371,0.067147,0.796292
+validation,S2,Moderate delinquency,max_repayment_delay,Maximum repayment delay,258,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+validation,S2,Moderate delinquency,avg_repayment_delay,Average repayment delay,258,0.171221,0.040006,0.1667,0.1667,0.1667,0.1667,0.1667,0.6667
+validation,S2,Moderate delinquency,n_delayed_months,Delayed months,258,1.027132,0.240056,1.0,1.0,1.0,1.0,1.0,4.0
+validation,S2,Moderate delinquency,n_revolving_months,Revolving months,258,0.550388,1.112093,0.0,0.0,0.0,0.0,2.0,4.0
+validation,S2,Moderate delinquency,avg_payment_to_bill_ratio,Average payment-to-bill ratio,258,-6.29669,27.630263,-183.665065,0.0,0.0,0.541422,1.696062,45.684123
+validation,S2,Moderate delinquency,n_negative_bill_months,Negative-bill months,258,0.724806,1.52216,0.0,0.0,0.0,0.75,3.0,6.0
+validation,S2,Moderate delinquency,total_bill_amount,Total bill amount,258,31179.112403,101439.674249,-65382.0,0.0,1877.5,17363.0,56856.5,824270.0
+validation,S2,Moderate delinquency,total_payment_amount,Total payment amount,258,18846.70155,43199.41766,0.0,0.0,3023.0,15430.0,51141.0,380058.0
+validation,S2,Moderate delinquency,BILL_AMT1,Latest bill amount,258,2710.585271,20332.52709,-6676.0,0.0,0.0,0.0,123.8,265044.0
+validation,S2,Moderate delinquency,PAY_AMT1,Latest payment amount,258,4619.344961,19335.084046,0.0,0.0,0.0,1518.25,7274.7,184212.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",LIMIT_BAL,Credit limit,342,131140.350877,111996.743553,10000.0,50000.0,100000.0,180000.0,280000.0,600000.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",avg_credit_utilisation,Average utilisation,342,0.929243,0.129108,0.800014,0.860345,0.910934,0.973295,1.01029,2.071985
+validation,S3,"High utilisation, weak payment (no negative-bill months)",max_repayment_delay,Maximum repayment delay,342,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",avg_repayment_delay,Average repayment delay,342,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",n_delayed_months,Delayed months,342,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",n_revolving_months,Revolving months,342,5.988304,0.107671,5.0,6.0,6.0,6.0,6.0,6.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",avg_payment_to_bill_ratio,Average payment-to-bill ratio,342,0.04588,0.013207,0.023349,0.037793,0.041098,0.048431,0.065803,0.093308
+validation,S3,"High utilisation, weak payment (no negative-bill months)",n_negative_bill_months,Negative-bill months,342,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",total_bill_amount,Total bill amount,342,728818.061404,629567.153563,58345.0,260718.0,540989.5,1010498.5,1603250.3,3148839.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",total_payment_amount,Total payment amount,342,30602.394737,27649.705674,4000.0,11711.0,22324.0,39293.5,62848.8,242364.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",BILL_AMT1,Latest bill amount,342,129823.125731,113459.364076,9018.0,47486.0,98279.0,175104.25,281846.3,626648.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",PAY_AMT1,Latest payment amount,342,5986.24269,10340.237136,1000.0,2041.0,4000.0,7343.75,11230.2,180000.0
+validation,S4,Lower credit-limit segment,LIMIT_BAL,Credit limit,497,38752.515091,14200.931319,10000.0,20000.0,50000.0,50000.0,50000.0,50000.0
+validation,S4,Lower credit-limit segment,avg_credit_utilisation,Average utilisation,497,0.41948,0.289097,-0.021417,0.166708,0.419483,0.637653,0.772159,2.387108
+validation,S4,Lower credit-limit segment,max_repayment_delay,Maximum repayment delay,497,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S4,Lower credit-limit segment,avg_repayment_delay,Average repayment delay,497,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S4,Lower credit-limit segment,n_delayed_months,Delayed months,497,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S4,Lower credit-limit segment,n_revolving_months,Revolving months,497,4.273642,2.240925,0.0,3.0,6.0,6.0,6.0,6.0
+validation,S4,Lower credit-limit segment,avg_payment_to_bill_ratio,Average payment-to-bill ratio,497,0.76428,3.704524,-26.93591,0.044971,0.10581,0.450848,1.815663,46.590642
+validation,S4,Lower credit-limit segment,n_negative_bill_months,Negative-bill months,497,0.092555,0.49948,0.0,0.0,0.0,0.0,0.0,5.0
+validation,S4,Lower credit-limit segment,total_bill_amount,Total bill amount,497,94186.255533,70714.308908,-2570.0,34665.0,82896.0,141679.0,201585.6,300314.0
+validation,S4,Lower credit-limit segment,total_payment_amount,Total payment amount,497,13767.108652,15090.677292,0.0,5071.0,8169.0,17302.0,32197.8,116822.0
+validation,S4,Lower credit-limit segment,BILL_AMT1,Latest bill amount,497,21539.390342,18465.608681,-201.0,5247.0,17219.0,38487.0,48523.8,97348.0
+validation,S4,Lower credit-limit segment,PAY_AMT1,Latest payment amount,497,2701.867203,4153.080066,0.0,1205.0,1700.0,2283.0,5000.0,33895.0
+validation,S5,Low utilisation,LIMIT_BAL,Credit limit,1404,240576.923077,119992.969301,60000.0,150000.0,210000.0,310000.0,410000.0,750000.0
+validation,S5,Low utilisation,avg_credit_utilisation,Average utilisation,1404,0.068847,0.078726,-0.023335,0.008327,0.033463,0.105556,0.201272,0.294393
+validation,S5,Low utilisation,max_repayment_delay,Maximum repayment delay,1404,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S5,Low utilisation,avg_repayment_delay,Average repayment delay,1404,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S5,Low utilisation,n_delayed_months,Delayed months,1404,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S5,Low utilisation,n_revolving_months,Revolving months,1404,2.096866,2.43121,0.0,0.0,1.0,5.0,6.0,6.0
+validation,S5,Low utilisation,avg_payment_to_bill_ratio,Average payment-to-bill ratio,1404,-22.026346,463.626597,-13727.47793,0.053109,0.571778,1.565922,3.613889,265.174532
+validation,S5,Low utilisation,n_negative_bill_months,Negative-bill months,1404,0.180199,0.700987,0.0,0.0,0.0,0.0,0.0,6.0
+validation,S5,Low utilisation,total_bill_amount,Total bill amount,1404,95077.665242,132549.140117,-53204.0,10828.25,44505.0,123843.25,258231.2,1198485.0
+validation,S5,Low utilisation,total_payment_amount,Total payment amount,1404,37369.89886,58101.836899,0.0,5695.0,16023.5,43454.5,96867.1,539828.0
+validation,S5,Low utilisation,BILL_AMT1,Latest bill amount,1404,20458.481481,37185.096406,-331.0,1129.0,6312.0,24442.25,56531.6,470400.0
+validation,S5,Low utilisation,PAY_AMT1,Latest payment amount,1404,6056.12037,13780.543221,0.0,539.75,2000.0,5002.0,14061.9,164820.0
+validation,S6,Other behavioural profiles,LIMIT_BAL,Credit limit,690,192014.492754,120549.659474,60000.0,100000.0,160000.0,250000.0,360000.0,730000.0
+validation,S6,Other behavioural profiles,avg_credit_utilisation,Average utilisation,690,0.559185,0.15735,0.300002,0.419734,0.562388,0.691861,0.76813,1.022667
+validation,S6,Other behavioural profiles,max_repayment_delay,Maximum repayment delay,690,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S6,Other behavioural profiles,avg_repayment_delay,Average repayment delay,690,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S6,Other behavioural profiles,n_delayed_months,Delayed months,690,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+validation,S6,Other behavioural profiles,n_revolving_months,Revolving months,690,5.672464,0.909534,0.0,6.0,6.0,6.0,6.0,6.0
+validation,S6,Other behavioural profiles,avg_payment_to_bill_ratio,Average payment-to-bill ratio,690,0.464198,3.55142,-21.541508,0.037212,0.045182,0.0964,0.443932,42.516103
+validation,S6,Other behavioural profiles,n_negative_bill_months,Negative-bill months,690,0.028986,0.213548,0.0,0.0,0.0,0.0,0.0,3.0
+validation,S6,Other behavioural profiles,total_bill_amount,Total bill amount,690,633066.391304,439895.094558,131880.0,318912.25,504120.0,823218.0,1203780.1,3023340.0
+validation,S6,Other behavioural profiles,total_payment_amount,Total payment amount,690,54986.550725,76476.159665,3400.0,16673.25,29479.5,56451.75,124133.9,631461.0
+validation,S6,Other behavioural profiles,BILL_AMT1,Latest bill amount,690,126978.371014,93531.527514,-3549.0,64412.75,99515.0,168245.25,234565.8,746814.0
+validation,S6,Other behavioural profiles,PAY_AMT1,Latest payment amount,690,9392.904348,20775.613352,0.0,3000.0,5000.0,8130.0,15000.0,276698.0

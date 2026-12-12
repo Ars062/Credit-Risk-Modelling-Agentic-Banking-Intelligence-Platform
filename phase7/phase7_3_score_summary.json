@@ -1,0 +1,61 @@
+{
+  "alignment": {
+    "group_hash_match": true,
+    "id_one_to_one": true,
+    "rows": 4500,
+    "target_match": true
+  },
+  "existing_formal_risk_bands": {
+    "defined": false,
+    "note": "No formal risk bands documented; deciles and fixed bands are descriptive analysis bands."
+  },
+  "frozen_model_loaded": false,
+  "no_training_scores_available": true,
+  "outputs": [
+    "phase7/phase7_3_segment_score_analysis.csv",
+    "phase7/phase7_3_score_deciles.csv",
+    "phase7/phase7_3_score_fixed_bands.csv",
+    "phase7/phase7_3_segment_flag_crosstab.csv",
+    "phase7/phase7_3_score_distribution_by_segment.png",
+    "phase7/phase7_3_score_band_default_rate.png",
+    "phase7/phase7_3_segment_flag_default_rates.png",
+    "phase7/PHASE_7_3_MODEL_SCORE_ANALYSIS.md"
+  ],
+  "overall": {
+    "brier": 0.13577,
+    "default_capture_pct": 55.3213,
+    "flagged_default_n": 551,
+    "flagged_default_rate_pct": 54.0726,
+    "flagged_n": 1019,
+    "flagged_pct": 22.6444,
+    "log_loss": 0.430921,
+    "n": 4500,
+    "negative_n": 3504,
+    "positive_n": 996,
+    "prevalence_pct": 22.1333,
+    "prob_max": 0.808006,
+    "prob_mean": 0.22548,
+    "prob_median": 0.152549,
+    "prob_min": 0.018124,
+    "unflagged_default_n": 445,
+    "unflagged_default_rate_pct": 12.7837
+  },
+  "phase": "7.3",
+  "phase5_2_test_artifacts_accessed": false,
+  "score_artifact": {
+    "bytes": 373076,
+    "md5": "3191387b50a6a7bc29b4254a3f03a44d",
+    "path": "reports/phase6_shap_sample_metadata.csv",
+    "sha256": "f9f24a21251ee241b255df1c66aed956b8ca318de976779a6ee57c2cb09e9689"
+  },
+  "score_artifact_id_unique": true,
+  "score_artifact_rows": 4500,
+  "segment_count": 6,
+  "status": "PASS",
+  "test_partition_accessed": false,
+  "threshold": {
+    "provenance": "Phase 5 validation-selected frozen review threshold",
+    "role": "descriptive review flag only; not tuned or used for decisions",
+    "value": 0.29
+  }
+}

@@ -1,0 +1,13 @@
+segment_id,segment_name,flagged_at_0_29,n,pct_of_segment,default_count,default_rate_pct
+S1,Severe delinquency,0,419,32.0092,87,20.7637
+S1,Severe delinquency,1,890,67.9908,500,56.1798
+S2,Moderate delinquency,0,167,64.7287,29,17.3653
+S2,Moderate delinquency,1,91,35.2713,38,41.7582
+S3,"High utilisation, weak payment (no negative-bill months)",0,341,99.7076,54,15.8358
+S3,"High utilisation, weak payment (no negative-bill months)",1,1,0.2924,0,0.0
+S4,Lower credit-limit segment,0,483,97.1831,73,15.1139
+S4,Lower credit-limit segment,1,14,2.8169,1,7.1429
+S5,Low utilisation,0,1383,98.5043,148,10.7014
+S5,Low utilisation,1,21,1.4957,11,52.381
+S6,Other behavioural profiles,0,688,99.7101,54,7.8488
+S6,Other behavioural profiles,1,2,0.2899,1,50.0

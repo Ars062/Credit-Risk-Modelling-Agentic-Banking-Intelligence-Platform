@@ -1,0 +1,123 @@
+{
+  "allowed_inputs": [
+    "max_repayment_delay",
+    "avg_credit_utilisation",
+    "avg_payment_to_bill_ratio",
+    "n_negative_bill_months",
+    "LIMIT_BAL"
+  ],
+  "created_utc": "2026-12-09T06:21:55.508068+00:00",
+  "dataset": "UCI Taiwan credit-card (historical public research data)",
+  "forbidden_inputs": [
+    "default payment next month",
+    "ID",
+    "group_hash",
+    "SEX",
+    "AGE",
+    "EDUCATION",
+    "MARRIAGE"
+  ],
+  "formula_references": {
+    "LIMIT_BAL": "raw UCI feature",
+    "avg_credit_utilisation": "scripts/preprocess.py:181-186 (mean BILL_AMT_i / LIMIT_BAL)",
+    "avg_payment_to_bill_ratio": "scripts/preprocess.py:188-202 (mean monthly PAY_AMT_i / BILL_AMT_i; zero bill -> 0)",
+    "max_repayment_delay": "scripts/preprocess.py:167-172 (max of clipped PAY_0, PAY_2..PAY_6)",
+    "n_negative_bill_months": "scripts/preprocess.py:210-218 (count BILL_AMT_i < 0)"
+  },
+  "group_hash_column": "group_hash",
+  "id_column": "ID",
+  "negative_bill_exclusion": "n_negative_bill_months == 0",
+  "notes": [
+    "0.80 is a descriptive segmentation heuristic, not a regulatory or validated threshold.",
+    "S3 uses the unweighted average of six monthly ratios, not total payments / total bills.",
+    "No target, ID, group_hash, or protected demographic attribute is a Stage A input."
+  ],
+  "phase": "7.1",
+  "precedence": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "seed": 42,
+  "segments": [
+    {
+      "rule": "max_repayment_delay >= 2",
+      "segment_id": "S1",
+      "segment_name": "Severe delinquency"
+    },
+    {
+      "rule": "max_repayment_delay == 1",
+      "segment_id": "S2",
+      "segment_name": "Moderate delinquency"
+    },
+    {
+      "rule": "avg_credit_utilisation >= 0.80 AND avg_payment_to_bill_ratio < 0.10 AND n_negative_bill_months == 0",
+      "segment_id": "S3",
+      "segment_name": "High utilisation, weak payment (no negative-bill months)"
+    },
+    {
+      "rule": "LIMIT_BAL <= 50000",
+      "segment_id": "S4",
+      "segment_name": "Lower credit-limit segment"
+    },
+    {
+      "rule": "avg_credit_utilisation <= 0.30",
+      "segment_id": "S5",
+      "segment_name": "Low utilisation"
+    },
+    {
+      "rule": "fallback (remaining rows)",
+      "segment_id": "S6",
+      "segment_name": "Other behavioural profiles"
+    }
+  ],
+  "selected_utilisation_cut": 0.8,
+  "source_data": {
+    "features": {
+      "bytes": 3227,
+      "md5": "83529c2595ad34b08a5c5530b00a17fa",
+      "sha256": "5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828"
+    },
+    "model": {
+      "bytes": 124126,
+      "md5": "4c856f3a339398b66219f2afc007fab7",
+      "sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6"
+    },
+    "train": {
+      "bytes": 5139112,
+      "md5": "3afc4ca2f92380edc3c67bc7bcb9bcc0",
+      "sha256": "fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d"
+    },
+    "validation": {
+      "bytes": 1100789,
+      "md5": "95546464692ed8a52ef7e0020e2db24d",
+      "sha256": "0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63"
+    }
+  },
+  "target": "default payment next month",
+  "utilisation_threshold_comparison": [
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.886
+  ],
+  "version": "7.1.1",
+  "warning_bands": [
+    {
+      "band": "CRITICAL",
+      "definition": "segment share < 1% of partition"
+    },
+    {
+      "band": "SMALL",
+      "definition": "segment share >= 1% and < 5% of partition"
+    },
+    {
+      "band": "OK",
+      "definition": "segment share >= 5% of partition"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+==============================================================================
+PHASE 7.3 - EXISTING VALIDATION SCORE ANALYSIS
+==============================================================================
+started_utc: 2026-12-09T06:31:07.397361+00:00
+test_partition_accessed: false
+frozen_model_loaded: false
+Phase 6 score metadata verified: 4,500 rows; ID/target/group_hash align 1:1 with validation.
+{
+  "n": 4500,
+  "positive_n": 996,
+  "negative_n": 3504,
+  "prevalence_pct": 22.1333,
+  "prob_min": 0.018124,
+  "prob_mean": 0.22548,
+  "prob_median": 0.152549,
+  "prob_max": 0.808006,
+  "brier": 0.13577,
+  "log_loss": 0.430921,
+  "flagged_n": 1019,
+  "flagged_pct": 22.6444,
+  "flagged_default_n": 551,
+  "flagged_default_rate_pct": 54.0726,
+  "unflagged_default_n": 445,
+  "unflagged_default_rate_pct": 12.7837,
+  "default_capture_pct": 55.3213
+}
+Phase 7.3 outputs written.
+DONE

@@ -1,0 +1,13 @@
+partition,segment_id,segment_name,n,share_pct,default_count,default_rate_pct,limit_median,utilisation_median,utilisation_p90,max_delay_median,avg_delay_mean,payment_ratio_median,negative_bill_pct,total_bill_median,total_payment_median
+train,S1,Severe delinquency,5835,27.8003,2717,46.5638,80000.0,0.549789,0.952849,2.0,0.9718,0.054174,3.2734,155302.0,10100.0
+train,S2,Moderate delinquency,1177,5.6077,288,24.469,180000.0,0.001833,0.088016,1.0,0.169,0.0,24.2991,2000.0,2981.0
+train,S3,"High utilisation, weak payment (no negative-bill months)",1603,7.6373,218,13.5995,90000.0,0.907833,1.011459,0.0,0.0,0.041062,0.0,491226.0,21100.0
+train,S4,Lower credit-limit segment,2225,10.6008,368,16.5393,50000.0,0.4677,0.771427,0.0,0.0,0.083486,6.1573,91119.0,8167.0
+train,S5,Low utilisation,6937,33.0506,747,10.7683,230000.0,0.032741,0.205682,0.0,0.0,0.656392,9.9611,44064.0,17826.0
+train,S6,Other behavioural profiles,3212,15.3033,304,9.4645,160000.0,0.558771,0.764265,0.0,0.0,0.044542,1.868,504929.5,28160.0
+validation,S1,Severe delinquency,1309,29.0889,587,44.8434,80000.0,0.573263,0.958928,2.0,0.9665,0.052392,3.5905,166556.0,10810.0
+validation,S2,Moderate delinquency,258,5.7333,67,25.969,200000.0,0.001503,0.067147,1.0,0.1712,0.0,25.1938,1877.5,3023.0
+validation,S3,"High utilisation, weak payment (no negative-bill months)",342,7.6,54,15.7895,100000.0,0.910934,1.01029,0.0,0.0,0.041098,0.0,540989.5,22324.0
+validation,S4,Lower credit-limit segment,497,11.0444,74,14.8893,50000.0,0.419483,0.772159,0.0,0.0,0.10581,4.6278,82896.0,8169.0
+validation,S5,Low utilisation,1404,31.2,159,11.3248,210000.0,0.033463,0.201272,0.0,0.0,0.571778,8.6182,44505.0,16023.5
+validation,S6,Other behavioural profiles,690,15.3333,55,7.971,160000.0,0.562388,0.76813,0.0,0.0,0.045182,2.1739,504120.0,29479.5

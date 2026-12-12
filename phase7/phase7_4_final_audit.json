@@ -1,0 +1,406 @@
+{
+  "audit_date_utc": "2026-12-09T06:31:58.185904+00:00",
+  "checks": {
+    "A01": {
+      "check": "Phase 7.1 checks",
+      "evidence": {
+        "check_count": 16,
+        "expected_check_count": 16,
+        "phase7_1_status": "PASS"
+      },
+      "status": "PASS"
+    },
+    "A02": {
+      "check": "Assignment integrity",
+      "evidence": {
+        "columns": [
+          "ID",
+          "segment_id",
+          "segment_name"
+        ],
+        "target_absent_from_assignments": true,
+        "train_rows": 20989,
+        "train_sha256": "ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3",
+        "validation_rows": 4500,
+        "validation_sha256": "07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef"
+      },
+      "status": "PASS"
+    },
+    "A03": {
+      "check": "Phase 7.2 profiling outputs",
+      "evidence": {
+        "expected_profile_rows": 12,
+        "profile_rows": 12,
+        "segment_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      "status": "PASS"
+    },
+    "A04": {
+      "check": "Score provenance and alignment",
+      "evidence": {
+        "alignment": {
+          "group_hash_match": true,
+          "id_one_to_one": true,
+          "rows": 4500,
+          "target_match": true
+        },
+        "decile_rows": 10,
+        "fixed_band_rows": 10,
+        "score_md5": "3191387b50a6a7bc29b4254a3f03a44d",
+        "score_rows": 4500,
+        "segment_rows": 6
+      },
+      "status": "PASS"
+    },
+    "A05": {
+      "check": "Frozen model not loaded or changed",
+      "evidence": {
+        "fit_or_tuning_issues": [],
+        "model_load_issues": [],
+        "model_sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6"
+      },
+      "status": "PASS"
+    },
+    "A06": {
+      "check": "Phase 1-6 key artefacts unchanged",
+      "evidence": {
+        "features_sha256": "5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828",
+        "model_sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6",
+        "score_md5": "3191387b50a6a7bc29b4254a3f03a44d",
+        "train_sha256": "fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d",
+        "validation_sha256": "0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63"
+      },
+      "status": "PASS"
+    },
+    "A07": {
+      "check": "Test isolation",
+      "evidence": {
+        "phase5_2_test_artifacts_accessed": false,
+        "test_partition_accessed": false,
+        "test_read_issues": [],
+        "test_sha256_reference_only": "8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3"
+      },
+      "status": "PASS"
+    },
+    "A08": {
+      "check": "No synthetic data",
+      "evidence": {
+        "inputs": [
+          "data/processed/train.csv",
+          "data/processed/validation.csv",
+          "data/processed/feature_lists.json",
+          "reports/phase6_shap_sample_metadata.csv"
+        ],
+        "note": "All Phase 7 outputs are derived from UCI rows and frozen Phase 7.1 assignments.",
+        "synthetic_data_generated": false
+      },
+      "status": "PASS"
+    },
+    "A09": {
+      "check": "Threshold discipline",
+      "evidence": {
+        "model_or_preprocessing_change": false,
+        "threshold": {
+          "provenance": "Phase 5 validation-selected frozen review threshold",
+          "role": "descriptive review flag only; not tuned or used for decisions",
+          "value": 0.29
+        },
+        "tuning_performed": false
+      },
+      "status": "PASS"
+    },
+    "A10": {
+      "check": "Output containment",
+      "evidence": {
+        "docs_report_path": "docs/PHASE_7_COMPLETION_REPORT.md",
+        "outputs_under_phase7": true,
+        "outside_phase7": [],
+        "phase7_file_count": 30
+      },
+      "status": "PASS"
+    },
+    "A11": {
+      "check": "Reproducibility",
+      "evidence": {
+        "config_sha256": "bb6caab8a3f61331458210631ddc5ff4e09f7abecde91bc2e4e79ad4fc17061d",
+        "score_md5": "3191387b50a6a7bc29b4254a3f03a44d",
+        "script_hashes": {
+          "phase7_1": "71f706cc8c67a1583244a6eeab85b56681c325dc9035c8de44095f17dbbaf120",
+          "phase7_2_3": "09e0e2ceb68d3eb1f81c9adc84fa8e95307c0f963e6e5feea911722965a43c70",
+          "phase7_4": "a2997ee868206cc15841185d41d6e857f746aa9d6a62b99acc8b772c6bfd99f3"
+        },
+        "train_assignment_sha256": "ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3",
+        "validation_assignment_sha256": "07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef"
+      },
+      "status": "PASS"
+    },
+    "A12": {
+      "check": "Claim discipline",
+      "evidence": {
+        "forbidden_patterns_found_in_existing_docs": [],
+        "forbidden_patterns_found_in_report_text": [],
+        "report_uses_segment_descriptor_proxy": true
+      },
+      "status": "PASS"
+    },
+    "A13": {
+      "check": "Required deliverables",
+      "evidence": {
+        "missing_or_empty": [],
+        "required_count": 30
+      },
+      "status": "PASS"
+    }
+  },
+  "completion_report": {
+    "bytes": 14717,
+    "md5": "5f30e2fe8796a8d8127555c3acbc75d9",
+    "path": "docs/PHASE_7_COMPLETION_REPORT.md",
+    "sha256": "c4c0e1d15f7f098a17c74d9ce6137d0c4bf1191e1b5feb47593680adc27940d5"
+  },
+  "formal_risk_bands_defined": false,
+  "frozen_model": {
+    "loaded": false,
+    "path": "models/phase4/hist_gb_unweighted.joblib",
+    "retrained_or_tuned": false,
+    "sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6"
+  },
+  "limitations": [
+    "UCI Taiwan credit-card snapshot only; no true operations/portfolio data.",
+    "No training-partition model scores available.",
+    "No formal risk bands; deciles and fixed bands are descriptive.",
+    "Validation score analysis has validation-selection bias.",
+    "No causal, fairness, exposure-at-default, loss-given-default, or expected-loss claims."
+  ],
+  "phase": "7.4",
+  "phase7_deliverables": [
+    {
+      "bytes": 29997,
+      "md5": "d0269d8c099c12f5b31fdc863bb8a379",
+      "path": "phase7/PHASE_7_1_IMPLEMENTATION_PROPOSAL.md",
+      "sha256": "782d3cda20787aa521d69ad9117a14c4d1c3e1fd001a00371c5fde99ffa96740"
+    },
+    {
+      "bytes": 8135,
+      "md5": "186399994f51610063172083d87b15b2",
+      "path": "phase7/PHASE_7_1_RULE_BASED_SEGMENTATION.md",
+      "sha256": "bb6fbf0955dcd154a5872492b0bf89e30b8aeb539dc41b990cc6ccfbc35bec95"
+    },
+    {
+      "bytes": 4087,
+      "md5": "00aeeab36a2b38662e27aefd0ceaab91",
+      "path": "phase7/PHASE_7_2_PORTFOLIO_PROFILING.md",
+      "sha256": "8c97a57a90abaf285fa6f3bfe938b05fa0ea2e989df0affa869645dc24f3eed7"
+    },
+    {
+      "bytes": 4375,
+      "md5": "6186a50df61458f4b9845591f70464ed",
+      "path": "phase7/PHASE_7_3_MODEL_SCORE_ANALYSIS.md",
+      "sha256": "d926df614d05901b3429d3ba6278d6eff0478284e62b4b195f3472b6cd33d746"
+    },
+    {
+      "bytes": 15026,
+      "md5": "7a706e032e150b665e5034c126a6ca59",
+      "path": "phase7/phase7_1_checks.json",
+      "sha256": "76553cbdce50f3161a904b051f43dc0ea868e12712fbdc69f2349af7f8576f55"
+    },
+    {
+      "bytes": 4092,
+      "md5": "45e046d4ae2caca4ae5abec837f0b8b1",
+      "path": "phase7/phase7_1_run.log",
+      "sha256": "d67c8508d4210128283770286de46d80e2c59524ecfe87fb842f2760898410d2"
+    },
+    {
+      "bytes": 10121,
+      "md5": "4f48182b286daa6b441af9107be3f896",
+      "path": "phase7/phase7_2_numeric_profiles_train.csv",
+      "sha256": "61fdf136a824d0079f364c0700a4fc51d414f25507cc05a63be2cd204d084444"
+    },
+    {
+      "bytes": 10417,
+      "md5": "0247593da45198b61ebf0864b5a0ca93",
+      "path": "phase7/phase7_2_numeric_profiles_validation.csv",
+      "sha256": "cafbd2a00597905a5c5e2a36cf39454d976c28f9e61681704cd3224675517f87"
+    },
+    {
+      "bytes": 6299,
+      "md5": "672c742ac5d25376238d2cecfe0794f2",
+      "path": "phase7/phase7_2_pay0_distribution.csv",
+      "sha256": "518144bb691bccaeb3d83050a6181a60efd51f5d1ec178d20a3b7db41cf7bc06"
+    },
+    {
+      "bytes": 266468,
+      "md5": "6b581c3bb1762ea07ccc484e7686e865",
+      "path": "phase7/phase7_2_pay0_heatmap.png",
+      "sha256": "9c3206fa6a8586cdcde8e99c7c0e421e11a9f37ef9dc72f6117c92cc8b9d746d"
+    },
+    {
+      "bytes": 484,
+      "md5": "546265f564f2ea235387058c54c1f388",
+      "path": "phase7/phase7_2_run.log",
+      "sha256": "f73bc14c32f9b69d91affbefdf4853fc93a8d2aa4e0f214cd3e05c82a181b062"
+    },
+    {
+      "bytes": 298557,
+      "md5": "ebf7c764f8615ebbaef71ab0ce5737a3",
+      "path": "phase7/phase7_2_segment_overview.png",
+      "sha256": "27e11af48c7282a6c0b621648af041a672c05a202cd1eb7a6ebaea23495e3530"
+    },
+    {
+      "bytes": 1779,
+      "md5": "4a70114f8b1f65e235e07cac81678e15",
+      "path": "phase7/phase7_2_segment_profile_summary.csv",
+      "sha256": "da553bd08ad815813fed8b1c4cac8cb798db12b0193afec234b1ec77922e3406"
+    },
+    {
+      "bytes": 884,
+      "md5": "468e04ef3f1432aad90cf4ceea716045",
+      "path": "phase7/phase7_3_run.log",
+      "sha256": "1c108f098815357e4be709d7d241dd508522dc15facf722dc7539bfcb31d1323"
+    },
+    {
+      "bytes": 155592,
+      "md5": "32236a8281f3028dc8a7b0a8b8d8b843",
+      "path": "phase7/phase7_3_score_band_default_rate.png",
+      "sha256": "b63e70e8a6186eb42d0ec37034d0525db9a587593729f7c61c38e81bd4e9f40c"
+    },
+    {
+      "bytes": 605,
+      "md5": "f8031df717cc84638e398065377a2d3f",
+      "path": "phase7/phase7_3_score_deciles.csv",
+      "sha256": "5ae49a943873b45d7fab4572f84aef44d606969ef9fdb68efd79bf2de5272e50"
+    },
+    {
+      "bytes": 130254,
+      "md5": "8b60101846bd944ca50546ac7e463366",
+      "path": "phase7/phase7_3_score_distribution_by_segment.png",
+      "sha256": "255d101b0a27fdb98680bfdcd4e9a820fb03f425dba7115e27ba07d04b00b789"
+    },
+    {
+      "bytes": 554,
+      "md5": "a902109ba8ec183f77f64b2f147cdfb0",
+      "path": "phase7/phase7_3_score_fixed_bands.csv",
+      "sha256": "f963a7a137eed730ba646844d76259dfb356604156b0be7d767c2c6963c36ca9"
+    },
+    {
+      "bytes": 1904,
+      "md5": "a27a0ed92061ab52b53090a64e97a5ad",
+      "path": "phase7/phase7_3_score_summary.json",
+      "sha256": "758fe738f7e92ddccaa6692393e3f8716018806373d8ae79d3232cd50a7d1029"
+    },
+    {
+      "bytes": 741,
+      "md5": "af4c47752695ee84e1e37f5e732a0a05",
+      "path": "phase7/phase7_3_segment_flag_crosstab.csv",
+      "sha256": "f37f37f8a8f53c520d819d719a0788f21c9a8a4c7c29a131a89692b91954bf00"
+    },
+    {
+      "bytes": 115754,
+      "md5": "35bcf9f93ae85aed56d72f015ce32483",
+      "path": "phase7/phase7_3_segment_flag_default_rates.png",
+      "sha256": "9af71d85008fb8780195c255e0aab6052b336904a43f55e18a7ca2ca309c2ca2"
+    },
+    {
+      "bytes": 1097,
+      "md5": "eb64f9b60259e3e429c9d7f896372373",
+      "path": "phase7/phase7_3_segment_score_analysis.csv",
+      "sha256": "484d7c9ef2e40751cfafc750b4ff00f9d9e9415e8a7c8c668ad3014c15a23e63"
+    },
+    {
+      "bytes": 941,
+      "md5": "9e97cd945ff852cd73f4da227ce22f3d",
+      "path": "phase7/phase7_4_run.log",
+      "sha256": "c8ad22310b8fc7f5b97d20d641939dea37eabf2f82d8663612dc70f712d8e3f4"
+    },
+    {
+      "bytes": 3556,
+      "md5": "8d8ffc048f28ae56aba385d61c90cc83",
+      "path": "phase7/segment_rules.json",
+      "sha256": "bb6caab8a3f61331458210631ddc5ff4e09f7abecde91bc2e4e79ad4fc17061d"
+    },
+    {
+      "bytes": 2485,
+      "md5": "dcff6c8301e24e5c87ff2670235a6dd2",
+      "path": "phase7/segment_summary_combined.csv",
+      "sha256": "022fd96e6a99528e47a97fd6cac5a0702e936881998d2cd38715f7fbab00f87e"
+    },
+    {
+      "bytes": 1452,
+      "md5": "b42752912604b2ea0428de08bbd78e0f",
+      "path": "phase7/segment_summary_train.csv",
+      "sha256": "9da9cb4c4647175936b22010e606470ce96b6d941a9af4a75018196b159afcae"
+    },
+    {
+      "bytes": 1461,
+      "md5": "ccffc6b59c73b8d269276017d6bf01a5",
+      "path": "phase7/segment_summary_validation.csv",
+      "sha256": "ef39d54c683c080ea605bae3b898c8d13dfe3fe21440db386ced794fb0a8adcf"
+    },
+    {
+      "bytes": 669112,
+      "md5": "7c8f8fe42e13e1b08f5bb948b4e043d4",
+      "path": "phase7/train_segment_assignments.csv",
+      "sha256": "ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3"
+    },
+    {
+      "bytes": 143830,
+      "md5": "79c8fe2cc2c947d7054ceae5258a56b9",
+      "path": "phase7/validation_segment_assignments.csv",
+      "sha256": "07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef"
+    },
+    {
+      "bytes": 36074,
+      "md5": "d2d593d4b848521fc771522ab3d6391b",
+      "path": "scripts/phase7_1_rule_based_segmentation.py",
+      "sha256": "71f706cc8c67a1583244a6eeab85b56681c325dc9035c8de44095f17dbbaf120"
+    },
+    {
+      "bytes": 35581,
+      "md5": "12e86ff2acac181b1a5e7a9d49ccee4b",
+      "path": "scripts/phase7_2_3_portfolio_profiling.py",
+      "sha256": "09e0e2ceb68d3eb1f81c9adc84fa8e95307c0f963e6e5feea911722965a43c70"
+    },
+    {
+      "bytes": 31331,
+      "md5": "e65f81d358bc7b1315eb1322e1f83fa8",
+      "path": "scripts/phase7_4_final_audit.py",
+      "sha256": "a2997ee868206cc15841185d41d6e857f746aa9d6a62b99acc8b772c6bfd99f3"
+    },
+    {
+      "bytes": 14717,
+      "md5": "5f30e2fe8796a8d8127555c3acbc75d9",
+      "path": "docs/PHASE_7_COMPLETION_REPORT.md",
+      "sha256": "c4c0e1d15f7f098a17c74d9ce6137d0c4bf1191e1b5feb47593680adc27940d5"
+    }
+  ],
+  "run_log": {
+    "bytes": 941,
+    "md5": "9e97cd945ff852cd73f4da227ce22f3d",
+    "path": "phase7/phase7_4_run.log",
+    "sha256": "c8ad22310b8fc7f5b97d20d641939dea37eabf2f82d8663612dc70f712d8e3f4"
+  },
+  "score_artifact": {
+    "md5": "3191387b50a6a7bc29b4254a3f03a44d",
+    "path": "reports/phase6_shap_sample_metadata.csv",
+    "rows": 4500,
+    "sha256": "f9f24a21251ee241b255df1c66aed956b8ca318de976779a6ee57c2cb09e9689"
+  },
+  "status": "PASS",
+  "synthetic_data_generated": false,
+  "test_partition": {
+    "accessed": false,
+    "phase5_2_test_artifacts_accessed": false,
+    "sha256_reference_only": "8de8df3e15a5298acb634ac0975e7e1748495917cde1935a4857cc46b03e8ed3"
+  },
+  "threshold": {
+    "role": "descriptive review flag only",
+    "value": 0.29
+  }
+}

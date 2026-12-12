@@ -1,0 +1,59 @@
+==============================================================================
+PHASE 7.1 - RULE-BASED SEGMENTATION
+==============================================================================
+{
+  "python": "3.14.4",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "pandas": "3.0.3",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.9.0",
+  "scipy": "1.18.0",
+  "seed": 42,
+  "cwd": "/home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking"
+}
+started_utc: 2026-12-09T06:21:55.422619+00:00
+files_read: ["data/processed/train.csv", "data/processed/validation.csv", "data/processed/feature_lists.json", "phase7/segment_rules.json", "scripts/phase7_1_rule_based_segmentation.py"]
+test_partition_accessed: false
+frozen_model_loaded: false
+hashes_before:
+  train: md5=3afc4ca2f92380edc3c67bc7bcb9bcc0 sha256=fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d bytes=5139112
+  validation: md5=95546464692ed8a52ef7e0020e2db24d sha256=0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63 bytes=1100789
+  features: md5=83529c2595ad34b08a5c5530b00a17fa sha256=5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828 bytes=3227
+  model: md5=4c856f3a339398b66219f2afc007fab7 sha256=1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6 bytes=124126
+train rows=20989 validation rows=4500; zero missing rule inputs
+config: phase7/segment_rules.json sha256=bb6caab8a3f61331458210631ddc5ff4e09f7abecde91bc2e4e79ad4fc17061d
+ASSIGNMENT_FREEZE_MARKER: {"marker_written_utc": "2026-12-09T06:21:55.529279+00:00", "train": {"path": "phase7/train_segment_assignments.csv", "rows": 20989, "sha256": "ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3"}, "validation": {"path": "phase7/validation_segment_assignments.csv", "rows": 4500, "sha256": "07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef"}}
+Stage B summaries written: train/validation/combined
+warnings: []
+threshold_comparison: [{"cut": 0.7, "eligible_n": 5024, "eligible_pct": 23.9363}, {"cut": 0.75, "eligible_n": 4287, "eligible_pct": 20.425}, {"cut": 0.8, "eligible_n": 3503, "eligible_pct": 16.6897}, {"cut": 0.85, "eligible_n": 2699, "eligible_pct": 12.8591}, {"cut": 0.886, "eligible_n": 2106, "eligible_pct": 10.0338}]
+checks:
+  C01 PASS: Complete assignment
+  C02 PASS: Rule/config consistency
+  C03 PASS: Forbidden rule inputs
+  C04 PASS: Target isolation
+  C04b PASS: Assignment-before-target ordering
+  C05 PASS: S3 negative-bill exclusion
+  C06 PASS: Segment counts and warnings
+  C07 PASS: Test isolation
+  C08 PASS: Frozen model not loaded
+  C09 PASS: Frozen artefacts unchanged
+  C10 PASS: No synthetic data
+  C11 PASS: Output containment
+  C12 PASS: Reproducibility
+  C13 PASS: Formula/rule provenance
+  C14 PASS: Row integrity
+  C15 PASS: Claim discipline
+overall_status: PASS
+files_created:
+  phase7/segment_rules.json sha256=bb6caab8a3f61331458210631ddc5ff4e09f7abecde91bc2e4e79ad4fc17061d bytes=3556
+  phase7/train_segment_assignments.csv sha256=ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3 bytes=669112
+  phase7/validation_segment_assignments.csv sha256=07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef bytes=143830
+  phase7/segment_summary_train.csv sha256=9da9cb4c4647175936b22010e606470ce96b6d941a9af4a75018196b159afcae bytes=1452
+  phase7/segment_summary_validation.csv sha256=ef39d54c683c080ea605bae3b898c8d13dfe3fe21440db386ced794fb0a8adcf bytes=1461
+  phase7/segment_summary_combined.csv sha256=022fd96e6a99528e47a97fd6cac5a0702e936881998d2cd38715f7fbab00f87e bytes=2485
+  phase7/phase7_1_checks.json sha256=76553cbdce50f3161a904b051f43dc0ea868e12712fbdc69f2349af7f8576f55 bytes=15026
+  phase7/phase7_1_run.log sha256=cce68baa07db09ca2f4f07f63be6badb777cb0ba22cc69cb6c5a95831640788e bytes=3678
+  phase7/PHASE_7_1_RULE_BASED_SEGMENTATION.md sha256=bb6fbf0955dcd154a5872492b0bf89e30b8aeb539dc41b990cc6ccfbc35bec95 bytes=8135
+script: scripts/phase7_1_rule_based_segmentation.py sha256=71f706cc8c67a1583244a6eeab85b56681c325dc9035c8de44095f17dbbaf120
+finished_utc: 2026-12-09T06:21:55.621496+00:00
+DONE

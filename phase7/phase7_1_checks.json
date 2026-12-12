@@ -1,0 +1,481 @@
+{
+  "assignments": {
+    "marker_written_utc": "2026-12-09T06:21:55.529279+00:00",
+    "train": {
+      "path": "phase7/train_segment_assignments.csv",
+      "rows": 20989,
+      "sha256": "ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3"
+    },
+    "validation": {
+      "path": "phase7/validation_segment_assignments.csv",
+      "rows": 4500,
+      "sha256": "07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef"
+    }
+  },
+  "checks": {
+    "C01": {
+      "check": "Complete assignment",
+      "evidence": {
+        "train_counts": {
+          "S1": 5835,
+          "S2": 1177,
+          "S3": 1603,
+          "S4": 2225,
+          "S5": 6937,
+          "S6": 3212
+        },
+        "train_rows": 20989,
+        "validation_counts": {
+          "S1": 1309,
+          "S2": 258,
+          "S3": 342,
+          "S4": 497,
+          "S5": 1404,
+          "S6": 690
+        },
+        "validation_rows": 4500
+      },
+      "status": "PASS"
+    },
+    "C02": {
+      "check": "Rule/config consistency",
+      "evidence": {
+        "config_precedence": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ],
+        "fallback": "S6",
+        "train_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ],
+        "validation_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      "status": "PASS"
+    },
+    "C03": {
+      "check": "Forbidden rule inputs",
+      "evidence": {
+        "forbidden_columns_used": [],
+        "rule_inputs_used": [
+          "max_repayment_delay",
+          "avg_credit_utilisation",
+          "avg_payment_to_bill_ratio",
+          "n_negative_bill_months",
+          "LIMIT_BAL"
+        ],
+        "stage_a_columns": [
+          "max_repayment_delay",
+          "avg_credit_utilisation",
+          "avg_payment_to_bill_ratio",
+          "n_negative_bill_months",
+          "LIMIT_BAL"
+        ]
+      },
+      "status": "PASS"
+    },
+    "C04": {
+      "check": "Target isolation",
+      "evidence": {
+        "target_in_rule_inputs": false,
+        "target_join_after_freeze": true,
+        "target_used_before_assignment": false
+      },
+      "status": "PASS"
+    },
+    "C04b": {
+      "check": "Assignment-before-target ordering",
+      "evidence": {
+        "freeze_marker": {
+          "marker_written_utc": "2026-12-09T06:21:55.529279+00:00",
+          "train": {
+            "path": "phase7/train_segment_assignments.csv",
+            "rows": 20989,
+            "sha256": "ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3"
+          },
+          "validation": {
+            "path": "phase7/validation_segment_assignments.csv",
+            "rows": 4500,
+            "sha256": "07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef"
+          }
+        },
+        "stage_a_columns": [
+          "max_repayment_delay",
+          "avg_credit_utilisation",
+          "avg_payment_to_bill_ratio",
+          "n_negative_bill_months",
+          "LIMIT_BAL"
+        ],
+        "train_assignment_sha256": "ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3",
+        "validation_assignment_sha256": "07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef"
+      },
+      "status": "PASS"
+    },
+    "C05": {
+      "check": "S3 negative-bill exclusion",
+      "evidence": {
+        "train_s3_all_zero_negative_bill_months": true,
+        "train_s3_final": 1603,
+        "train_s3_no_negative_ratio": true,
+        "train_s3_raw": 3164,
+        "validation_s3_all_zero_negative_bill_months": true,
+        "validation_s3_final": 342,
+        "validation_s3_no_negative_ratio": true,
+        "validation_s3_raw": 708
+      },
+      "status": "PASS"
+    },
+    "C06": {
+      "check": "Segment counts and warnings",
+      "evidence": {
+        "automatic_merge_or_rule_change": false,
+        "bands": {
+          "CRITICAL": "<1%",
+          "OK": ">=5%",
+          "SMALL": "1% to <5%"
+        },
+        "raw_and_final_counts_recorded": true,
+        "warnings": []
+      },
+      "status": "PASS"
+    },
+    "C07": {
+      "check": "Test isolation",
+      "evidence": {
+        "files_read": [
+          "data/processed/train.csv",
+          "data/processed/validation.csv",
+          "data/processed/feature_lists.json",
+          "phase7/segment_rules.json",
+          "scripts/phase7_1_rule_based_segmentation.py"
+        ],
+        "phase5_2_test_artifacts_accessed": false,
+        "test_partition_accessed": false
+      },
+      "status": "PASS"
+    },
+    "C08": {
+      "check": "Frozen model not loaded",
+      "evidence": {
+        "model_deserialisation_used": false,
+        "model_loaded": false,
+        "model_sha256_after": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6",
+        "model_sha256_before": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6"
+      },
+      "status": "PASS"
+    },
+    "C09": {
+      "check": "Frozen artefacts unchanged",
+      "evidence": {
+        "after": {
+          "features": {
+            "bytes": 3227,
+            "md5": "83529c2595ad34b08a5c5530b00a17fa",
+            "path": "data/processed/feature_lists.json",
+            "sha256": "5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828"
+          },
+          "model": {
+            "bytes": 124126,
+            "md5": "4c856f3a339398b66219f2afc007fab7",
+            "path": "models/phase4/hist_gb_unweighted.joblib",
+            "sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6"
+          },
+          "train": {
+            "bytes": 5139112,
+            "md5": "3afc4ca2f92380edc3c67bc7bcb9bcc0",
+            "path": "data/processed/train.csv",
+            "sha256": "fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d"
+          },
+          "validation": {
+            "bytes": 1100789,
+            "md5": "95546464692ed8a52ef7e0020e2db24d",
+            "path": "data/processed/validation.csv",
+            "sha256": "0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63"
+          }
+        },
+        "before": {
+          "features": {
+            "bytes": 3227,
+            "md5": "83529c2595ad34b08a5c5530b00a17fa",
+            "path": "data/processed/feature_lists.json",
+            "sha256": "5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828"
+          },
+          "model": {
+            "bytes": 124126,
+            "md5": "4c856f3a339398b66219f2afc007fab7",
+            "path": "models/phase4/hist_gb_unweighted.joblib",
+            "sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6"
+          },
+          "train": {
+            "bytes": 5139112,
+            "md5": "3afc4ca2f92380edc3c67bc7bcb9bcc0",
+            "path": "data/processed/train.csv",
+            "sha256": "fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d"
+          },
+          "validation": {
+            "bytes": 1100789,
+            "md5": "95546464692ed8a52ef7e0020e2db24d",
+            "path": "data/processed/validation.csv",
+            "sha256": "0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63"
+          }
+        },
+        "phase_1_6_files_modified": false
+      },
+      "status": "PASS"
+    },
+    "C10": {
+      "check": "No synthetic data",
+      "evidence": {
+        "outputs": [
+          "phase7/segment_rules.json",
+          "phase7/train_segment_assignments.csv",
+          "phase7/validation_segment_assignments.csv",
+          "phase7/segment_summary_train.csv",
+          "phase7/segment_summary_validation.csv",
+          "phase7/segment_summary_combined.csv",
+          "phase7/phase7_1_checks.json",
+          "phase7/phase7_1_run.log",
+          "phase7/PHASE_7_1_RULE_BASED_SEGMENTATION.md"
+        ],
+        "synthetic_data_generated": false
+      },
+      "status": "PASS"
+    },
+    "C11": {
+      "check": "Output containment",
+      "evidence": {
+        "existing_files_modified": [],
+        "outputs_under_phase7": true,
+        "pre_existing_outputs": [],
+        "script_path": "scripts/phase7_1_rule_based_segmentation.py"
+      },
+      "status": "PASS"
+    },
+    "C12": {
+      "check": "Reproducibility",
+      "evidence": {
+        "config_sha256": "bb6caab8a3f61331458210631ddc5ff4e09f7abecde91bc2e4e79ad4fc17061d",
+        "deterministic_assignment": true,
+        "environment": {
+          "cwd": "/home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking",
+          "numpy": "2.3.5",
+          "pandas": "3.0.3",
+          "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+          "python": "3.14.4",
+          "scikit_learn": "1.9.0",
+          "scipy": "1.18.0",
+          "seed": 42
+        },
+        "script_sha256": "71f706cc8c67a1583244a6eeab85b56681c325dc9035c8de44095f17dbbaf120",
+        "seed": 42,
+        "train_assignment_sha256": "ba77e8d456caa4f0bf99042d07d3200e777ad4101380e2f8be193ac52d6cfab3",
+        "validation_assignment_sha256": "07b9e5b83da459bd22fd9b62328f8699fc9c1361bb8ddcec71dd4bb6abb950ef"
+      },
+      "status": "PASS"
+    },
+    "C13": {
+      "check": "Formula/rule provenance",
+      "evidence": {
+        "formula_references": {
+          "LIMIT_BAL": "raw UCI feature",
+          "avg_credit_utilisation": "scripts/preprocess.py:181-186 (mean BILL_AMT_i / LIMIT_BAL)",
+          "avg_payment_to_bill_ratio": "scripts/preprocess.py:188-202 (mean monthly PAY_AMT_i / BILL_AMT_i; zero bill -> 0)",
+          "max_repayment_delay": "scripts/preprocess.py:167-172 (max of clipped PAY_0, PAY_2..PAY_6)",
+          "n_negative_bill_months": "scripts/preprocess.py:210-218 (count BILL_AMT_i < 0)"
+        },
+        "rules": {
+          "S1": "max_repayment_delay >= 2",
+          "S2": "max_repayment_delay == 1",
+          "S3": "avg_credit_utilisation >= 0.80 AND avg_payment_to_bill_ratio < 0.10 AND n_negative_bill_months == 0",
+          "S4": "LIMIT_BAL <= 50000",
+          "S5": "avg_credit_utilisation <= 0.30",
+          "S6": "fallback (remaining rows)"
+        }
+      },
+      "status": "PASS"
+    },
+    "C14": {
+      "check": "Row integrity",
+      "evidence": {
+        "deduplicated": false,
+        "group_hash_used": false,
+        "train_rows_retained": 20989,
+        "validation_rows_retained": 4500
+      },
+      "status": "PASS"
+    },
+    "C15": {
+      "check": "Claim discipline",
+      "evidence": {
+        "forbidden_claim_patterns_found": [],
+        "no_causal_or_real_bank_claims": true,
+        "uses_segment_descriptor_proxy_terms": false
+      },
+      "status": "PASS"
+    }
+  },
+  "config": {
+    "path": "phase7/segment_rules.json",
+    "sha256": "bb6caab8a3f61331458210631ddc5ff4e09f7abecde91bc2e4e79ad4fc17061d"
+  },
+  "environment": {
+    "cwd": "/home/abdur/industrial_ai/ai -banking/credit-risk-agentic-banking",
+    "numpy": "2.3.5",
+    "pandas": "3.0.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "scikit_learn": "1.9.0",
+    "scipy": "1.18.0",
+    "seed": 42
+  },
+  "files_created": [
+    "phase7/segment_rules.json",
+    "phase7/train_segment_assignments.csv",
+    "phase7/validation_segment_assignments.csv",
+    "phase7/segment_summary_train.csv",
+    "phase7/segment_summary_validation.csv",
+    "phase7/segment_summary_combined.csv",
+    "phase7/phase7_1_checks.json",
+    "phase7/phase7_1_run.log",
+    "phase7/PHASE_7_1_RULE_BASED_SEGMENTATION.md",
+    "scripts/phase7_1_rule_based_segmentation.py"
+  ],
+  "files_hashed": [
+    "data/processed/train.csv",
+    "data/processed/validation.csv",
+    "data/processed/feature_lists.json",
+    "models/phase4/hist_gb_unweighted.joblib"
+  ],
+  "files_read": [
+    "data/processed/train.csv",
+    "data/processed/validation.csv",
+    "data/processed/feature_lists.json",
+    "phase7/segment_rules.json",
+    "scripts/phase7_1_rule_based_segmentation.py"
+  ],
+  "freeze_marker_written_before_stage_b": true,
+  "frozen_model_loaded": false,
+  "hashes_after": {
+    "features": {
+      "bytes": 3227,
+      "md5": "83529c2595ad34b08a5c5530b00a17fa",
+      "path": "data/processed/feature_lists.json",
+      "sha256": "5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828"
+    },
+    "model": {
+      "bytes": 124126,
+      "md5": "4c856f3a339398b66219f2afc007fab7",
+      "path": "models/phase4/hist_gb_unweighted.joblib",
+      "sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6"
+    },
+    "train": {
+      "bytes": 5139112,
+      "md5": "3afc4ca2f92380edc3c67bc7bcb9bcc0",
+      "path": "data/processed/train.csv",
+      "sha256": "fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d"
+    },
+    "validation": {
+      "bytes": 1100789,
+      "md5": "95546464692ed8a52ef7e0020e2db24d",
+      "path": "data/processed/validation.csv",
+      "sha256": "0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63"
+    }
+  },
+  "hashes_before": {
+    "features": {
+      "bytes": 3227,
+      "md5": "83529c2595ad34b08a5c5530b00a17fa",
+      "path": "data/processed/feature_lists.json",
+      "sha256": "5e972e0026a676bbec0024d93d58539ef9647479f3b7c390669006e4c63f9828"
+    },
+    "model": {
+      "bytes": 124126,
+      "md5": "4c856f3a339398b66219f2afc007fab7",
+      "path": "models/phase4/hist_gb_unweighted.joblib",
+      "sha256": "1ad74711d7caf192521ed2c48fef1cc6b42c0d17a79ef8c546deb27a71ccd1f6"
+    },
+    "train": {
+      "bytes": 5139112,
+      "md5": "3afc4ca2f92380edc3c67bc7bcb9bcc0",
+      "path": "data/processed/train.csv",
+      "sha256": "fd8151d81f5c37389fe150df1852453ab4ad57f104ffa6cca69f0854a9d5f87d"
+    },
+    "validation": {
+      "bytes": 1100789,
+      "md5": "95546464692ed8a52ef7e0020e2db24d",
+      "path": "data/processed/validation.csv",
+      "sha256": "0b91e50ee1c6647148677084bfa05b82f612839f2d4a0644b7fd2518bbe1ff63"
+    }
+  },
+  "outputs_read_for_verification": [
+    "phase7/train_segment_assignments.csv",
+    "phase7/validation_segment_assignments.csv"
+  ],
+  "phase": "7.1",
+  "phase5_2_test_artifacts_accessed": false,
+  "pre_existing_outputs": [],
+  "segment_counts": {
+    "train": {
+      "S1": 5835,
+      "S2": 1177,
+      "S3": 1603,
+      "S4": 2225,
+      "S5": 6937,
+      "S6": 3212
+    },
+    "validation": {
+      "S1": 1309,
+      "S2": 258,
+      "S3": 342,
+      "S4": 497,
+      "S5": 1404,
+      "S6": 690
+    }
+  },
+  "status": "PASS",
+  "synthetic_data_generated": false,
+  "test_partition_accessed": false,
+  "threshold_comparison": [
+    {
+      "cut": 0.7,
+      "eligible_n": 5024,
+      "eligible_pct": 23.9363
+    },
+    {
+      "cut": 0.75,
+      "eligible_n": 4287,
+      "eligible_pct": 20.425
+    },
+    {
+      "cut": 0.8,
+      "eligible_n": 3503,
+      "eligible_pct": 16.6897
+    },
+    {
+      "cut": 0.85,
+      "eligible_n": 2699,
+      "eligible_pct": 12.8591
+    },
+    {
+      "cut": 0.886,
+      "eligible_n": 2106,
+      "eligible_pct": 10.0338
+    }
+  ],
+  "warnings": []
+}

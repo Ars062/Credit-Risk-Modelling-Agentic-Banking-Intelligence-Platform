@@ -1,0 +1,4501 @@
+ID,segment_id,segment_name
+2,S1,Severe delinquency
+19,S2,Moderate delinquency
+20,S2,Moderate delinquency
+31,S5,Low utilisation
+38,S5,Low utilisation
+47,S1,Severe delinquency
+48,S5,Low utilisation
+60,S3,"High utilisation, weak payment (no negative-bill months)"
+61,S5,Low utilisation
+65,S5,Low utilisation
+69,S1,Severe delinquency
+82,S5,Low utilisation
+86,S6,Other behavioural profiles
+103,S1,Severe delinquency
+107,S5,Low utilisation
+108,S5,Low utilisation
+112,S1,Severe delinquency
+122,S2,Moderate delinquency
+130,S1,Severe delinquency
+132,S2,Moderate delinquency
+133,S6,Other behavioural profiles
+136,S1,Severe delinquency
+137,S5,Low utilisation
+154,S6,Other behavioural profiles
+164,S1,Severe delinquency
+165,S6,Other behavioural profiles
+167,S5,Low utilisation
+179,S4,Lower credit-limit segment
+181,S1,Severe delinquency
+189,S2,Moderate delinquency
+190,S1,Severe delinquency
+192,S1,Severe delinquency
+197,S5,Low utilisation
+205,S6,Other behavioural profiles
+232,S1,Severe delinquency
+236,S5,Low utilisation
+239,S3,"High utilisation, weak payment (no negative-bill months)"
+249,S1,Severe delinquency
+253,S6,Other behavioural profiles
+257,S5,Low utilisation
+258,S5,Low utilisation
+259,S5,Low utilisation
+270,S1,Severe delinquency
+275,S5,Low utilisation
+283,S6,Other behavioural profiles
+285,S6,Other behavioural profiles
+304,S1,Severe delinquency
+375,S6,Other behavioural profiles
+381,S6,Other behavioural profiles
+382,S1,Severe delinquency
+383,S6,Other behavioural profiles
+391,S2,Moderate delinquency
+398,S4,Lower credit-limit segment
+410,S6,Other behavioural profiles
+413,S2,Moderate delinquency
+417,S5,Low utilisation
+422,S6,Other behavioural profiles
+430,S6,Other behavioural profiles
+436,S1,Severe delinquency
+461,S6,Other behavioural profiles
+462,S5,Low utilisation
+465,S2,Moderate delinquency
+467,S3,"High utilisation, weak payment (no negative-bill months)"
+476,S6,Other behavioural profiles
+478,S1,Severe delinquency
+484,S1,Severe delinquency
+494,S5,Low utilisation
+508,S1,Severe delinquency
+517,S3,"High utilisation, weak payment (no negative-bill months)"
+518,S4,Lower credit-limit segment
+525,S6,Other behavioural profiles
+529,S2,Moderate delinquency
+533,S1,Severe delinquency
+546,S5,Low utilisation
+552,S5,Low utilisation
+557,S5,Low utilisation
+564,S5,Low utilisation
+567,S5,Low utilisation
+575,S5,Low utilisation
+579,S4,Lower credit-limit segment
+584,S3,"High utilisation, weak payment (no negative-bill months)"
+586,S1,Severe delinquency
+596,S6,Other behavioural profiles
+597,S6,Other behavioural profiles
+598,S2,Moderate delinquency
+600,S1,Severe delinquency
+601,S5,Low utilisation
+608,S1,Severe delinquency
+612,S5,Low utilisation
+613,S3,"High utilisation, weak payment (no negative-bill months)"
+617,S2,Moderate delinquency
+619,S6,Other behavioural profiles
+627,S6,Other behavioural profiles
+629,S3,"High utilisation, weak payment (no negative-bill months)"
+634,S5,Low utilisation
+636,S4,Lower credit-limit segment
+637,S4,Lower credit-limit segment
+642,S5,Low utilisation
+658,S5,Low utilisation
+662,S5,Low utilisation
+664,S4,Lower credit-limit segment
+669,S1,Severe delinquency
+676,S1,Severe delinquency
+681,S5,Low utilisation
+688,S3,"High utilisation, weak payment (no negative-bill months)"
+690,S6,Other behavioural profiles
+696,S5,Low utilisation
+709,S1,Severe delinquency
+719,S2,Moderate delinquency
+721,S1,Severe delinquency
+724,S5,Low utilisation
+739,S3,"High utilisation, weak payment (no negative-bill months)"
+749,S1,Severe delinquency
+761,S1,Severe delinquency
+776,S1,Severe delinquency
+785,S1,Severe delinquency
+792,S2,Moderate delinquency
+794,S2,Moderate delinquency
+802,S1,Severe delinquency
+811,S1,Severe delinquency
+818,S1,Severe delinquency
+819,S5,Low utilisation
+830,S4,Lower credit-limit segment
+836,S4,Lower credit-limit segment
+837,S1,Severe delinquency
+845,S6,Other behavioural profiles
+856,S4,Lower credit-limit segment
+863,S1,Severe delinquency
+865,S5,Low utilisation
+875,S4,Lower credit-limit segment
+885,S4,Lower credit-limit segment
+886,S6,Other behavioural profiles
+896,S5,Low utilisation
+898,S1,Severe delinquency
+913,S6,Other behavioural profiles
+917,S5,Low utilisation
+920,S6,Other behavioural profiles
+932,S5,Low utilisation
+934,S1,Severe delinquency
+946,S5,Low utilisation
+960,S5,Low utilisation
+963,S5,Low utilisation
+968,S5,Low utilisation
+975,S6,Other behavioural profiles
+988,S5,Low utilisation
+999,S4,Lower credit-limit segment
+1002,S6,Other behavioural profiles
+1020,S5,Low utilisation
+1029,S2,Moderate delinquency
+1041,S4,Lower credit-limit segment
+1043,S6,Other behavioural profiles
+1047,S1,Severe delinquency
+1050,S1,Severe delinquency
+1052,S5,Low utilisation
+1053,S4,Lower credit-limit segment
+1055,S1,Severe delinquency
+1056,S4,Lower credit-limit segment
+1063,S3,"High utilisation, weak payment (no negative-bill months)"
+1085,S6,Other behavioural profiles
+1087,S3,"High utilisation, weak payment (no negative-bill months)"
+1090,S5,Low utilisation
+1103,S1,Severe delinquency
+1114,S6,Other behavioural profiles
+1122,S1,Severe delinquency
+1130,S1,Severe delinquency
+1137,S4,Lower credit-limit segment
+1159,S5,Low utilisation
+1161,S6,Other behavioural profiles
+1163,S5,Low utilisation
+1168,S4,Lower credit-limit segment
+1174,S5,Low utilisation
+1183,S1,Severe delinquency
+1201,S6,Other behavioural profiles
+1206,S6,Other behavioural profiles
+1209,S5,Low utilisation
+1215,S5,Low utilisation
+1222,S4,Lower credit-limit segment
+1224,S5,Low utilisation
+1228,S5,Low utilisation
+1235,S3,"High utilisation, weak payment (no negative-bill months)"
+1238,S5,Low utilisation
+1250,S1,Severe delinquency
+1253,S4,Lower credit-limit segment
+1254,S6,Other behavioural profiles
+1255,S6,Other behavioural profiles
+1259,S5,Low utilisation
+1270,S5,Low utilisation
+1273,S5,Low utilisation
+1277,S5,Low utilisation
+1281,S5,Low utilisation
+1282,S2,Moderate delinquency
+1297,S1,Severe delinquency
+1298,S5,Low utilisation
+1299,S5,Low utilisation
+1311,S1,Severe delinquency
+1313,S5,Low utilisation
+1323,S6,Other behavioural profiles
+1325,S6,Other behavioural profiles
+1331,S5,Low utilisation
+1335,S5,Low utilisation
+1343,S4,Lower credit-limit segment
+1350,S1,Severe delinquency
+1357,S6,Other behavioural profiles
+1362,S5,Low utilisation
+1364,S2,Moderate delinquency
+1380,S1,Severe delinquency
+1390,S1,Severe delinquency
+1398,S5,Low utilisation
+1399,S1,Severe delinquency
+1407,S5,Low utilisation
+1408,S6,Other behavioural profiles
+1420,S5,Low utilisation
+1424,S2,Moderate delinquency
+1434,S3,"High utilisation, weak payment (no negative-bill months)"
+1439,S1,Severe delinquency
+1442,S5,Low utilisation
+1445,S1,Severe delinquency
+1454,S1,Severe delinquency
+1463,S6,Other behavioural profiles
+1464,S5,Low utilisation
+1487,S5,Low utilisation
+1488,S6,Other behavioural profiles
+1500,S1,Severe delinquency
+1502,S2,Moderate delinquency
+1505,S5,Low utilisation
+1517,S1,Severe delinquency
+1519,S1,Severe delinquency
+1530,S5,Low utilisation
+1536,S4,Lower credit-limit segment
+1540,S1,Severe delinquency
+1548,S1,Severe delinquency
+1549,S1,Severe delinquency
+1551,S6,Other behavioural profiles
+1567,S5,Low utilisation
+1569,S2,Moderate delinquency
+1577,S5,Low utilisation
+1586,S5,Low utilisation
+1588,S5,Low utilisation
+1599,S5,Low utilisation
+1605,S5,Low utilisation
+1624,S5,Low utilisation
+1633,S5,Low utilisation
+1634,S5,Low utilisation
+1646,S4,Lower credit-limit segment
+1652,S5,Low utilisation
+1662,S4,Lower credit-limit segment
+1672,S4,Lower credit-limit segment
+1673,S5,Low utilisation
+1680,S4,Lower credit-limit segment
+1686,S5,Low utilisation
+1688,S3,"High utilisation, weak payment (no negative-bill months)"
+1691,S5,Low utilisation
+1693,S5,Low utilisation
+1707,S1,Severe delinquency
+1710,S5,Low utilisation
+1717,S3,"High utilisation, weak payment (no negative-bill months)"
+1719,S5,Low utilisation
+1720,S1,Severe delinquency
+1727,S1,Severe delinquency
+1737,S1,Severe delinquency
+1739,S4,Lower credit-limit segment
+1761,S1,Severe delinquency
+1778,S3,"High utilisation, weak payment (no negative-bill months)"
+1779,S4,Lower credit-limit segment
+1793,S5,Low utilisation
+1800,S3,"High utilisation, weak payment (no negative-bill months)"
+1823,S4,Lower credit-limit segment
+1824,S6,Other behavioural profiles
+1825,S1,Severe delinquency
+1827,S3,"High utilisation, weak payment (no negative-bill months)"
+1834,S1,Severe delinquency
+1847,S4,Lower credit-limit segment
+1856,S5,Low utilisation
+1860,S1,Severe delinquency
+1862,S1,Severe delinquency
+1867,S5,Low utilisation
+1870,S1,Severe delinquency
+1878,S5,Low utilisation
+1883,S6,Other behavioural profiles
+1887,S3,"High utilisation, weak payment (no negative-bill months)"
+1897,S5,Low utilisation
+1898,S5,Low utilisation
+1899,S6,Other behavioural profiles
+1907,S5,Low utilisation
+1915,S5,Low utilisation
+1920,S4,Lower credit-limit segment
+1926,S6,Other behavioural profiles
+1930,S6,Other behavioural profiles
+1932,S1,Severe delinquency
+1934,S4,Lower credit-limit segment
+1940,S6,Other behavioural profiles
+1949,S5,Low utilisation
+1957,S1,Severe delinquency
+1966,S4,Lower credit-limit segment
+1967,S2,Moderate delinquency
+1969,S1,Severe delinquency
+1973,S6,Other behavioural profiles
+1979,S4,Lower credit-limit segment
+1994,S5,Low utilisation
+1995,S1,Severe delinquency
+1997,S5,Low utilisation
+1998,S1,Severe delinquency
+2004,S1,Severe delinquency
+2012,S1,Severe delinquency
+2016,S5,Low utilisation
+2026,S1,Severe delinquency
+2034,S2,Moderate delinquency
+2038,S6,Other behavioural profiles
+2044,S4,Lower credit-limit segment
+2052,S1,Severe delinquency
+2056,S1,Severe delinquency
+2057,S1,Severe delinquency
+2060,S5,Low utilisation
+2063,S5,Low utilisation
+2065,S1,Severe delinquency
+2068,S6,Other behavioural profiles
+2083,S2,Moderate delinquency
+2084,S5,Low utilisation
+2090,S1,Severe delinquency
+2092,S1,Severe delinquency
+2095,S1,Severe delinquency
+2098,S6,Other behavioural profiles
+2099,S5,Low utilisation
+2110,S5,Low utilisation
+2112,S2,Moderate delinquency
+2120,S5,Low utilisation
+2122,S1,Severe delinquency
+2144,S1,Severe delinquency
+2160,S5,Low utilisation
+2166,S2,Moderate delinquency
+2174,S5,Low utilisation
+2186,S5,Low utilisation
+2188,S1,Severe delinquency
+2193,S6,Other behavioural profiles
+2197,S4,Lower credit-limit segment
+2200,S4,Lower credit-limit segment
+2201,S1,Severe delinquency
+2215,S1,Severe delinquency
+2217,S5,Low utilisation
+2227,S1,Severe delinquency
+2238,S6,Other behavioural profiles
+2242,S1,Severe delinquency
+2250,S6,Other behavioural profiles
+2253,S6,Other behavioural profiles
+2255,S5,Low utilisation
+2259,S5,Low utilisation
+2263,S1,Severe delinquency
+2265,S6,Other behavioural profiles
+2273,S1,Severe delinquency
+2276,S1,Severe delinquency
+2281,S4,Lower credit-limit segment
+2285,S4,Lower credit-limit segment
+2286,S6,Other behavioural profiles
+2287,S1,Severe delinquency
+2288,S3,"High utilisation, weak payment (no negative-bill months)"
+2302,S5,Low utilisation
+2311,S1,Severe delinquency
+2312,S6,Other behavioural profiles
+2316,S5,Low utilisation
+2328,S4,Lower credit-limit segment
+2331,S6,Other behavioural profiles
+2343,S5,Low utilisation
+2347,S5,Low utilisation
+2360,S6,Other behavioural profiles
+2368,S5,Low utilisation
+2370,S5,Low utilisation
+2372,S4,Lower credit-limit segment
+2377,S1,Severe delinquency
+2380,S6,Other behavioural profiles
+2395,S2,Moderate delinquency
+2403,S1,Severe delinquency
+2408,S1,Severe delinquency
+2416,S3,"High utilisation, weak payment (no negative-bill months)"
+2417,S5,Low utilisation
+2419,S1,Severe delinquency
+2428,S1,Severe delinquency
+2430,S1,Severe delinquency
+2431,S5,Low utilisation
+2433,S1,Severe delinquency
+2444,S1,Severe delinquency
+2447,S5,Low utilisation
+2456,S3,"High utilisation, weak payment (no negative-bill months)"
+2462,S1,Severe delinquency
+2480,S3,"High utilisation, weak payment (no negative-bill months)"
+2488,S2,Moderate delinquency
+2490,S1,Severe delinquency
+2502,S5,Low utilisation
+2503,S5,Low utilisation
+2506,S1,Severe delinquency
+2520,S3,"High utilisation, weak payment (no negative-bill months)"
+2524,S1,Severe delinquency
+2529,S5,Low utilisation
+2543,S6,Other behavioural profiles
+2549,S5,Low utilisation
+2557,S5,Low utilisation
+2567,S2,Moderate delinquency
+2568,S5,Low utilisation
+2570,S6,Other behavioural profiles
+2573,S1,Severe delinquency
+2579,S5,Low utilisation
+2591,S5,Low utilisation
+2594,S5,Low utilisation
+2597,S5,Low utilisation
+2609,S1,Severe delinquency
+2615,S5,Low utilisation
+2616,S5,Low utilisation
+2621,S4,Lower credit-limit segment
+2623,S1,Severe delinquency
+2625,S5,Low utilisation
+2640,S6,Other behavioural profiles
+2658,S1,Severe delinquency
+2660,S1,Severe delinquency
+2665,S1,Severe delinquency
+2675,S6,Other behavioural profiles
+2681,S6,Other behavioural profiles
+2685,S1,Severe delinquency
+2694,S3,"High utilisation, weak payment (no negative-bill months)"
+2704,S1,Severe delinquency
+2707,S1,Severe delinquency
+2716,S1,Severe delinquency
+2733,S5,Low utilisation
+2744,S5,Low utilisation
+2750,S2,Moderate delinquency
+2786,S4,Lower credit-limit segment
+2787,S4,Lower credit-limit segment
+2797,S1,Severe delinquency
+2813,S5,Low utilisation
+2817,S6,Other behavioural profiles
+2840,S6,Other behavioural profiles
+2861,S1,Severe delinquency
+2862,S5,Low utilisation
+2868,S4,Lower credit-limit segment
+2873,S5,Low utilisation
+2877,S1,Severe delinquency
+2890,S4,Lower credit-limit segment
+2895,S6,Other behavioural profiles
+2896,S1,Severe delinquency
+2903,S3,"High utilisation, weak payment (no negative-bill months)"
+2910,S1,Severe delinquency
+2931,S6,Other behavioural profiles
+2941,S4,Lower credit-limit segment
+2942,S1,Severe delinquency
+2948,S1,Severe delinquency
+2949,S3,"High utilisation, weak payment (no negative-bill months)"
+2976,S5,Low utilisation
+2977,S5,Low utilisation
+2980,S5,Low utilisation
+2989,S5,Low utilisation
+2992,S5,Low utilisation
+3003,S1,Severe delinquency
+3005,S1,Severe delinquency
+3012,S1,Severe delinquency
+3018,S4,Lower credit-limit segment
+3028,S6,Other behavioural profiles
+3057,S5,Low utilisation
+3060,S5,Low utilisation
+3071,S5,Low utilisation
+3083,S6,Other behavioural profiles
+3084,S5,Low utilisation
+3094,S1,Severe delinquency
+3111,S6,Other behavioural profiles
+3112,S6,Other behavioural profiles
+3119,S3,"High utilisation, weak payment (no negative-bill months)"
+3120,S5,Low utilisation
+3148,S4,Lower credit-limit segment
+3152,S1,Severe delinquency
+3162,S4,Lower credit-limit segment
+3165,S1,Severe delinquency
+3173,S6,Other behavioural profiles
+3177,S5,Low utilisation
+3181,S1,Severe delinquency
+3185,S4,Lower credit-limit segment
+3186,S1,Severe delinquency
+3191,S1,Severe delinquency
+3197,S4,Lower credit-limit segment
+3198,S4,Lower credit-limit segment
+3205,S5,Low utilisation
+3206,S2,Moderate delinquency
+3211,S1,Severe delinquency
+3215,S4,Lower credit-limit segment
+3222,S5,Low utilisation
+3229,S4,Lower credit-limit segment
+3231,S5,Low utilisation
+3241,S5,Low utilisation
+3254,S1,Severe delinquency
+3265,S1,Severe delinquency
+3267,S5,Low utilisation
+3272,S5,Low utilisation
+3274,S4,Lower credit-limit segment
+3277,S3,"High utilisation, weak payment (no negative-bill months)"
+3278,S2,Moderate delinquency
+3288,S1,Severe delinquency
+3299,S1,Severe delinquency
+3308,S5,Low utilisation
+3312,S6,Other behavioural profiles
+3322,S4,Lower credit-limit segment
+3327,S5,Low utilisation
+3331,S1,Severe delinquency
+3334,S5,Low utilisation
+3343,S4,Lower credit-limit segment
+3349,S1,Severe delinquency
+3361,S1,Severe delinquency
+3364,S3,"High utilisation, weak payment (no negative-bill months)"
+3380,S5,Low utilisation
+3383,S5,Low utilisation
+3397,S2,Moderate delinquency
+3399,S2,Moderate delinquency
+3411,S4,Lower credit-limit segment
+3433,S1,Severe delinquency
+3435,S5,Low utilisation
+3439,S5,Low utilisation
+3445,S5,Low utilisation
+3465,S5,Low utilisation
+3469,S2,Moderate delinquency
+3471,S2,Moderate delinquency
+3481,S5,Low utilisation
+3482,S1,Severe delinquency
+3499,S1,Severe delinquency
+3504,S4,Lower credit-limit segment
+3506,S5,Low utilisation
+3516,S5,Low utilisation
+3522,S6,Other behavioural profiles
+3528,S1,Severe delinquency
+3531,S5,Low utilisation
+3540,S1,Severe delinquency
+3546,S5,Low utilisation
+3550,S4,Lower credit-limit segment
+3554,S4,Lower credit-limit segment
+3570,S6,Other behavioural profiles
+3573,S1,Severe delinquency
+3580,S1,Severe delinquency
+3581,S5,Low utilisation
+3586,S2,Moderate delinquency
+3588,S5,Low utilisation
+3595,S3,"High utilisation, weak payment (no negative-bill months)"
+3619,S1,Severe delinquency
+3622,S5,Low utilisation
+3626,S2,Moderate delinquency
+3627,S4,Lower credit-limit segment
+3628,S6,Other behavioural profiles
+3634,S1,Severe delinquency
+3650,S1,Severe delinquency
+3653,S6,Other behavioural profiles
+3661,S5,Low utilisation
+3662,S5,Low utilisation
+3663,S5,Low utilisation
+3664,S1,Severe delinquency
+3665,S1,Severe delinquency
+3667,S6,Other behavioural profiles
+3685,S6,Other behavioural profiles
+3689,S1,Severe delinquency
+3690,S2,Moderate delinquency
+3694,S1,Severe delinquency
+3695,S1,Severe delinquency
+3700,S4,Lower credit-limit segment
+3702,S5,Low utilisation
+3705,S4,Lower credit-limit segment
+3713,S1,Severe delinquency
+3718,S2,Moderate delinquency
+3729,S1,Severe delinquency
+3741,S6,Other behavioural profiles
+3744,S1,Severe delinquency
+3747,S5,Low utilisation
+3748,S5,Low utilisation
+3749,S6,Other behavioural profiles
+3766,S4,Lower credit-limit segment
+3770,S2,Moderate delinquency
+3783,S1,Severe delinquency
+3789,S4,Lower credit-limit segment
+3790,S1,Severe delinquency
+3802,S5,Low utilisation
+3809,S6,Other behavioural profiles
+3817,S1,Severe delinquency
+3822,S5,Low utilisation
+3826,S5,Low utilisation
+3849,S1,Severe delinquency
+3852,S2,Moderate delinquency
+3873,S1,Severe delinquency
+3880,S3,"High utilisation, weak payment (no negative-bill months)"
+3883,S5,Low utilisation
+3886,S5,Low utilisation
+3891,S5,Low utilisation
+3892,S5,Low utilisation
+3905,S1,Severe delinquency
+3927,S3,"High utilisation, weak payment (no negative-bill months)"
+3936,S1,Severe delinquency
+3945,S4,Lower credit-limit segment
+3951,S1,Severe delinquency
+3971,S5,Low utilisation
+3975,S5,Low utilisation
+3999,S1,Severe delinquency
+4019,S2,Moderate delinquency
+4023,S5,Low utilisation
+4030,S5,Low utilisation
+4033,S3,"High utilisation, weak payment (no negative-bill months)"
+4045,S5,Low utilisation
+4054,S4,Lower credit-limit segment
+4055,S4,Lower credit-limit segment
+4062,S5,Low utilisation
+4064,S2,Moderate delinquency
+4065,S1,Severe delinquency
+4067,S4,Lower credit-limit segment
+4072,S6,Other behavioural profiles
+4079,S5,Low utilisation
+4081,S5,Low utilisation
+4086,S3,"High utilisation, weak payment (no negative-bill months)"
+4089,S5,Low utilisation
+4093,S1,Severe delinquency
+4096,S1,Severe delinquency
+4104,S5,Low utilisation
+4117,S5,Low utilisation
+4119,S1,Severe delinquency
+4123,S5,Low utilisation
+4124,S5,Low utilisation
+4126,S3,"High utilisation, weak payment (no negative-bill months)"
+4129,S5,Low utilisation
+4139,S3,"High utilisation, weak payment (no negative-bill months)"
+4140,S1,Severe delinquency
+4143,S3,"High utilisation, weak payment (no negative-bill months)"
+4147,S6,Other behavioural profiles
+4158,S3,"High utilisation, weak payment (no negative-bill months)"
+4192,S4,Lower credit-limit segment
+4194,S1,Severe delinquency
+4197,S1,Severe delinquency
+4203,S1,Severe delinquency
+4221,S6,Other behavioural profiles
+4226,S5,Low utilisation
+4234,S6,Other behavioural profiles
+4242,S3,"High utilisation, weak payment (no negative-bill months)"
+4248,S5,Low utilisation
+4252,S5,Low utilisation
+4266,S6,Other behavioural profiles
+4270,S4,Lower credit-limit segment
+4281,S5,Low utilisation
+4282,S5,Low utilisation
+4283,S5,Low utilisation
+4294,S5,Low utilisation
+4295,S1,Severe delinquency
+4297,S1,Severe delinquency
+4298,S4,Lower credit-limit segment
+4302,S1,Severe delinquency
+4313,S5,Low utilisation
+4314,S4,Lower credit-limit segment
+4315,S2,Moderate delinquency
+4324,S1,Severe delinquency
+4330,S2,Moderate delinquency
+4331,S1,Severe delinquency
+4338,S6,Other behavioural profiles
+4339,S1,Severe delinquency
+4343,S3,"High utilisation, weak payment (no negative-bill months)"
+4350,S1,Severe delinquency
+4372,S6,Other behavioural profiles
+4373,S5,Low utilisation
+4378,S1,Severe delinquency
+4381,S5,Low utilisation
+4390,S2,Moderate delinquency
+4407,S3,"High utilisation, weak payment (no negative-bill months)"
+4417,S2,Moderate delinquency
+4424,S4,Lower credit-limit segment
+4426,S5,Low utilisation
+4430,S1,Severe delinquency
+4432,S5,Low utilisation
+4445,S1,Severe delinquency
+4452,S4,Lower credit-limit segment
+4458,S5,Low utilisation
+4463,S4,Lower credit-limit segment
+4466,S1,Severe delinquency
+4468,S3,"High utilisation, weak payment (no negative-bill months)"
+4471,S1,Severe delinquency
+4473,S6,Other behavioural profiles
+4479,S5,Low utilisation
+4487,S4,Lower credit-limit segment
+4507,S3,"High utilisation, weak payment (no negative-bill months)"
+4519,S6,Other behavioural profiles
+4523,S1,Severe delinquency
+4524,S5,Low utilisation
+4527,S6,Other behavioural profiles
+4531,S5,Low utilisation
+4550,S6,Other behavioural profiles
+4559,S1,Severe delinquency
+4578,S5,Low utilisation
+4581,S5,Low utilisation
+4588,S5,Low utilisation
+4593,S1,Severe delinquency
+4603,S5,Low utilisation
+4614,S4,Lower credit-limit segment
+4622,S1,Severe delinquency
+4623,S5,Low utilisation
+4639,S4,Lower credit-limit segment
+4644,S6,Other behavioural profiles
+4652,S1,Severe delinquency
+4653,S5,Low utilisation
+4666,S5,Low utilisation
+4678,S5,Low utilisation
+4681,S3,"High utilisation, weak payment (no negative-bill months)"
+4686,S5,Low utilisation
+4691,S1,Severe delinquency
+4692,S5,Low utilisation
+4695,S3,"High utilisation, weak payment (no negative-bill months)"
+4696,S3,"High utilisation, weak payment (no negative-bill months)"
+4700,S4,Lower credit-limit segment
+4701,S1,Severe delinquency
+4705,S1,Severe delinquency
+4706,S2,Moderate delinquency
+4707,S5,Low utilisation
+4708,S1,Severe delinquency
+4717,S5,Low utilisation
+4719,S6,Other behavioural profiles
+4725,S1,Severe delinquency
+4726,S3,"High utilisation, weak payment (no negative-bill months)"
+4728,S5,Low utilisation
+4747,S1,Severe delinquency
+4751,S4,Lower credit-limit segment
+4758,S5,Low utilisation
+4763,S1,Severe delinquency
+4765,S1,Severe delinquency
+4773,S3,"High utilisation, weak payment (no negative-bill months)"
+4774,S4,Lower credit-limit segment
+4788,S6,Other behavioural profiles
+4789,S1,Severe delinquency
+4791,S1,Severe delinquency
+4796,S3,"High utilisation, weak payment (no negative-bill months)"
+4804,S1,Severe delinquency
+4818,S6,Other behavioural profiles
+4827,S2,Moderate delinquency
+4828,S6,Other behavioural profiles
+4836,S3,"High utilisation, weak payment (no negative-bill months)"
+4838,S5,Low utilisation
+4839,S1,Severe delinquency
+4844,S1,Severe delinquency
+4851,S6,Other behavioural profiles
+4852,S1,Severe delinquency
+4860,S5,Low utilisation
+4877,S1,Severe delinquency
+4882,S6,Other behavioural profiles
+4892,S5,Low utilisation
+4894,S1,Severe delinquency
+4898,S6,Other behavioural profiles
+4902,S1,Severe delinquency
+4905,S1,Severe delinquency
+4910,S1,Severe delinquency
+4916,S1,Severe delinquency
+4917,S5,Low utilisation
+4922,S1,Severe delinquency
+4931,S3,"High utilisation, weak payment (no negative-bill months)"
+4933,S3,"High utilisation, weak payment (no negative-bill months)"
+4935,S1,Severe delinquency
+4936,S4,Lower credit-limit segment
+4940,S6,Other behavioural profiles
+4954,S1,Severe delinquency
+4959,S1,Severe delinquency
+4960,S5,Low utilisation
+4970,S5,Low utilisation
+4974,S1,Severe delinquency
+4989,S1,Severe delinquency
+4997,S5,Low utilisation
+5002,S5,Low utilisation
+5004,S6,Other behavioural profiles
+5019,S5,Low utilisation
+5048,S6,Other behavioural profiles
+5049,S1,Severe delinquency
+5050,S1,Severe delinquency
+5065,S1,Severe delinquency
+5066,S2,Moderate delinquency
+5079,S1,Severe delinquency
+5081,S1,Severe delinquency
+5088,S4,Lower credit-limit segment
+5098,S1,Severe delinquency
+5105,S6,Other behavioural profiles
+5107,S3,"High utilisation, weak payment (no negative-bill months)"
+5117,S1,Severe delinquency
+5120,S5,Low utilisation
+5131,S1,Severe delinquency
+5133,S5,Low utilisation
+5135,S1,Severe delinquency
+5145,S4,Lower credit-limit segment
+5148,S1,Severe delinquency
+5184,S6,Other behavioural profiles
+5186,S5,Low utilisation
+5188,S5,Low utilisation
+5192,S4,Lower credit-limit segment
+5200,S1,Severe delinquency
+5201,S6,Other behavioural profiles
+5206,S4,Lower credit-limit segment
+5210,S4,Lower credit-limit segment
+5230,S5,Low utilisation
+5231,S3,"High utilisation, weak payment (no negative-bill months)"
+5246,S5,Low utilisation
+5247,S5,Low utilisation
+5248,S1,Severe delinquency
+5252,S6,Other behavioural profiles
+5253,S5,Low utilisation
+5254,S5,Low utilisation
+5259,S5,Low utilisation
+5261,S1,Severe delinquency
+5272,S5,Low utilisation
+5275,S4,Lower credit-limit segment
+5276,S6,Other behavioural profiles
+5280,S4,Lower credit-limit segment
+5290,S6,Other behavioural profiles
+5302,S5,Low utilisation
+5326,S5,Low utilisation
+5328,S5,Low utilisation
+5331,S4,Lower credit-limit segment
+5333,S3,"High utilisation, weak payment (no negative-bill months)"
+5346,S1,Severe delinquency
+5350,S1,Severe delinquency
+5357,S5,Low utilisation
+5374,S6,Other behavioural profiles
+5380,S5,Low utilisation
+5395,S1,Severe delinquency
+5397,S4,Lower credit-limit segment
+5400,S5,Low utilisation
+5406,S1,Severe delinquency
+5409,S6,Other behavioural profiles
+5415,S6,Other behavioural profiles
+5418,S3,"High utilisation, weak payment (no negative-bill months)"
+5419,S3,"High utilisation, weak payment (no negative-bill months)"
+5421,S5,Low utilisation
+5426,S2,Moderate delinquency
+5432,S6,Other behavioural profiles
+5441,S1,Severe delinquency
+5453,S5,Low utilisation
+5456,S1,Severe delinquency
+5457,S3,"High utilisation, weak payment (no negative-bill months)"
+5466,S2,Moderate delinquency
+5474,S5,Low utilisation
+5479,S6,Other behavioural profiles
+5485,S5,Low utilisation
+5488,S1,Severe delinquency
+5495,S6,Other behavioural profiles
+5499,S1,Severe delinquency
+5500,S5,Low utilisation
+5518,S1,Severe delinquency
+5529,S1,Severe delinquency
+5545,S2,Moderate delinquency
+5547,S4,Lower credit-limit segment
+5549,S6,Other behavioural profiles
+5555,S5,Low utilisation
+5558,S1,Severe delinquency
+5559,S5,Low utilisation
+5572,S1,Severe delinquency
+5577,S5,Low utilisation
+5578,S4,Lower credit-limit segment
+5581,S1,Severe delinquency
+5598,S4,Lower credit-limit segment
+5613,S5,Low utilisation
+5618,S4,Lower credit-limit segment
+5623,S5,Low utilisation
+5624,S5,Low utilisation
+5631,S1,Severe delinquency
+5634,S6,Other behavioural profiles
+5638,S1,Severe delinquency
+5646,S5,Low utilisation
+5655,S5,Low utilisation
+5669,S3,"High utilisation, weak payment (no negative-bill months)"
+5670,S1,Severe delinquency
+5671,S5,Low utilisation
+5672,S6,Other behavioural profiles
+5683,S1,Severe delinquency
+5685,S1,Severe delinquency
+5686,S5,Low utilisation
+5689,S5,Low utilisation
+5690,S5,Low utilisation
+5691,S5,Low utilisation
+5692,S5,Low utilisation
+5702,S5,Low utilisation
+5710,S6,Other behavioural profiles
+5717,S5,Low utilisation
+5718,S1,Severe delinquency
+5720,S5,Low utilisation
+5737,S1,Severe delinquency
+5738,S5,Low utilisation
+5755,S1,Severe delinquency
+5760,S6,Other behavioural profiles
+5764,S4,Lower credit-limit segment
+5768,S6,Other behavioural profiles
+5769,S5,Low utilisation
+5771,S1,Severe delinquency
+5779,S6,Other behavioural profiles
+5792,S6,Other behavioural profiles
+5798,S4,Lower credit-limit segment
+5801,S2,Moderate delinquency
+5802,S5,Low utilisation
+5825,S1,Severe delinquency
+5832,S1,Severe delinquency
+5835,S1,Severe delinquency
+5839,S1,Severe delinquency
+5848,S2,Moderate delinquency
+5854,S4,Lower credit-limit segment
+5862,S4,Lower credit-limit segment
+5866,S5,Low utilisation
+5884,S1,Severe delinquency
+5889,S5,Low utilisation
+5895,S1,Severe delinquency
+5908,S1,Severe delinquency
+5912,S1,Severe delinquency
+5939,S6,Other behavioural profiles
+5961,S6,Other behavioural profiles
+5963,S5,Low utilisation
+5970,S5,Low utilisation
+5975,S5,Low utilisation
+5984,S6,Other behavioural profiles
+5989,S1,Severe delinquency
+5991,S1,Severe delinquency
+5997,S4,Lower credit-limit segment
+6006,S5,Low utilisation
+6029,S5,Low utilisation
+6039,S1,Severe delinquency
+6041,S1,Severe delinquency
+6057,S6,Other behavioural profiles
+6067,S1,Severe delinquency
+6071,S6,Other behavioural profiles
+6076,S4,Lower credit-limit segment
+6079,S1,Severe delinquency
+6084,S1,Severe delinquency
+6095,S5,Low utilisation
+6111,S2,Moderate delinquency
+6114,S4,Lower credit-limit segment
+6128,S1,Severe delinquency
+6143,S5,Low utilisation
+6144,S6,Other behavioural profiles
+6151,S2,Moderate delinquency
+6159,S6,Other behavioural profiles
+6165,S6,Other behavioural profiles
+6172,S4,Lower credit-limit segment
+6178,S4,Lower credit-limit segment
+6180,S6,Other behavioural profiles
+6182,S1,Severe delinquency
+6185,S6,Other behavioural profiles
+6192,S2,Moderate delinquency
+6195,S5,Low utilisation
+6206,S5,Low utilisation
+6209,S1,Severe delinquency
+6214,S5,Low utilisation
+6229,S1,Severe delinquency
+6233,S1,Severe delinquency
+6236,S2,Moderate delinquency
+6252,S5,Low utilisation
+6262,S3,"High utilisation, weak payment (no negative-bill months)"
+6271,S4,Lower credit-limit segment
+6280,S6,Other behavioural profiles
+6288,S6,Other behavioural profiles
+6290,S1,Severe delinquency
+6295,S5,Low utilisation
+6297,S3,"High utilisation, weak payment (no negative-bill months)"
+6302,S5,Low utilisation
+6306,S1,Severe delinquency
+6310,S5,Low utilisation
+6315,S3,"High utilisation, weak payment (no negative-bill months)"
+6325,S5,Low utilisation
+6355,S5,Low utilisation
+6360,S4,Lower credit-limit segment
+6362,S1,Severe delinquency
+6367,S2,Moderate delinquency
+6370,S6,Other behavioural profiles
+6375,S1,Severe delinquency
+6378,S4,Lower credit-limit segment
+6386,S2,Moderate delinquency
+6393,S5,Low utilisation
+6396,S1,Severe delinquency
+6399,S4,Lower credit-limit segment
+6404,S1,Severe delinquency
+6406,S2,Moderate delinquency
+6407,S5,Low utilisation
+6427,S1,Severe delinquency
+6429,S1,Severe delinquency
+6434,S4,Lower credit-limit segment
+6437,S4,Lower credit-limit segment
+6445,S6,Other behavioural profiles
+6451,S4,Lower credit-limit segment
+6452,S5,Low utilisation
+6454,S1,Severe delinquency
+6459,S2,Moderate delinquency
+6464,S5,Low utilisation
+6469,S6,Other behavioural profiles
+6470,S5,Low utilisation
+6472,S5,Low utilisation
+6477,S1,Severe delinquency
+6480,S5,Low utilisation
+6489,S5,Low utilisation
+6490,S1,Severe delinquency
+6492,S1,Severe delinquency
+6498,S1,Severe delinquency
+6515,S1,Severe delinquency
+6518,S1,Severe delinquency
+6545,S5,Low utilisation
+6552,S5,Low utilisation
+6554,S5,Low utilisation
+6570,S1,Severe delinquency
+6575,S5,Low utilisation
+6576,S1,Severe delinquency
+6580,S1,Severe delinquency
+6582,S1,Severe delinquency
+6584,S1,Severe delinquency
+6598,S5,Low utilisation
+6601,S1,Severe delinquency
+6611,S5,Low utilisation
+6615,S6,Other behavioural profiles
+6621,S5,Low utilisation
+6622,S1,Severe delinquency
+6626,S1,Severe delinquency
+6630,S1,Severe delinquency
+6633,S1,Severe delinquency
+6641,S3,"High utilisation, weak payment (no negative-bill months)"
+6642,S6,Other behavioural profiles
+6649,S5,Low utilisation
+6669,S3,"High utilisation, weak payment (no negative-bill months)"
+6671,S5,Low utilisation
+6675,S5,Low utilisation
+6681,S6,Other behavioural profiles
+6695,S4,Lower credit-limit segment
+6696,S2,Moderate delinquency
+6703,S1,Severe delinquency
+6716,S2,Moderate delinquency
+6727,S1,Severe delinquency
+6729,S6,Other behavioural profiles
+6737,S3,"High utilisation, weak payment (no negative-bill months)"
+6738,S2,Moderate delinquency
+6745,S1,Severe delinquency
+6755,S4,Lower credit-limit segment
+6757,S5,Low utilisation
+6761,S6,Other behavioural profiles
+6773,S6,Other behavioural profiles
+6783,S2,Moderate delinquency
+6785,S1,Severe delinquency
+6786,S5,Low utilisation
+6803,S3,"High utilisation, weak payment (no negative-bill months)"
+6804,S4,Lower credit-limit segment
+6806,S4,Lower credit-limit segment
+6808,S1,Severe delinquency
+6831,S6,Other behavioural profiles
+6848,S6,Other behavioural profiles
+6849,S5,Low utilisation
+6859,S3,"High utilisation, weak payment (no negative-bill months)"
+6865,S6,Other behavioural profiles
+6866,S5,Low utilisation
+6868,S4,Lower credit-limit segment
+6869,S5,Low utilisation
+6871,S1,Severe delinquency
+6874,S1,Severe delinquency
+6875,S4,Lower credit-limit segment
+6876,S1,Severe delinquency
+6877,S5,Low utilisation
+6883,S6,Other behavioural profiles
+6898,S1,Severe delinquency
+6905,S6,Other behavioural profiles
+6911,S3,"High utilisation, weak payment (no negative-bill months)"
+6913,S6,Other behavioural profiles
+6917,S1,Severe delinquency
+6918,S1,Severe delinquency
+6923,S2,Moderate delinquency
+6931,S2,Moderate delinquency
+6935,S5,Low utilisation
+6940,S4,Lower credit-limit segment
+6952,S1,Severe delinquency
+6954,S6,Other behavioural profiles
+6961,S4,Lower credit-limit segment
+6988,S1,Severe delinquency
+6991,S1,Severe delinquency
+7001,S4,Lower credit-limit segment
+7009,S1,Severe delinquency
+7013,S5,Low utilisation
+7022,S6,Other behavioural profiles
+7033,S4,Lower credit-limit segment
+7036,S5,Low utilisation
+7042,S4,Lower credit-limit segment
+7048,S2,Moderate delinquency
+7050,S4,Lower credit-limit segment
+7054,S1,Severe delinquency
+7063,S3,"High utilisation, weak payment (no negative-bill months)"
+7065,S1,Severe delinquency
+7069,S1,Severe delinquency
+7082,S6,Other behavioural profiles
+7089,S6,Other behavioural profiles
+7108,S2,Moderate delinquency
+7109,S5,Low utilisation
+7110,S1,Severe delinquency
+7117,S6,Other behavioural profiles
+7120,S5,Low utilisation
+7123,S1,Severe delinquency
+7149,S2,Moderate delinquency
+7153,S6,Other behavioural profiles
+7159,S6,Other behavioural profiles
+7166,S5,Low utilisation
+7169,S1,Severe delinquency
+7178,S2,Moderate delinquency
+7191,S6,Other behavioural profiles
+7221,S4,Lower credit-limit segment
+7225,S5,Low utilisation
+7229,S6,Other behavioural profiles
+7232,S6,Other behavioural profiles
+7233,S4,Lower credit-limit segment
+7234,S1,Severe delinquency
+7236,S4,Lower credit-limit segment
+7245,S1,Severe delinquency
+7246,S4,Lower credit-limit segment
+7251,S1,Severe delinquency
+7252,S3,"High utilisation, weak payment (no negative-bill months)"
+7253,S5,Low utilisation
+7257,S6,Other behavioural profiles
+7266,S5,Low utilisation
+7273,S1,Severe delinquency
+7283,S5,Low utilisation
+7288,S5,Low utilisation
+7290,S3,"High utilisation, weak payment (no negative-bill months)"
+7293,S2,Moderate delinquency
+7299,S5,Low utilisation
+7309,S5,Low utilisation
+7311,S1,Severe delinquency
+7313,S5,Low utilisation
+7321,S5,Low utilisation
+7322,S5,Low utilisation
+7326,S6,Other behavioural profiles
+7339,S1,Severe delinquency
+7343,S4,Lower credit-limit segment
+7344,S6,Other behavioural profiles
+7348,S5,Low utilisation
+7351,S5,Low utilisation
+7358,S5,Low utilisation
+7367,S5,Low utilisation
+7372,S1,Severe delinquency
+7375,S1,Severe delinquency
+7391,S3,"High utilisation, weak payment (no negative-bill months)"
+7393,S5,Low utilisation
+7399,S5,Low utilisation
+7403,S5,Low utilisation
+7407,S5,Low utilisation
+7415,S2,Moderate delinquency
+7422,S5,Low utilisation
+7427,S6,Other behavioural profiles
+7430,S5,Low utilisation
+7444,S1,Severe delinquency
+7449,S5,Low utilisation
+7451,S6,Other behavioural profiles
+7455,S3,"High utilisation, weak payment (no negative-bill months)"
+7459,S1,Severe delinquency
+7460,S5,Low utilisation
+7465,S5,Low utilisation
+7469,S1,Severe delinquency
+7473,S1,Severe delinquency
+7477,S4,Lower credit-limit segment
+7479,S6,Other behavioural profiles
+7490,S1,Severe delinquency
+7498,S5,Low utilisation
+7506,S1,Severe delinquency
+7524,S5,Low utilisation
+7526,S1,Severe delinquency
+7535,S1,Severe delinquency
+7538,S1,Severe delinquency
+7542,S1,Severe delinquency
+7543,S2,Moderate delinquency
+7544,S6,Other behavioural profiles
+7548,S5,Low utilisation
+7560,S5,Low utilisation
+7561,S1,Severe delinquency
+7592,S1,Severe delinquency
+7595,S4,Lower credit-limit segment
+7599,S1,Severe delinquency
+7602,S5,Low utilisation
+7606,S5,Low utilisation
+7615,S4,Lower credit-limit segment
+7625,S1,Severe delinquency
+7633,S1,Severe delinquency
+7644,S1,Severe delinquency
+7649,S5,Low utilisation
+7658,S2,Moderate delinquency
+7664,S6,Other behavioural profiles
+7669,S5,Low utilisation
+7673,S1,Severe delinquency
+7689,S4,Lower credit-limit segment
+7690,S6,Other behavioural profiles
+7697,S5,Low utilisation
+7738,S5,Low utilisation
+7739,S1,Severe delinquency
+7746,S6,Other behavioural profiles
+7766,S6,Other behavioural profiles
+7774,S5,Low utilisation
+7775,S1,Severe delinquency
+7776,S1,Severe delinquency
+7777,S2,Moderate delinquency
+7781,S6,Other behavioural profiles
+7786,S1,Severe delinquency
+7796,S1,Severe delinquency
+7800,S4,Lower credit-limit segment
+7804,S5,Low utilisation
+7813,S6,Other behavioural profiles
+7834,S5,Low utilisation
+7839,S6,Other behavioural profiles
+7841,S5,Low utilisation
+7843,S2,Moderate delinquency
+7846,S5,Low utilisation
+7850,S6,Other behavioural profiles
+7856,S3,"High utilisation, weak payment (no negative-bill months)"
+7857,S1,Severe delinquency
+7858,S2,Moderate delinquency
+7859,S5,Low utilisation
+7871,S5,Low utilisation
+7880,S1,Severe delinquency
+7883,S5,Low utilisation
+7891,S5,Low utilisation
+7893,S4,Lower credit-limit segment
+7901,S5,Low utilisation
+7902,S1,Severe delinquency
+7909,S5,Low utilisation
+7926,S1,Severe delinquency
+7927,S1,Severe delinquency
+7936,S3,"High utilisation, weak payment (no negative-bill months)"
+7938,S5,Low utilisation
+7940,S1,Severe delinquency
+7944,S4,Lower credit-limit segment
+7951,S3,"High utilisation, weak payment (no negative-bill months)"
+7960,S1,Severe delinquency
+7980,S1,Severe delinquency
+7991,S3,"High utilisation, weak payment (no negative-bill months)"
+7992,S5,Low utilisation
+8000,S6,Other behavioural profiles
+8010,S4,Lower credit-limit segment
+8019,S3,"High utilisation, weak payment (no negative-bill months)"
+8022,S1,Severe delinquency
+8028,S1,Severe delinquency
+8034,S4,Lower credit-limit segment
+8041,S6,Other behavioural profiles
+8042,S1,Severe delinquency
+8043,S1,Severe delinquency
+8072,S4,Lower credit-limit segment
+8074,S1,Severe delinquency
+8077,S2,Moderate delinquency
+8089,S5,Low utilisation
+8092,S2,Moderate delinquency
+8094,S5,Low utilisation
+8096,S5,Low utilisation
+8102,S3,"High utilisation, weak payment (no negative-bill months)"
+8106,S1,Severe delinquency
+8114,S1,Severe delinquency
+8118,S1,Severe delinquency
+8121,S5,Low utilisation
+8124,S6,Other behavioural profiles
+8137,S5,Low utilisation
+8139,S1,Severe delinquency
+8150,S6,Other behavioural profiles
+8166,S4,Lower credit-limit segment
+8167,S5,Low utilisation
+8169,S6,Other behavioural profiles
+8171,S3,"High utilisation, weak payment (no negative-bill months)"
+8178,S1,Severe delinquency
+8180,S5,Low utilisation
+8198,S6,Other behavioural profiles
+8207,S4,Lower credit-limit segment
+8210,S4,Lower credit-limit segment
+8211,S5,Low utilisation
+8214,S6,Other behavioural profiles
+8217,S1,Severe delinquency
+8220,S1,Severe delinquency
+8227,S1,Severe delinquency
+8229,S5,Low utilisation
+8240,S4,Lower credit-limit segment
+8242,S1,Severe delinquency
+8257,S5,Low utilisation
+8258,S2,Moderate delinquency
+8263,S3,"High utilisation, weak payment (no negative-bill months)"
+8265,S5,Low utilisation
+8272,S6,Other behavioural profiles
+8273,S4,Lower credit-limit segment
+8283,S5,Low utilisation
+8299,S1,Severe delinquency
+8313,S3,"High utilisation, weak payment (no negative-bill months)"
+8316,S4,Lower credit-limit segment
+8317,S6,Other behavioural profiles
+8318,S6,Other behavioural profiles
+8325,S6,Other behavioural profiles
+8334,S6,Other behavioural profiles
+8340,S5,Low utilisation
+8341,S1,Severe delinquency
+8342,S2,Moderate delinquency
+8343,S3,"High utilisation, weak payment (no negative-bill months)"
+8355,S6,Other behavioural profiles
+8374,S1,Severe delinquency
+8376,S2,Moderate delinquency
+8378,S2,Moderate delinquency
+8379,S5,Low utilisation
+8384,S5,Low utilisation
+8391,S1,Severe delinquency
+8392,S5,Low utilisation
+8406,S4,Lower credit-limit segment
+8416,S5,Low utilisation
+8417,S4,Lower credit-limit segment
+8435,S5,Low utilisation
+8439,S5,Low utilisation
+8446,S4,Lower credit-limit segment
+8447,S1,Severe delinquency
+8448,S6,Other behavioural profiles
+8456,S1,Severe delinquency
+8461,S5,Low utilisation
+8469,S1,Severe delinquency
+8473,S4,Lower credit-limit segment
+8487,S6,Other behavioural profiles
+8489,S3,"High utilisation, weak payment (no negative-bill months)"
+8498,S4,Lower credit-limit segment
+8504,S5,Low utilisation
+8507,S5,Low utilisation
+8518,S5,Low utilisation
+8520,S6,Other behavioural profiles
+8522,S1,Severe delinquency
+8540,S5,Low utilisation
+8549,S1,Severe delinquency
+8551,S6,Other behavioural profiles
+8554,S5,Low utilisation
+8555,S5,Low utilisation
+8574,S1,Severe delinquency
+8577,S1,Severe delinquency
+8582,S5,Low utilisation
+8587,S6,Other behavioural profiles
+8595,S5,Low utilisation
+8602,S3,"High utilisation, weak payment (no negative-bill months)"
+8618,S5,Low utilisation
+8629,S5,Low utilisation
+8639,S4,Lower credit-limit segment
+8640,S4,Lower credit-limit segment
+8643,S5,Low utilisation
+8655,S1,Severe delinquency
+8656,S1,Severe delinquency
+8657,S1,Severe delinquency
+8662,S5,Low utilisation
+8668,S4,Lower credit-limit segment
+8679,S5,Low utilisation
+8684,S5,Low utilisation
+8696,S5,Low utilisation
+8699,S1,Severe delinquency
+8707,S5,Low utilisation
+8713,S5,Low utilisation
+8719,S4,Lower credit-limit segment
+8721,S1,Severe delinquency
+8723,S4,Lower credit-limit segment
+8733,S2,Moderate delinquency
+8742,S1,Severe delinquency
+8749,S3,"High utilisation, weak payment (no negative-bill months)"
+8752,S1,Severe delinquency
+8756,S2,Moderate delinquency
+8758,S5,Low utilisation
+8771,S1,Severe delinquency
+8775,S1,Severe delinquency
+8787,S5,Low utilisation
+8793,S4,Lower credit-limit segment
+8794,S5,Low utilisation
+8796,S1,Severe delinquency
+8819,S5,Low utilisation
+8820,S3,"High utilisation, weak payment (no negative-bill months)"
+8831,S1,Severe delinquency
+8832,S1,Severe delinquency
+8844,S1,Severe delinquency
+8856,S3,"High utilisation, weak payment (no negative-bill months)"
+8859,S2,Moderate delinquency
+8864,S5,Low utilisation
+8865,S1,Severe delinquency
+8867,S5,Low utilisation
+8873,S5,Low utilisation
+8876,S5,Low utilisation
+8885,S4,Lower credit-limit segment
+8898,S1,Severe delinquency
+8902,S5,Low utilisation
+8911,S1,Severe delinquency
+8928,S4,Lower credit-limit segment
+8943,S6,Other behavioural profiles
+8945,S1,Severe delinquency
+8971,S6,Other behavioural profiles
+8974,S1,Severe delinquency
+8978,S6,Other behavioural profiles
+8986,S6,Other behavioural profiles
+9000,S1,Severe delinquency
+9001,S4,Lower credit-limit segment
+9003,S1,Severe delinquency
+9009,S2,Moderate delinquency
+9019,S5,Low utilisation
+9021,S5,Low utilisation
+9023,S2,Moderate delinquency
+9047,S4,Lower credit-limit segment
+9066,S6,Other behavioural profiles
+9076,S5,Low utilisation
+9082,S1,Severe delinquency
+9088,S2,Moderate delinquency
+9089,S4,Lower credit-limit segment
+9091,S6,Other behavioural profiles
+9096,S2,Moderate delinquency
+9101,S3,"High utilisation, weak payment (no negative-bill months)"
+9103,S1,Severe delinquency
+9111,S1,Severe delinquency
+9112,S6,Other behavioural profiles
+9127,S5,Low utilisation
+9130,S6,Other behavioural profiles
+9134,S1,Severe delinquency
+9142,S1,Severe delinquency
+9154,S1,Severe delinquency
+9158,S6,Other behavioural profiles
+9165,S1,Severe delinquency
+9166,S6,Other behavioural profiles
+9175,S5,Low utilisation
+9176,S6,Other behavioural profiles
+9178,S5,Low utilisation
+9187,S5,Low utilisation
+9189,S1,Severe delinquency
+9199,S5,Low utilisation
+9205,S5,Low utilisation
+9213,S1,Severe delinquency
+9215,S1,Severe delinquency
+9223,S1,Severe delinquency
+9226,S5,Low utilisation
+9229,S5,Low utilisation
+9230,S6,Other behavioural profiles
+9251,S1,Severe delinquency
+9257,S1,Severe delinquency
+9260,S5,Low utilisation
+9263,S5,Low utilisation
+9269,S4,Lower credit-limit segment
+9277,S5,Low utilisation
+9278,S5,Low utilisation
+9307,S2,Moderate delinquency
+9321,S6,Other behavioural profiles
+9325,S5,Low utilisation
+9334,S5,Low utilisation
+9337,S1,Severe delinquency
+9338,S5,Low utilisation
+9342,S6,Other behavioural profiles
+9355,S4,Lower credit-limit segment
+9356,S5,Low utilisation
+9369,S6,Other behavioural profiles
+9375,S4,Lower credit-limit segment
+9377,S5,Low utilisation
+9390,S1,Severe delinquency
+9404,S5,Low utilisation
+9406,S5,Low utilisation
+9416,S1,Severe delinquency
+9420,S1,Severe delinquency
+9427,S1,Severe delinquency
+9430,S1,Severe delinquency
+9446,S1,Severe delinquency
+9453,S5,Low utilisation
+9459,S6,Other behavioural profiles
+9462,S5,Low utilisation
+9463,S1,Severe delinquency
+9476,S2,Moderate delinquency
+9478,S4,Lower credit-limit segment
+9479,S5,Low utilisation
+9483,S6,Other behavioural profiles
+9505,S2,Moderate delinquency
+9515,S6,Other behavioural profiles
+9517,S5,Low utilisation
+9534,S1,Severe delinquency
+9541,S4,Lower credit-limit segment
+9549,S2,Moderate delinquency
+9553,S5,Low utilisation
+9567,S1,Severe delinquency
+9570,S1,Severe delinquency
+9586,S5,Low utilisation
+9591,S3,"High utilisation, weak payment (no negative-bill months)"
+9594,S1,Severe delinquency
+9602,S5,Low utilisation
+9615,S3,"High utilisation, weak payment (no negative-bill months)"
+9622,S6,Other behavioural profiles
+9623,S4,Lower credit-limit segment
+9626,S1,Severe delinquency
+9629,S1,Severe delinquency
+9632,S6,Other behavioural profiles
+9641,S1,Severe delinquency
+9643,S6,Other behavioural profiles
+9661,S1,Severe delinquency
+9667,S3,"High utilisation, weak payment (no negative-bill months)"
+9679,S6,Other behavioural profiles
+9682,S5,Low utilisation
+9690,S5,Low utilisation
+9696,S4,Lower credit-limit segment
+9698,S6,Other behavioural profiles
+9705,S5,Low utilisation
+9710,S5,Low utilisation
+9716,S1,Severe delinquency
+9723,S5,Low utilisation
+9732,S1,Severe delinquency
+9734,S6,Other behavioural profiles
+9741,S3,"High utilisation, weak payment (no negative-bill months)"
+9752,S5,Low utilisation
+9761,S6,Other behavioural profiles
+9762,S1,Severe delinquency
+9763,S5,Low utilisation
+9767,S2,Moderate delinquency
+9771,S1,Severe delinquency
+9777,S5,Low utilisation
+9791,S1,Severe delinquency
+9795,S1,Severe delinquency
+9817,S1,Severe delinquency
+9829,S2,Moderate delinquency
+9861,S6,Other behavioural profiles
+9864,S3,"High utilisation, weak payment (no negative-bill months)"
+9867,S1,Severe delinquency
+9872,S6,Other behavioural profiles
+9876,S5,Low utilisation
+9878,S6,Other behavioural profiles
+9882,S5,Low utilisation
+9884,S5,Low utilisation
+9900,S6,Other behavioural profiles
+9907,S5,Low utilisation
+9911,S3,"High utilisation, weak payment (no negative-bill months)"
+9918,S1,Severe delinquency
+9919,S1,Severe delinquency
+9920,S5,Low utilisation
+9930,S2,Moderate delinquency
+9932,S5,Low utilisation
+9939,S6,Other behavioural profiles
+9942,S1,Severe delinquency
+9943,S2,Moderate delinquency
+9948,S6,Other behavioural profiles
+9966,S6,Other behavioural profiles
+9967,S3,"High utilisation, weak payment (no negative-bill months)"
+9969,S2,Moderate delinquency
+9975,S4,Lower credit-limit segment
+9990,S6,Other behavioural profiles
+9994,S5,Low utilisation
+9996,S2,Moderate delinquency
+10022,S5,Low utilisation
+10036,S6,Other behavioural profiles
+10039,S1,Severe delinquency
+10040,S1,Severe delinquency
+10048,S5,Low utilisation
+10057,S4,Lower credit-limit segment
+10062,S1,Severe delinquency
+10071,S5,Low utilisation
+10072,S5,Low utilisation
+10076,S2,Moderate delinquency
+10077,S5,Low utilisation
+10084,S1,Severe delinquency
+10089,S1,Severe delinquency
+10090,S5,Low utilisation
+10092,S1,Severe delinquency
+10106,S1,Severe delinquency
+10119,S5,Low utilisation
+10124,S4,Lower credit-limit segment
+10125,S1,Severe delinquency
+10126,S4,Lower credit-limit segment
+10129,S1,Severe delinquency
+10144,S6,Other behavioural profiles
+10149,S1,Severe delinquency
+10152,S1,Severe delinquency
+10161,S5,Low utilisation
+10167,S1,Severe delinquency
+10171,S2,Moderate delinquency
+10182,S6,Other behavioural profiles
+10202,S1,Severe delinquency
+10205,S1,Severe delinquency
+10207,S5,Low utilisation
+10208,S3,"High utilisation, weak payment (no negative-bill months)"
+10211,S1,Severe delinquency
+10212,S5,Low utilisation
+10233,S1,Severe delinquency
+10260,S5,Low utilisation
+10265,S1,Severe delinquency
+10266,S4,Lower credit-limit segment
+10273,S2,Moderate delinquency
+10287,S4,Lower credit-limit segment
+10292,S5,Low utilisation
+10301,S6,Other behavioural profiles
+10305,S1,Severe delinquency
+10308,S5,Low utilisation
+10332,S5,Low utilisation
+10353,S5,Low utilisation
+10361,S1,Severe delinquency
+10382,S4,Lower credit-limit segment
+10424,S6,Other behavioural profiles
+10435,S5,Low utilisation
+10446,S3,"High utilisation, weak payment (no negative-bill months)"
+10449,S6,Other behavioural profiles
+10450,S2,Moderate delinquency
+10451,S5,Low utilisation
+10464,S5,Low utilisation
+10466,S6,Other behavioural profiles
+10468,S1,Severe delinquency
+10476,S5,Low utilisation
+10478,S1,Severe delinquency
+10481,S5,Low utilisation
+10485,S2,Moderate delinquency
+10489,S6,Other behavioural profiles
+10490,S1,Severe delinquency
+10491,S1,Severe delinquency
+10493,S5,Low utilisation
+10494,S4,Lower credit-limit segment
+10499,S3,"High utilisation, weak payment (no negative-bill months)"
+10504,S5,Low utilisation
+10513,S1,Severe delinquency
+10514,S5,Low utilisation
+10517,S6,Other behavioural profiles
+10525,S1,Severe delinquency
+10533,S3,"High utilisation, weak payment (no negative-bill months)"
+10546,S1,Severe delinquency
+10551,S5,Low utilisation
+10552,S5,Low utilisation
+10562,S5,Low utilisation
+10570,S1,Severe delinquency
+10575,S4,Lower credit-limit segment
+10585,S4,Lower credit-limit segment
+10591,S4,Lower credit-limit segment
+10600,S1,Severe delinquency
+10611,S1,Severe delinquency
+10612,S3,"High utilisation, weak payment (no negative-bill months)"
+10615,S1,Severe delinquency
+10616,S5,Low utilisation
+10617,S5,Low utilisation
+10625,S5,Low utilisation
+10630,S5,Low utilisation
+10636,S6,Other behavioural profiles
+10645,S5,Low utilisation
+10649,S1,Severe delinquency
+10650,S5,Low utilisation
+10655,S5,Low utilisation
+10657,S5,Low utilisation
+10659,S4,Lower credit-limit segment
+10666,S6,Other behavioural profiles
+10673,S1,Severe delinquency
+10677,S5,Low utilisation
+10681,S5,Low utilisation
+10691,S1,Severe delinquency
+10692,S6,Other behavioural profiles
+10696,S1,Severe delinquency
+10697,S1,Severe delinquency
+10706,S4,Lower credit-limit segment
+10725,S5,Low utilisation
+10727,S3,"High utilisation, weak payment (no negative-bill months)"
+10744,S5,Low utilisation
+10764,S5,Low utilisation
+10766,S1,Severe delinquency
+10772,S1,Severe delinquency
+10778,S5,Low utilisation
+10785,S1,Severe delinquency
+10794,S1,Severe delinquency
+10795,S1,Severe delinquency
+10801,S5,Low utilisation
+10802,S1,Severe delinquency
+10806,S5,Low utilisation
+10807,S5,Low utilisation
+10821,S3,"High utilisation, weak payment (no negative-bill months)"
+10841,S5,Low utilisation
+10858,S5,Low utilisation
+10861,S2,Moderate delinquency
+10863,S2,Moderate delinquency
+10874,S1,Severe delinquency
+10878,S1,Severe delinquency
+10887,S5,Low utilisation
+10892,S6,Other behavioural profiles
+10903,S3,"High utilisation, weak payment (no negative-bill months)"
+10904,S5,Low utilisation
+10907,S4,Lower credit-limit segment
+10908,S1,Severe delinquency
+10911,S3,"High utilisation, weak payment (no negative-bill months)"
+10928,S6,Other behavioural profiles
+10935,S5,Low utilisation
+10937,S1,Severe delinquency
+10939,S1,Severe delinquency
+10942,S2,Moderate delinquency
+10949,S1,Severe delinquency
+10950,S5,Low utilisation
+10951,S5,Low utilisation
+10960,S6,Other behavioural profiles
+10976,S5,Low utilisation
+10977,S5,Low utilisation
+10983,S1,Severe delinquency
+10998,S3,"High utilisation, weak payment (no negative-bill months)"
+11007,S1,Severe delinquency
+11011,S5,Low utilisation
+11014,S5,Low utilisation
+11020,S5,Low utilisation
+11026,S6,Other behavioural profiles
+11031,S1,Severe delinquency
+11035,S1,Severe delinquency
+11048,S1,Severe delinquency
+11050,S1,Severe delinquency
+11058,S5,Low utilisation
+11061,S2,Moderate delinquency
+11065,S1,Severe delinquency
+11067,S4,Lower credit-limit segment
+11068,S5,Low utilisation
+11070,S6,Other behavioural profiles
+11071,S3,"High utilisation, weak payment (no negative-bill months)"
+11091,S6,Other behavioural profiles
+11098,S6,Other behavioural profiles
+11099,S1,Severe delinquency
+11107,S1,Severe delinquency
+11111,S4,Lower credit-limit segment
+11118,S5,Low utilisation
+11121,S4,Lower credit-limit segment
+11125,S5,Low utilisation
+11128,S1,Severe delinquency
+11129,S5,Low utilisation
+11132,S3,"High utilisation, weak payment (no negative-bill months)"
+11134,S1,Severe delinquency
+11135,S5,Low utilisation
+11142,S6,Other behavioural profiles
+11159,S5,Low utilisation
+11163,S5,Low utilisation
+11170,S5,Low utilisation
+11172,S1,Severe delinquency
+11173,S6,Other behavioural profiles
+11178,S4,Lower credit-limit segment
+11184,S5,Low utilisation
+11201,S6,Other behavioural profiles
+11209,S6,Other behavioural profiles
+11221,S4,Lower credit-limit segment
+11227,S5,Low utilisation
+11232,S4,Lower credit-limit segment
+11236,S5,Low utilisation
+11237,S6,Other behavioural profiles
+11238,S1,Severe delinquency
+11241,S1,Severe delinquency
+11242,S4,Lower credit-limit segment
+11249,S6,Other behavioural profiles
+11257,S1,Severe delinquency
+11260,S1,Severe delinquency
+11261,S1,Severe delinquency
+11283,S1,Severe delinquency
+11285,S2,Moderate delinquency
+11288,S5,Low utilisation
+11290,S5,Low utilisation
+11300,S1,Severe delinquency
+11325,S5,Low utilisation
+11328,S6,Other behavioural profiles
+11337,S5,Low utilisation
+11338,S5,Low utilisation
+11339,S1,Severe delinquency
+11346,S1,Severe delinquency
+11353,S5,Low utilisation
+11354,S6,Other behavioural profiles
+11357,S1,Severe delinquency
+11359,S5,Low utilisation
+11366,S5,Low utilisation
+11371,S4,Lower credit-limit segment
+11380,S2,Moderate delinquency
+11385,S4,Lower credit-limit segment
+11402,S5,Low utilisation
+11403,S5,Low utilisation
+11409,S1,Severe delinquency
+11411,S4,Lower credit-limit segment
+11417,S5,Low utilisation
+11419,S2,Moderate delinquency
+11423,S5,Low utilisation
+11426,S1,Severe delinquency
+11452,S1,Severe delinquency
+11454,S5,Low utilisation
+11458,S1,Severe delinquency
+11460,S5,Low utilisation
+11465,S1,Severe delinquency
+11469,S5,Low utilisation
+11472,S1,Severe delinquency
+11474,S6,Other behavioural profiles
+11481,S5,Low utilisation
+11489,S6,Other behavioural profiles
+11492,S6,Other behavioural profiles
+11501,S5,Low utilisation
+11510,S6,Other behavioural profiles
+11516,S5,Low utilisation
+11518,S5,Low utilisation
+11521,S5,Low utilisation
+11535,S5,Low utilisation
+11538,S2,Moderate delinquency
+11543,S4,Lower credit-limit segment
+11550,S6,Other behavioural profiles
+11552,S1,Severe delinquency
+11555,S1,Severe delinquency
+11557,S6,Other behavioural profiles
+11571,S6,Other behavioural profiles
+11589,S5,Low utilisation
+11590,S1,Severe delinquency
+11592,S1,Severe delinquency
+11598,S5,Low utilisation
+11601,S5,Low utilisation
+11623,S1,Severe delinquency
+11634,S5,Low utilisation
+11646,S2,Moderate delinquency
+11650,S5,Low utilisation
+11663,S6,Other behavioural profiles
+11664,S1,Severe delinquency
+11668,S1,Severe delinquency
+11671,S4,Lower credit-limit segment
+11695,S5,Low utilisation
+11698,S5,Low utilisation
+11721,S1,Severe delinquency
+11723,S5,Low utilisation
+11731,S5,Low utilisation
+11734,S5,Low utilisation
+11746,S6,Other behavioural profiles
+11747,S5,Low utilisation
+11767,S1,Severe delinquency
+11769,S5,Low utilisation
+11770,S6,Other behavioural profiles
+11777,S1,Severe delinquency
+11780,S1,Severe delinquency
+11787,S4,Lower credit-limit segment
+11790,S1,Severe delinquency
+11800,S5,Low utilisation
+11807,S6,Other behavioural profiles
+11809,S1,Severe delinquency
+11814,S1,Severe delinquency
+11818,S1,Severe delinquency
+11820,S6,Other behavioural profiles
+11824,S6,Other behavioural profiles
+11829,S1,Severe delinquency
+11830,S1,Severe delinquency
+11832,S1,Severe delinquency
+11837,S2,Moderate delinquency
+11839,S5,Low utilisation
+11847,S3,"High utilisation, weak payment (no negative-bill months)"
+11859,S2,Moderate delinquency
+11863,S6,Other behavioural profiles
+11884,S5,Low utilisation
+11887,S4,Lower credit-limit segment
+11889,S5,Low utilisation
+11892,S1,Severe delinquency
+11893,S1,Severe delinquency
+11895,S3,"High utilisation, weak payment (no negative-bill months)"
+11897,S6,Other behavioural profiles
+11900,S4,Lower credit-limit segment
+11907,S1,Severe delinquency
+11912,S2,Moderate delinquency
+11933,S5,Low utilisation
+11935,S5,Low utilisation
+11944,S3,"High utilisation, weak payment (no negative-bill months)"
+11946,S5,Low utilisation
+11947,S1,Severe delinquency
+11952,S5,Low utilisation
+11953,S5,Low utilisation
+11963,S2,Moderate delinquency
+11965,S3,"High utilisation, weak payment (no negative-bill months)"
+11970,S5,Low utilisation
+11982,S5,Low utilisation
+11989,S2,Moderate delinquency
+11990,S5,Low utilisation
+11994,S1,Severe delinquency
+11997,S1,Severe delinquency
+12000,S1,Severe delinquency
+12020,S3,"High utilisation, weak payment (no negative-bill months)"
+12049,S1,Severe delinquency
+12054,S1,Severe delinquency
+12060,S5,Low utilisation
+12062,S5,Low utilisation
+12069,S1,Severe delinquency
+12070,S6,Other behavioural profiles
+12071,S6,Other behavioural profiles
+12078,S5,Low utilisation
+12101,S1,Severe delinquency
+12110,S5,Low utilisation
+12112,S5,Low utilisation
+12115,S2,Moderate delinquency
+12119,S5,Low utilisation
+12120,S1,Severe delinquency
+12122,S1,Severe delinquency
+12123,S6,Other behavioural profiles
+12145,S1,Severe delinquency
+12147,S5,Low utilisation
+12156,S1,Severe delinquency
+12157,S1,Severe delinquency
+12159,S5,Low utilisation
+12160,S2,Moderate delinquency
+12162,S5,Low utilisation
+12167,S6,Other behavioural profiles
+12200,S4,Lower credit-limit segment
+12206,S2,Moderate delinquency
+12207,S1,Severe delinquency
+12214,S5,Low utilisation
+12215,S4,Lower credit-limit segment
+12220,S4,Lower credit-limit segment
+12231,S1,Severe delinquency
+12234,S1,Severe delinquency
+12238,S1,Severe delinquency
+12242,S5,Low utilisation
+12248,S5,Low utilisation
+12250,S5,Low utilisation
+12261,S1,Severe delinquency
+12268,S5,Low utilisation
+12272,S5,Low utilisation
+12273,S5,Low utilisation
+12283,S2,Moderate delinquency
+12291,S4,Lower credit-limit segment
+12294,S5,Low utilisation
+12299,S2,Moderate delinquency
+12305,S4,Lower credit-limit segment
+12306,S4,Lower credit-limit segment
+12312,S5,Low utilisation
+12318,S6,Other behavioural profiles
+12322,S1,Severe delinquency
+12325,S3,"High utilisation, weak payment (no negative-bill months)"
+12326,S4,Lower credit-limit segment
+12327,S6,Other behavioural profiles
+12338,S5,Low utilisation
+12340,S5,Low utilisation
+12342,S6,Other behavioural profiles
+12344,S5,Low utilisation
+12346,S1,Severe delinquency
+12353,S5,Low utilisation
+12355,S4,Lower credit-limit segment
+12369,S5,Low utilisation
+12371,S5,Low utilisation
+12380,S5,Low utilisation
+12386,S4,Lower credit-limit segment
+12399,S1,Severe delinquency
+12405,S6,Other behavioural profiles
+12417,S1,Severe delinquency
+12420,S6,Other behavioural profiles
+12426,S5,Low utilisation
+12427,S4,Lower credit-limit segment
+12431,S1,Severe delinquency
+12433,S1,Severe delinquency
+12437,S4,Lower credit-limit segment
+12441,S5,Low utilisation
+12442,S6,Other behavioural profiles
+12451,S1,Severe delinquency
+12453,S5,Low utilisation
+12454,S1,Severe delinquency
+12457,S5,Low utilisation
+12463,S1,Severe delinquency
+12468,S1,Severe delinquency
+12470,S6,Other behavioural profiles
+12472,S1,Severe delinquency
+12479,S4,Lower credit-limit segment
+12480,S3,"High utilisation, weak payment (no negative-bill months)"
+12483,S4,Lower credit-limit segment
+12496,S1,Severe delinquency
+12522,S5,Low utilisation
+12524,S5,Low utilisation
+12527,S5,Low utilisation
+12537,S5,Low utilisation
+12544,S3,"High utilisation, weak payment (no negative-bill months)"
+12545,S4,Lower credit-limit segment
+12546,S5,Low utilisation
+12553,S3,"High utilisation, weak payment (no negative-bill months)"
+12567,S5,Low utilisation
+12572,S5,Low utilisation
+12589,S1,Severe delinquency
+12595,S5,Low utilisation
+12614,S5,Low utilisation
+12626,S6,Other behavioural profiles
+12632,S6,Other behavioural profiles
+12638,S5,Low utilisation
+12644,S4,Lower credit-limit segment
+12647,S5,Low utilisation
+12648,S6,Other behavioural profiles
+12649,S2,Moderate delinquency
+12654,S5,Low utilisation
+12661,S2,Moderate delinquency
+12664,S1,Severe delinquency
+12666,S2,Moderate delinquency
+12670,S5,Low utilisation
+12674,S1,Severe delinquency
+12684,S5,Low utilisation
+12686,S1,Severe delinquency
+12690,S3,"High utilisation, weak payment (no negative-bill months)"
+12715,S6,Other behavioural profiles
+12751,S1,Severe delinquency
+12752,S6,Other behavioural profiles
+12755,S6,Other behavioural profiles
+12760,S5,Low utilisation
+12767,S6,Other behavioural profiles
+12770,S6,Other behavioural profiles
+12771,S6,Other behavioural profiles
+12772,S5,Low utilisation
+12799,S1,Severe delinquency
+12804,S6,Other behavioural profiles
+12813,S1,Severe delinquency
+12815,S6,Other behavioural profiles
+12816,S4,Lower credit-limit segment
+12817,S3,"High utilisation, weak payment (no negative-bill months)"
+12831,S5,Low utilisation
+12835,S1,Severe delinquency
+12844,S5,Low utilisation
+12850,S4,Lower credit-limit segment
+12854,S1,Severe delinquency
+12860,S6,Other behavioural profiles
+12865,S5,Low utilisation
+12871,S5,Low utilisation
+12880,S5,Low utilisation
+12893,S1,Severe delinquency
+12898,S1,Severe delinquency
+12904,S6,Other behavioural profiles
+12906,S1,Severe delinquency
+12924,S2,Moderate delinquency
+12929,S6,Other behavioural profiles
+12931,S1,Severe delinquency
+12933,S2,Moderate delinquency
+12948,S6,Other behavioural profiles
+12950,S5,Low utilisation
+12989,S5,Low utilisation
+13000,S4,Lower credit-limit segment
+13002,S5,Low utilisation
+13010,S6,Other behavioural profiles
+13024,S5,Low utilisation
+13034,S5,Low utilisation
+13044,S1,Severe delinquency
+13057,S1,Severe delinquency
+13058,S5,Low utilisation
+13060,S1,Severe delinquency
+13070,S5,Low utilisation
+13081,S5,Low utilisation
+13086,S6,Other behavioural profiles
+13092,S1,Severe delinquency
+13106,S2,Moderate delinquency
+13107,S2,Moderate delinquency
+13133,S5,Low utilisation
+13134,S6,Other behavioural profiles
+13144,S6,Other behavioural profiles
+13148,S5,Low utilisation
+13153,S5,Low utilisation
+13156,S6,Other behavioural profiles
+13163,S1,Severe delinquency
+13182,S4,Lower credit-limit segment
+13185,S1,Severe delinquency
+13188,S3,"High utilisation, weak payment (no negative-bill months)"
+13191,S4,Lower credit-limit segment
+13211,S4,Lower credit-limit segment
+13215,S5,Low utilisation
+13253,S3,"High utilisation, weak payment (no negative-bill months)"
+13262,S1,Severe delinquency
+13266,S5,Low utilisation
+13271,S5,Low utilisation
+13274,S5,Low utilisation
+13278,S1,Severe delinquency
+13282,S5,Low utilisation
+13285,S1,Severe delinquency
+13286,S6,Other behavioural profiles
+13295,S5,Low utilisation
+13303,S5,Low utilisation
+13309,S3,"High utilisation, weak payment (no negative-bill months)"
+13314,S1,Severe delinquency
+13317,S5,Low utilisation
+13322,S6,Other behavioural profiles
+13324,S4,Lower credit-limit segment
+13331,S1,Severe delinquency
+13332,S5,Low utilisation
+13333,S4,Lower credit-limit segment
+13336,S6,Other behavioural profiles
+13343,S5,Low utilisation
+13344,S6,Other behavioural profiles
+13353,S5,Low utilisation
+13354,S1,Severe delinquency
+13359,S3,"High utilisation, weak payment (no negative-bill months)"
+13374,S1,Severe delinquency
+13378,S1,Severe delinquency
+13386,S6,Other behavioural profiles
+13401,S1,Severe delinquency
+13409,S5,Low utilisation
+13410,S1,Severe delinquency
+13412,S5,Low utilisation
+13420,S3,"High utilisation, weak payment (no negative-bill months)"
+13425,S1,Severe delinquency
+13440,S5,Low utilisation
+13443,S6,Other behavioural profiles
+13454,S1,Severe delinquency
+13467,S1,Severe delinquency
+13472,S3,"High utilisation, weak payment (no negative-bill months)"
+13473,S5,Low utilisation
+13480,S1,Severe delinquency
+13498,S4,Lower credit-limit segment
+13500,S5,Low utilisation
+13504,S4,Lower credit-limit segment
+13510,S1,Severe delinquency
+13517,S1,Severe delinquency
+13524,S5,Low utilisation
+13527,S1,Severe delinquency
+13542,S1,Severe delinquency
+13546,S1,Severe delinquency
+13548,S5,Low utilisation
+13551,S4,Lower credit-limit segment
+13582,S5,Low utilisation
+13587,S5,Low utilisation
+13589,S4,Lower credit-limit segment
+13592,S3,"High utilisation, weak payment (no negative-bill months)"
+13599,S2,Moderate delinquency
+13613,S4,Lower credit-limit segment
+13630,S6,Other behavioural profiles
+13631,S6,Other behavioural profiles
+13633,S6,Other behavioural profiles
+13635,S3,"High utilisation, weak payment (no negative-bill months)"
+13643,S5,Low utilisation
+13647,S1,Severe delinquency
+13654,S1,Severe delinquency
+13665,S4,Lower credit-limit segment
+13666,S4,Lower credit-limit segment
+13680,S1,Severe delinquency
+13684,S6,Other behavioural profiles
+13687,S5,Low utilisation
+13704,S5,Low utilisation
+13712,S1,Severe delinquency
+13713,S1,Severe delinquency
+13717,S1,Severe delinquency
+13720,S1,Severe delinquency
+13723,S1,Severe delinquency
+13724,S5,Low utilisation
+13730,S4,Lower credit-limit segment
+13731,S1,Severe delinquency
+13740,S1,Severe delinquency
+13745,S1,Severe delinquency
+13753,S5,Low utilisation
+13761,S5,Low utilisation
+13763,S5,Low utilisation
+13765,S5,Low utilisation
+13769,S5,Low utilisation
+13771,S5,Low utilisation
+13775,S2,Moderate delinquency
+13778,S4,Lower credit-limit segment
+13786,S1,Severe delinquency
+13788,S1,Severe delinquency
+13790,S1,Severe delinquency
+13793,S4,Lower credit-limit segment
+13804,S1,Severe delinquency
+13816,S3,"High utilisation, weak payment (no negative-bill months)"
+13817,S1,Severe delinquency
+13825,S1,Severe delinquency
+13830,S1,Severe delinquency
+13840,S1,Severe delinquency
+13841,S2,Moderate delinquency
+13853,S5,Low utilisation
+13855,S2,Moderate delinquency
+13868,S1,Severe delinquency
+13873,S1,Severe delinquency
+13880,S5,Low utilisation
+13888,S5,Low utilisation
+13893,S1,Severe delinquency
+13898,S1,Severe delinquency
+13901,S4,Lower credit-limit segment
+13902,S1,Severe delinquency
+13934,S5,Low utilisation
+13942,S4,Lower credit-limit segment
+13948,S1,Severe delinquency
+13949,S5,Low utilisation
+13960,S5,Low utilisation
+13963,S1,Severe delinquency
+13964,S3,"High utilisation, weak payment (no negative-bill months)"
+13968,S1,Severe delinquency
+13971,S1,Severe delinquency
+13985,S3,"High utilisation, weak payment (no negative-bill months)"
+13988,S1,Severe delinquency
+13989,S4,Lower credit-limit segment
+13994,S5,Low utilisation
+14001,S1,Severe delinquency
+14003,S5,Low utilisation
+14006,S1,Severe delinquency
+14014,S5,Low utilisation
+14015,S6,Other behavioural profiles
+14028,S2,Moderate delinquency
+14029,S2,Moderate delinquency
+14051,S5,Low utilisation
+14052,S5,Low utilisation
+14069,S5,Low utilisation
+14081,S1,Severe delinquency
+14092,S1,Severe delinquency
+14094,S6,Other behavioural profiles
+14102,S1,Severe delinquency
+14104,S4,Lower credit-limit segment
+14107,S5,Low utilisation
+14114,S1,Severe delinquency
+14121,S5,Low utilisation
+14125,S5,Low utilisation
+14142,S1,Severe delinquency
+14144,S1,Severe delinquency
+14149,S1,Severe delinquency
+14151,S1,Severe delinquency
+14163,S1,Severe delinquency
+14180,S6,Other behavioural profiles
+14181,S2,Moderate delinquency
+14196,S5,Low utilisation
+14204,S3,"High utilisation, weak payment (no negative-bill months)"
+14207,S1,Severe delinquency
+14209,S6,Other behavioural profiles
+14210,S5,Low utilisation
+14219,S5,Low utilisation
+14225,S5,Low utilisation
+14231,S3,"High utilisation, weak payment (no negative-bill months)"
+14234,S1,Severe delinquency
+14237,S5,Low utilisation
+14239,S5,Low utilisation
+14242,S5,Low utilisation
+14256,S5,Low utilisation
+14262,S4,Lower credit-limit segment
+14274,S1,Severe delinquency
+14276,S6,Other behavioural profiles
+14279,S1,Severe delinquency
+14281,S1,Severe delinquency
+14289,S1,Severe delinquency
+14290,S6,Other behavioural profiles
+14295,S1,Severe delinquency
+14301,S6,Other behavioural profiles
+14309,S5,Low utilisation
+14314,S6,Other behavioural profiles
+14324,S5,Low utilisation
+14330,S1,Severe delinquency
+14331,S1,Severe delinquency
+14333,S6,Other behavioural profiles
+14339,S5,Low utilisation
+14348,S1,Severe delinquency
+14351,S3,"High utilisation, weak payment (no negative-bill months)"
+14366,S1,Severe delinquency
+14372,S1,Severe delinquency
+14376,S2,Moderate delinquency
+14377,S1,Severe delinquency
+14389,S4,Lower credit-limit segment
+14391,S5,Low utilisation
+14398,S1,Severe delinquency
+14401,S5,Low utilisation
+14404,S6,Other behavioural profiles
+14418,S5,Low utilisation
+14419,S1,Severe delinquency
+14428,S5,Low utilisation
+14431,S4,Lower credit-limit segment
+14444,S5,Low utilisation
+14455,S5,Low utilisation
+14458,S4,Lower credit-limit segment
+14471,S1,Severe delinquency
+14485,S3,"High utilisation, weak payment (no negative-bill months)"
+14489,S6,Other behavioural profiles
+14493,S6,Other behavioural profiles
+14500,S1,Severe delinquency
+14506,S1,Severe delinquency
+14507,S3,"High utilisation, weak payment (no negative-bill months)"
+14510,S1,Severe delinquency
+14526,S3,"High utilisation, weak payment (no negative-bill months)"
+14529,S6,Other behavioural profiles
+14531,S4,Lower credit-limit segment
+14532,S4,Lower credit-limit segment
+14556,S6,Other behavioural profiles
+14557,S3,"High utilisation, weak payment (no negative-bill months)"
+14558,S1,Severe delinquency
+14562,S5,Low utilisation
+14571,S5,Low utilisation
+14586,S2,Moderate delinquency
+14594,S1,Severe delinquency
+14596,S1,Severe delinquency
+14601,S1,Severe delinquency
+14603,S4,Lower credit-limit segment
+14605,S6,Other behavioural profiles
+14612,S6,Other behavioural profiles
+14613,S4,Lower credit-limit segment
+14618,S5,Low utilisation
+14622,S5,Low utilisation
+14624,S1,Severe delinquency
+14628,S4,Lower credit-limit segment
+14639,S2,Moderate delinquency
+14642,S1,Severe delinquency
+14643,S2,Moderate delinquency
+14653,S1,Severe delinquency
+14662,S5,Low utilisation
+14663,S5,Low utilisation
+14675,S3,"High utilisation, weak payment (no negative-bill months)"
+14683,S1,Severe delinquency
+14690,S6,Other behavioural profiles
+14691,S4,Lower credit-limit segment
+14710,S5,Low utilisation
+14711,S5,Low utilisation
+14714,S5,Low utilisation
+14716,S6,Other behavioural profiles
+14721,S1,Severe delinquency
+14725,S6,Other behavioural profiles
+14732,S6,Other behavioural profiles
+14736,S5,Low utilisation
+14746,S5,Low utilisation
+14748,S6,Other behavioural profiles
+14759,S5,Low utilisation
+14779,S1,Severe delinquency
+14780,S4,Lower credit-limit segment
+14784,S5,Low utilisation
+14798,S6,Other behavioural profiles
+14806,S1,Severe delinquency
+14809,S5,Low utilisation
+14812,S5,Low utilisation
+14842,S5,Low utilisation
+14844,S5,Low utilisation
+14850,S5,Low utilisation
+14861,S1,Severe delinquency
+14870,S5,Low utilisation
+14876,S5,Low utilisation
+14883,S2,Moderate delinquency
+14884,S1,Severe delinquency
+14893,S3,"High utilisation, weak payment (no negative-bill months)"
+14898,S1,Severe delinquency
+14902,S5,Low utilisation
+14908,S6,Other behavioural profiles
+14913,S1,Severe delinquency
+14914,S5,Low utilisation
+14923,S1,Severe delinquency
+14939,S6,Other behavioural profiles
+14943,S2,Moderate delinquency
+14955,S1,Severe delinquency
+14960,S4,Lower credit-limit segment
+14962,S1,Severe delinquency
+14993,S1,Severe delinquency
+14994,S5,Low utilisation
+14997,S6,Other behavioural profiles
+15000,S3,"High utilisation, weak payment (no negative-bill months)"
+15012,S1,Severe delinquency
+15017,S1,Severe delinquency
+15021,S1,Severe delinquency
+15026,S6,Other behavioural profiles
+15027,S5,Low utilisation
+15042,S5,Low utilisation
+15044,S1,Severe delinquency
+15052,S6,Other behavioural profiles
+15061,S1,Severe delinquency
+15065,S5,Low utilisation
+15070,S5,Low utilisation
+15072,S1,Severe delinquency
+15075,S4,Lower credit-limit segment
+15082,S3,"High utilisation, weak payment (no negative-bill months)"
+15088,S2,Moderate delinquency
+15094,S5,Low utilisation
+15095,S1,Severe delinquency
+15108,S5,Low utilisation
+15113,S5,Low utilisation
+15125,S6,Other behavioural profiles
+15126,S6,Other behavioural profiles
+15127,S1,Severe delinquency
+15128,S6,Other behavioural profiles
+15132,S1,Severe delinquency
+15134,S1,Severe delinquency
+15143,S4,Lower credit-limit segment
+15145,S5,Low utilisation
+15159,S4,Lower credit-limit segment
+15161,S1,Severe delinquency
+15176,S5,Low utilisation
+15179,S5,Low utilisation
+15186,S1,Severe delinquency
+15202,S1,Severe delinquency
+15205,S5,Low utilisation
+15224,S3,"High utilisation, weak payment (no negative-bill months)"
+15225,S3,"High utilisation, weak payment (no negative-bill months)"
+15226,S1,Severe delinquency
+15228,S5,Low utilisation
+15238,S5,Low utilisation
+15251,S1,Severe delinquency
+15252,S1,Severe delinquency
+15255,S6,Other behavioural profiles
+15257,S5,Low utilisation
+15260,S4,Lower credit-limit segment
+15261,S5,Low utilisation
+15273,S5,Low utilisation
+15277,S5,Low utilisation
+15287,S5,Low utilisation
+15289,S5,Low utilisation
+15294,S5,Low utilisation
+15297,S2,Moderate delinquency
+15299,S1,Severe delinquency
+15300,S5,Low utilisation
+15308,S1,Severe delinquency
+15309,S1,Severe delinquency
+15314,S5,Low utilisation
+15320,S5,Low utilisation
+15332,S1,Severe delinquency
+15338,S5,Low utilisation
+15344,S5,Low utilisation
+15347,S6,Other behavioural profiles
+15350,S5,Low utilisation
+15359,S6,Other behavioural profiles
+15372,S2,Moderate delinquency
+15387,S4,Lower credit-limit segment
+15394,S5,Low utilisation
+15396,S3,"High utilisation, weak payment (no negative-bill months)"
+15414,S5,Low utilisation
+15416,S5,Low utilisation
+15417,S2,Moderate delinquency
+15423,S6,Other behavioural profiles
+15425,S1,Severe delinquency
+15433,S3,"High utilisation, weak payment (no negative-bill months)"
+15439,S2,Moderate delinquency
+15452,S5,Low utilisation
+15454,S3,"High utilisation, weak payment (no negative-bill months)"
+15462,S1,Severe delinquency
+15475,S5,Low utilisation
+15486,S5,Low utilisation
+15488,S2,Moderate delinquency
+15490,S1,Severe delinquency
+15500,S1,Severe delinquency
+15523,S1,Severe delinquency
+15534,S5,Low utilisation
+15535,S5,Low utilisation
+15544,S2,Moderate delinquency
+15550,S5,Low utilisation
+15552,S5,Low utilisation
+15556,S1,Severe delinquency
+15557,S5,Low utilisation
+15582,S3,"High utilisation, weak payment (no negative-bill months)"
+15587,S6,Other behavioural profiles
+15595,S6,Other behavioural profiles
+15597,S3,"High utilisation, weak payment (no negative-bill months)"
+15608,S5,Low utilisation
+15613,S5,Low utilisation
+15619,S5,Low utilisation
+15620,S5,Low utilisation
+15623,S5,Low utilisation
+15629,S1,Severe delinquency
+15639,S1,Severe delinquency
+15651,S5,Low utilisation
+15659,S6,Other behavioural profiles
+15670,S5,Low utilisation
+15673,S1,Severe delinquency
+15680,S5,Low utilisation
+15681,S5,Low utilisation
+15701,S1,Severe delinquency
+15708,S1,Severe delinquency
+15715,S5,Low utilisation
+15717,S4,Lower credit-limit segment
+15720,S6,Other behavioural profiles
+15726,S3,"High utilisation, weak payment (no negative-bill months)"
+15728,S4,Lower credit-limit segment
+15738,S5,Low utilisation
+15752,S1,Severe delinquency
+15757,S1,Severe delinquency
+15759,S1,Severe delinquency
+15766,S1,Severe delinquency
+15770,S4,Lower credit-limit segment
+15776,S4,Lower credit-limit segment
+15778,S1,Severe delinquency
+15798,S4,Lower credit-limit segment
+15809,S1,Severe delinquency
+15817,S5,Low utilisation
+15834,S5,Low utilisation
+15835,S1,Severe delinquency
+15842,S5,Low utilisation
+15847,S5,Low utilisation
+15852,S1,Severe delinquency
+15858,S5,Low utilisation
+15861,S5,Low utilisation
+15865,S1,Severe delinquency
+15869,S5,Low utilisation
+15878,S5,Low utilisation
+15885,S6,Other behavioural profiles
+15889,S1,Severe delinquency
+15894,S1,Severe delinquency
+15907,S6,Other behavioural profiles
+15908,S1,Severe delinquency
+15912,S5,Low utilisation
+15913,S3,"High utilisation, weak payment (no negative-bill months)"
+15918,S6,Other behavioural profiles
+15920,S1,Severe delinquency
+15924,S5,Low utilisation
+15927,S5,Low utilisation
+15931,S5,Low utilisation
+15932,S6,Other behavioural profiles
+15947,S5,Low utilisation
+15948,S1,Severe delinquency
+15958,S1,Severe delinquency
+15964,S3,"High utilisation, weak payment (no negative-bill months)"
+15967,S1,Severe delinquency
+15973,S1,Severe delinquency
+15974,S1,Severe delinquency
+15979,S1,Severe delinquency
+15988,S1,Severe delinquency
+15999,S1,Severe delinquency
+16000,S6,Other behavioural profiles
+16007,S1,Severe delinquency
+16016,S4,Lower credit-limit segment
+16023,S6,Other behavioural profiles
+16024,S2,Moderate delinquency
+16031,S6,Other behavioural profiles
+16040,S1,Severe delinquency
+16042,S4,Lower credit-limit segment
+16047,S4,Lower credit-limit segment
+16048,S1,Severe delinquency
+16057,S4,Lower credit-limit segment
+16063,S6,Other behavioural profiles
+16064,S1,Severe delinquency
+16071,S4,Lower credit-limit segment
+16073,S4,Lower credit-limit segment
+16084,S1,Severe delinquency
+16087,S6,Other behavioural profiles
+16095,S1,Severe delinquency
+16109,S3,"High utilisation, weak payment (no negative-bill months)"
+16116,S2,Moderate delinquency
+16127,S1,Severe delinquency
+16131,S4,Lower credit-limit segment
+16137,S1,Severe delinquency
+16141,S1,Severe delinquency
+16157,S4,Lower credit-limit segment
+16166,S5,Low utilisation
+16186,S6,Other behavioural profiles
+16187,S5,Low utilisation
+16193,S6,Other behavioural profiles
+16197,S6,Other behavioural profiles
+16198,S2,Moderate delinquency
+16211,S4,Lower credit-limit segment
+16221,S5,Low utilisation
+16223,S1,Severe delinquency
+16229,S1,Severe delinquency
+16239,S5,Low utilisation
+16245,S4,Lower credit-limit segment
+16248,S1,Severe delinquency
+16250,S5,Low utilisation
+16253,S6,Other behavioural profiles
+16258,S1,Severe delinquency
+16267,S6,Other behavioural profiles
+16271,S6,Other behavioural profiles
+16275,S1,Severe delinquency
+16276,S6,Other behavioural profiles
+16279,S2,Moderate delinquency
+16290,S1,Severe delinquency
+16297,S1,Severe delinquency
+16309,S6,Other behavioural profiles
+16319,S2,Moderate delinquency
+16324,S2,Moderate delinquency
+16328,S5,Low utilisation
+16331,S1,Severe delinquency
+16334,S6,Other behavioural profiles
+16341,S5,Low utilisation
+16344,S1,Severe delinquency
+16362,S5,Low utilisation
+16371,S5,Low utilisation
+16380,S1,Severe delinquency
+16382,S3,"High utilisation, weak payment (no negative-bill months)"
+16388,S5,Low utilisation
+16417,S5,Low utilisation
+16424,S1,Severe delinquency
+16425,S6,Other behavioural profiles
+16440,S1,Severe delinquency
+16446,S6,Other behavioural profiles
+16448,S4,Lower credit-limit segment
+16465,S6,Other behavioural profiles
+16473,S5,Low utilisation
+16477,S4,Lower credit-limit segment
+16484,S5,Low utilisation
+16490,S1,Severe delinquency
+16493,S6,Other behavioural profiles
+16495,S5,Low utilisation
+16501,S4,Lower credit-limit segment
+16505,S4,Lower credit-limit segment
+16507,S1,Severe delinquency
+16509,S4,Lower credit-limit segment
+16512,S1,Severe delinquency
+16516,S1,Severe delinquency
+16517,S6,Other behavioural profiles
+16521,S1,Severe delinquency
+16522,S1,Severe delinquency
+16527,S1,Severe delinquency
+16529,S3,"High utilisation, weak payment (no negative-bill months)"
+16546,S1,Severe delinquency
+16550,S1,Severe delinquency
+16562,S1,Severe delinquency
+16575,S1,Severe delinquency
+16578,S5,Low utilisation
+16606,S4,Lower credit-limit segment
+16607,S1,Severe delinquency
+16609,S2,Moderate delinquency
+16611,S1,Severe delinquency
+16613,S1,Severe delinquency
+16618,S5,Low utilisation
+16649,S5,Low utilisation
+16652,S1,Severe delinquency
+16658,S5,Low utilisation
+16689,S1,Severe delinquency
+16690,S1,Severe delinquency
+16693,S5,Low utilisation
+16696,S4,Lower credit-limit segment
+16700,S1,Severe delinquency
+16702,S6,Other behavioural profiles
+16704,S4,Lower credit-limit segment
+16714,S1,Severe delinquency
+16715,S4,Lower credit-limit segment
+16724,S6,Other behavioural profiles
+16726,S6,Other behavioural profiles
+16743,S2,Moderate delinquency
+16749,S1,Severe delinquency
+16751,S5,Low utilisation
+16755,S4,Lower credit-limit segment
+16760,S5,Low utilisation
+16761,S6,Other behavioural profiles
+16766,S3,"High utilisation, weak payment (no negative-bill months)"
+16772,S1,Severe delinquency
+16773,S1,Severe delinquency
+16776,S5,Low utilisation
+16796,S5,Low utilisation
+16797,S1,Severe delinquency
+16804,S6,Other behavioural profiles
+16812,S4,Lower credit-limit segment
+16850,S1,Severe delinquency
+16854,S1,Severe delinquency
+16860,S5,Low utilisation
+16861,S3,"High utilisation, weak payment (no negative-bill months)"
+16864,S2,Moderate delinquency
+16877,S6,Other behavioural profiles
+16885,S4,Lower credit-limit segment
+16895,S1,Severe delinquency
+16896,S1,Severe delinquency
+16897,S2,Moderate delinquency
+16898,S6,Other behavioural profiles
+16899,S3,"High utilisation, weak payment (no negative-bill months)"
+16904,S6,Other behavioural profiles
+16915,S1,Severe delinquency
+16923,S1,Severe delinquency
+16933,S1,Severe delinquency
+16954,S1,Severe delinquency
+16962,S3,"High utilisation, weak payment (no negative-bill months)"
+16973,S5,Low utilisation
+16974,S5,Low utilisation
+16988,S1,Severe delinquency
+16997,S4,Lower credit-limit segment
+17001,S4,Lower credit-limit segment
+17003,S6,Other behavioural profiles
+17006,S1,Severe delinquency
+17009,S1,Severe delinquency
+17011,S3,"High utilisation, weak payment (no negative-bill months)"
+17030,S3,"High utilisation, weak payment (no negative-bill months)"
+17038,S1,Severe delinquency
+17039,S3,"High utilisation, weak payment (no negative-bill months)"
+17041,S1,Severe delinquency
+17055,S1,Severe delinquency
+17056,S1,Severe delinquency
+17058,S1,Severe delinquency
+17067,S5,Low utilisation
+17073,S4,Lower credit-limit segment
+17074,S5,Low utilisation
+17077,S1,Severe delinquency
+17088,S1,Severe delinquency
+17106,S6,Other behavioural profiles
+17115,S5,Low utilisation
+17121,S2,Moderate delinquency
+17131,S4,Lower credit-limit segment
+17138,S1,Severe delinquency
+17149,S1,Severe delinquency
+17152,S6,Other behavioural profiles
+17154,S1,Severe delinquency
+17158,S5,Low utilisation
+17160,S1,Severe delinquency
+17164,S3,"High utilisation, weak payment (no negative-bill months)"
+17167,S3,"High utilisation, weak payment (no negative-bill months)"
+17175,S1,Severe delinquency
+17179,S6,Other behavioural profiles
+17180,S4,Lower credit-limit segment
+17188,S1,Severe delinquency
+17194,S5,Low utilisation
+17195,S6,Other behavioural profiles
+17200,S6,Other behavioural profiles
+17202,S1,Severe delinquency
+17213,S1,Severe delinquency
+17230,S3,"High utilisation, weak payment (no negative-bill months)"
+17240,S1,Severe delinquency
+17251,S3,"High utilisation, weak payment (no negative-bill months)"
+17254,S6,Other behavioural profiles
+17255,S1,Severe delinquency
+17260,S5,Low utilisation
+17271,S5,Low utilisation
+17273,S5,Low utilisation
+17274,S1,Severe delinquency
+17292,S4,Lower credit-limit segment
+17298,S3,"High utilisation, weak payment (no negative-bill months)"
+17334,S5,Low utilisation
+17342,S3,"High utilisation, weak payment (no negative-bill months)"
+17364,S1,Severe delinquency
+17371,S3,"High utilisation, weak payment (no negative-bill months)"
+17376,S1,Severe delinquency
+17382,S6,Other behavioural profiles
+17397,S5,Low utilisation
+17398,S5,Low utilisation
+17401,S5,Low utilisation
+17423,S5,Low utilisation
+17434,S2,Moderate delinquency
+17442,S1,Severe delinquency
+17443,S3,"High utilisation, weak payment (no negative-bill months)"
+17453,S1,Severe delinquency
+17458,S5,Low utilisation
+17459,S1,Severe delinquency
+17498,S5,Low utilisation
+17499,S1,Severe delinquency
+17503,S3,"High utilisation, weak payment (no negative-bill months)"
+17510,S5,Low utilisation
+17513,S1,Severe delinquency
+17514,S6,Other behavioural profiles
+17518,S6,Other behavioural profiles
+17521,S6,Other behavioural profiles
+17523,S5,Low utilisation
+17537,S5,Low utilisation
+17544,S4,Lower credit-limit segment
+17560,S5,Low utilisation
+17566,S5,Low utilisation
+17572,S5,Low utilisation
+17582,S1,Severe delinquency
+17587,S1,Severe delinquency
+17596,S5,Low utilisation
+17597,S5,Low utilisation
+17599,S1,Severe delinquency
+17606,S1,Severe delinquency
+17608,S4,Lower credit-limit segment
+17614,S6,Other behavioural profiles
+17622,S4,Lower credit-limit segment
+17627,S1,Severe delinquency
+17634,S2,Moderate delinquency
+17663,S5,Low utilisation
+17666,S6,Other behavioural profiles
+17677,S1,Severe delinquency
+17681,S6,Other behavioural profiles
+17692,S5,Low utilisation
+17693,S5,Low utilisation
+17696,S6,Other behavioural profiles
+17700,S5,Low utilisation
+17701,S5,Low utilisation
+17703,S1,Severe delinquency
+17704,S5,Low utilisation
+17707,S1,Severe delinquency
+17713,S1,Severe delinquency
+17714,S3,"High utilisation, weak payment (no negative-bill months)"
+17716,S6,Other behavioural profiles
+17726,S5,Low utilisation
+17754,S5,Low utilisation
+17763,S1,Severe delinquency
+17768,S6,Other behavioural profiles
+17778,S5,Low utilisation
+17779,S1,Severe delinquency
+17783,S5,Low utilisation
+17791,S2,Moderate delinquency
+17799,S1,Severe delinquency
+17800,S4,Lower credit-limit segment
+17825,S4,Lower credit-limit segment
+17830,S4,Lower credit-limit segment
+17834,S5,Low utilisation
+17842,S4,Lower credit-limit segment
+17850,S5,Low utilisation
+17853,S5,Low utilisation
+17856,S6,Other behavioural profiles
+17857,S1,Severe delinquency
+17861,S1,Severe delinquency
+17868,S6,Other behavioural profiles
+17870,S6,Other behavioural profiles
+17872,S1,Severe delinquency
+17879,S1,Severe delinquency
+17880,S2,Moderate delinquency
+17902,S4,Lower credit-limit segment
+17904,S1,Severe delinquency
+17911,S1,Severe delinquency
+17922,S1,Severe delinquency
+17925,S1,Severe delinquency
+17938,S6,Other behavioural profiles
+17967,S1,Severe delinquency
+17976,S6,Other behavioural profiles
+17990,S3,"High utilisation, weak payment (no negative-bill months)"
+17993,S6,Other behavioural profiles
+17999,S1,Severe delinquency
+18001,S1,Severe delinquency
+18002,S1,Severe delinquency
+18003,S6,Other behavioural profiles
+18006,S1,Severe delinquency
+18014,S3,"High utilisation, weak payment (no negative-bill months)"
+18016,S4,Lower credit-limit segment
+18019,S2,Moderate delinquency
+18020,S1,Severe delinquency
+18025,S1,Severe delinquency
+18032,S6,Other behavioural profiles
+18039,S1,Severe delinquency
+18045,S5,Low utilisation
+18046,S3,"High utilisation, weak payment (no negative-bill months)"
+18047,S4,Lower credit-limit segment
+18049,S2,Moderate delinquency
+18054,S5,Low utilisation
+18055,S6,Other behavioural profiles
+18056,S3,"High utilisation, weak payment (no negative-bill months)"
+18059,S1,Severe delinquency
+18065,S1,Severe delinquency
+18069,S5,Low utilisation
+18071,S4,Lower credit-limit segment
+18077,S3,"High utilisation, weak payment (no negative-bill months)"
+18084,S1,Severe delinquency
+18087,S5,Low utilisation
+18097,S1,Severe delinquency
+18104,S5,Low utilisation
+18111,S1,Severe delinquency
+18113,S6,Other behavioural profiles
+18119,S6,Other behavioural profiles
+18133,S6,Other behavioural profiles
+18136,S1,Severe delinquency
+18144,S5,Low utilisation
+18146,S5,Low utilisation
+18166,S4,Lower credit-limit segment
+18175,S6,Other behavioural profiles
+18179,S5,Low utilisation
+18188,S5,Low utilisation
+18193,S1,Severe delinquency
+18202,S6,Other behavioural profiles
+18203,S6,Other behavioural profiles
+18209,S6,Other behavioural profiles
+18225,S3,"High utilisation, weak payment (no negative-bill months)"
+18226,S1,Severe delinquency
+18232,S1,Severe delinquency
+18238,S5,Low utilisation
+18246,S3,"High utilisation, weak payment (no negative-bill months)"
+18247,S1,Severe delinquency
+18254,S5,Low utilisation
+18266,S4,Lower credit-limit segment
+18271,S1,Severe delinquency
+18281,S1,Severe delinquency
+18285,S1,Severe delinquency
+18287,S5,Low utilisation
+18303,S1,Severe delinquency
+18304,S4,Lower credit-limit segment
+18308,S6,Other behavioural profiles
+18310,S5,Low utilisation
+18315,S1,Severe delinquency
+18319,S2,Moderate delinquency
+18321,S4,Lower credit-limit segment
+18331,S6,Other behavioural profiles
+18340,S4,Lower credit-limit segment
+18341,S4,Lower credit-limit segment
+18350,S4,Lower credit-limit segment
+18395,S6,Other behavioural profiles
+18398,S4,Lower credit-limit segment
+18403,S1,Severe delinquency
+18404,S4,Lower credit-limit segment
+18405,S5,Low utilisation
+18409,S6,Other behavioural profiles
+18411,S5,Low utilisation
+18435,S5,Low utilisation
+18441,S4,Lower credit-limit segment
+18447,S3,"High utilisation, weak payment (no negative-bill months)"
+18451,S1,Severe delinquency
+18454,S5,Low utilisation
+18457,S5,Low utilisation
+18462,S6,Other behavioural profiles
+18468,S1,Severe delinquency
+18469,S5,Low utilisation
+18475,S5,Low utilisation
+18498,S3,"High utilisation, weak payment (no negative-bill months)"
+18515,S1,Severe delinquency
+18518,S4,Lower credit-limit segment
+18539,S4,Lower credit-limit segment
+18546,S5,Low utilisation
+18555,S1,Severe delinquency
+18562,S3,"High utilisation, weak payment (no negative-bill months)"
+18592,S1,Severe delinquency
+18594,S2,Moderate delinquency
+18596,S4,Lower credit-limit segment
+18604,S4,Lower credit-limit segment
+18619,S1,Severe delinquency
+18620,S3,"High utilisation, weak payment (no negative-bill months)"
+18626,S1,Severe delinquency
+18638,S3,"High utilisation, weak payment (no negative-bill months)"
+18647,S6,Other behavioural profiles
+18648,S5,Low utilisation
+18653,S5,Low utilisation
+18657,S1,Severe delinquency
+18661,S1,Severe delinquency
+18670,S5,Low utilisation
+18679,S5,Low utilisation
+18683,S5,Low utilisation
+18688,S1,Severe delinquency
+18689,S1,Severe delinquency
+18703,S6,Other behavioural profiles
+18706,S1,Severe delinquency
+18709,S5,Low utilisation
+18711,S1,Severe delinquency
+18721,S1,Severe delinquency
+18728,S5,Low utilisation
+18730,S5,Low utilisation
+18736,S1,Severe delinquency
+18744,S5,Low utilisation
+18757,S1,Severe delinquency
+18768,S5,Low utilisation
+18773,S3,"High utilisation, weak payment (no negative-bill months)"
+18776,S5,Low utilisation
+18813,S5,Low utilisation
+18818,S2,Moderate delinquency
+18829,S6,Other behavioural profiles
+18832,S5,Low utilisation
+18838,S5,Low utilisation
+18855,S5,Low utilisation
+18856,S4,Lower credit-limit segment
+18857,S6,Other behavioural profiles
+18873,S2,Moderate delinquency
+18881,S5,Low utilisation
+18882,S4,Lower credit-limit segment
+18883,S5,Low utilisation
+18884,S2,Moderate delinquency
+18889,S6,Other behavioural profiles
+18902,S3,"High utilisation, weak payment (no negative-bill months)"
+18903,S1,Severe delinquency
+18933,S2,Moderate delinquency
+18936,S1,Severe delinquency
+18948,S1,Severe delinquency
+18949,S1,Severe delinquency
+18951,S1,Severe delinquency
+18956,S3,"High utilisation, weak payment (no negative-bill months)"
+18965,S5,Low utilisation
+18968,S5,Low utilisation
+18972,S5,Low utilisation
+18983,S5,Low utilisation
+18984,S6,Other behavioural profiles
+18998,S1,Severe delinquency
+19000,S1,Severe delinquency
+19003,S5,Low utilisation
+19008,S5,Low utilisation
+19017,S3,"High utilisation, weak payment (no negative-bill months)"
+19031,S1,Severe delinquency
+19036,S1,Severe delinquency
+19046,S5,Low utilisation
+19047,S5,Low utilisation
+19053,S1,Severe delinquency
+19058,S1,Severe delinquency
+19059,S1,Severe delinquency
+19064,S6,Other behavioural profiles
+19071,S5,Low utilisation
+19073,S5,Low utilisation
+19081,S3,"High utilisation, weak payment (no negative-bill months)"
+19089,S1,Severe delinquency
+19094,S5,Low utilisation
+19100,S5,Low utilisation
+19109,S5,Low utilisation
+19113,S5,Low utilisation
+19115,S5,Low utilisation
+19116,S1,Severe delinquency
+19120,S5,Low utilisation
+19124,S5,Low utilisation
+19129,S4,Lower credit-limit segment
+19150,S1,Severe delinquency
+19151,S6,Other behavioural profiles
+19180,S5,Low utilisation
+19185,S4,Lower credit-limit segment
+19187,S5,Low utilisation
+19196,S4,Lower credit-limit segment
+19204,S5,Low utilisation
+19209,S6,Other behavioural profiles
+19211,S5,Low utilisation
+19213,S1,Severe delinquency
+19231,S5,Low utilisation
+19240,S5,Low utilisation
+19245,S1,Severe delinquency
+19246,S5,Low utilisation
+19257,S5,Low utilisation
+19264,S5,Low utilisation
+19272,S6,Other behavioural profiles
+19276,S5,Low utilisation
+19280,S5,Low utilisation
+19284,S3,"High utilisation, weak payment (no negative-bill months)"
+19288,S5,Low utilisation
+19309,S1,Severe delinquency
+19313,S2,Moderate delinquency
+19335,S5,Low utilisation
+19341,S4,Lower credit-limit segment
+19358,S1,Severe delinquency
+19362,S5,Low utilisation
+19363,S6,Other behavioural profiles
+19372,S6,Other behavioural profiles
+19374,S5,Low utilisation
+19378,S4,Lower credit-limit segment
+19386,S1,Severe delinquency
+19394,S5,Low utilisation
+19396,S5,Low utilisation
+19401,S1,Severe delinquency
+19402,S1,Severe delinquency
+19403,S5,Low utilisation
+19406,S5,Low utilisation
+19416,S5,Low utilisation
+19422,S5,Low utilisation
+19427,S6,Other behavioural profiles
+19433,S3,"High utilisation, weak payment (no negative-bill months)"
+19438,S6,Other behavioural profiles
+19444,S6,Other behavioural profiles
+19448,S1,Severe delinquency
+19449,S1,Severe delinquency
+19450,S3,"High utilisation, weak payment (no negative-bill months)"
+19461,S1,Severe delinquency
+19469,S5,Low utilisation
+19476,S5,Low utilisation
+19478,S6,Other behavioural profiles
+19483,S5,Low utilisation
+19499,S5,Low utilisation
+19502,S5,Low utilisation
+19517,S5,Low utilisation
+19524,S5,Low utilisation
+19534,S1,Severe delinquency
+19535,S5,Low utilisation
+19537,S1,Severe delinquency
+19545,S4,Lower credit-limit segment
+19551,S5,Low utilisation
+19552,S1,Severe delinquency
+19555,S1,Severe delinquency
+19560,S5,Low utilisation
+19561,S5,Low utilisation
+19566,S1,Severe delinquency
+19568,S5,Low utilisation
+19570,S4,Lower credit-limit segment
+19595,S5,Low utilisation
+19602,S5,Low utilisation
+19609,S5,Low utilisation
+19623,S5,Low utilisation
+19643,S5,Low utilisation
+19669,S5,Low utilisation
+19670,S5,Low utilisation
+19677,S1,Severe delinquency
+19680,S5,Low utilisation
+19682,S3,"High utilisation, weak payment (no negative-bill months)"
+19687,S1,Severe delinquency
+19694,S3,"High utilisation, weak payment (no negative-bill months)"
+19695,S1,Severe delinquency
+19705,S4,Lower credit-limit segment
+19706,S5,Low utilisation
+19730,S6,Other behavioural profiles
+19739,S4,Lower credit-limit segment
+19740,S1,Severe delinquency
+19744,S6,Other behavioural profiles
+19749,S3,"High utilisation, weak payment (no negative-bill months)"
+19760,S6,Other behavioural profiles
+19766,S1,Severe delinquency
+19782,S5,Low utilisation
+19786,S6,Other behavioural profiles
+19789,S2,Moderate delinquency
+19795,S5,Low utilisation
+19800,S5,Low utilisation
+19814,S1,Severe delinquency
+19836,S6,Other behavioural profiles
+19855,S3,"High utilisation, weak payment (no negative-bill months)"
+19860,S5,Low utilisation
+19864,S5,Low utilisation
+19872,S5,Low utilisation
+19873,S1,Severe delinquency
+19874,S1,Severe delinquency
+19889,S3,"High utilisation, weak payment (no negative-bill months)"
+19893,S5,Low utilisation
+19899,S1,Severe delinquency
+19901,S1,Severe delinquency
+19910,S6,Other behavioural profiles
+19912,S3,"High utilisation, weak payment (no negative-bill months)"
+19913,S3,"High utilisation, weak payment (no negative-bill months)"
+19914,S4,Lower credit-limit segment
+19918,S5,Low utilisation
+19922,S4,Lower credit-limit segment
+19941,S2,Moderate delinquency
+19944,S1,Severe delinquency
+19970,S5,Low utilisation
+19972,S5,Low utilisation
+19992,S1,Severe delinquency
+20000,S1,Severe delinquency
+20012,S1,Severe delinquency
+20026,S5,Low utilisation
+20029,S2,Moderate delinquency
+20041,S4,Lower credit-limit segment
+20045,S3,"High utilisation, weak payment (no negative-bill months)"
+20047,S1,Severe delinquency
+20048,S5,Low utilisation
+20060,S5,Low utilisation
+20062,S6,Other behavioural profiles
+20069,S5,Low utilisation
+20072,S5,Low utilisation
+20081,S5,Low utilisation
+20086,S3,"High utilisation, weak payment (no negative-bill months)"
+20101,S3,"High utilisation, weak payment (no negative-bill months)"
+20103,S5,Low utilisation
+20107,S6,Other behavioural profiles
+20113,S3,"High utilisation, weak payment (no negative-bill months)"
+20116,S5,Low utilisation
+20137,S6,Other behavioural profiles
+20141,S1,Severe delinquency
+20145,S6,Other behavioural profiles
+20168,S5,Low utilisation
+20189,S1,Severe delinquency
+20201,S5,Low utilisation
+20205,S1,Severe delinquency
+20225,S1,Severe delinquency
+20236,S1,Severe delinquency
+20250,S4,Lower credit-limit segment
+20260,S5,Low utilisation
+20261,S5,Low utilisation
+20295,S5,Low utilisation
+20307,S1,Severe delinquency
+20309,S6,Other behavioural profiles
+20310,S1,Severe delinquency
+20316,S5,Low utilisation
+20326,S6,Other behavioural profiles
+20337,S3,"High utilisation, weak payment (no negative-bill months)"
+20341,S6,Other behavioural profiles
+20343,S2,Moderate delinquency
+20345,S6,Other behavioural profiles
+20349,S5,Low utilisation
+20353,S4,Lower credit-limit segment
+20356,S5,Low utilisation
+20357,S4,Lower credit-limit segment
+20375,S4,Lower credit-limit segment
+20377,S6,Other behavioural profiles
+20378,S1,Severe delinquency
+20392,S4,Lower credit-limit segment
+20395,S6,Other behavioural profiles
+20398,S5,Low utilisation
+20401,S6,Other behavioural profiles
+20402,S4,Lower credit-limit segment
+20406,S4,Lower credit-limit segment
+20408,S4,Lower credit-limit segment
+20410,S4,Lower credit-limit segment
+20414,S4,Lower credit-limit segment
+20423,S4,Lower credit-limit segment
+20444,S6,Other behavioural profiles
+20446,S1,Severe delinquency
+20448,S4,Lower credit-limit segment
+20450,S5,Low utilisation
+20461,S4,Lower credit-limit segment
+20463,S4,Lower credit-limit segment
+20470,S6,Other behavioural profiles
+20481,S1,Severe delinquency
+20483,S5,Low utilisation
+20492,S6,Other behavioural profiles
+20500,S6,Other behavioural profiles
+20503,S5,Low utilisation
+20514,S2,Moderate delinquency
+20515,S5,Low utilisation
+20516,S5,Low utilisation
+20528,S1,Severe delinquency
+20533,S5,Low utilisation
+20536,S5,Low utilisation
+20539,S5,Low utilisation
+20543,S4,Lower credit-limit segment
+20564,S4,Lower credit-limit segment
+20573,S1,Severe delinquency
+20580,S4,Lower credit-limit segment
+20581,S1,Severe delinquency
+20599,S6,Other behavioural profiles
+20604,S5,Low utilisation
+20614,S5,Low utilisation
+20619,S5,Low utilisation
+20622,S5,Low utilisation
+20623,S1,Severe delinquency
+20627,S5,Low utilisation
+20630,S5,Low utilisation
+20631,S5,Low utilisation
+20640,S1,Severe delinquency
+20645,S1,Severe delinquency
+20650,S3,"High utilisation, weak payment (no negative-bill months)"
+20651,S4,Lower credit-limit segment
+20664,S1,Severe delinquency
+20665,S1,Severe delinquency
+20683,S4,Lower credit-limit segment
+20692,S3,"High utilisation, weak payment (no negative-bill months)"
+20693,S4,Lower credit-limit segment
+20696,S1,Severe delinquency
+20706,S6,Other behavioural profiles
+20713,S6,Other behavioural profiles
+20728,S1,Severe delinquency
+20729,S3,"High utilisation, weak payment (no negative-bill months)"
+20732,S4,Lower credit-limit segment
+20745,S5,Low utilisation
+20747,S4,Lower credit-limit segment
+20751,S5,Low utilisation
+20760,S5,Low utilisation
+20762,S3,"High utilisation, weak payment (no negative-bill months)"
+20764,S6,Other behavioural profiles
+20767,S6,Other behavioural profiles
+20782,S1,Severe delinquency
+20795,S2,Moderate delinquency
+20799,S4,Lower credit-limit segment
+20805,S5,Low utilisation
+20806,S4,Lower credit-limit segment
+20817,S5,Low utilisation
+20830,S1,Severe delinquency
+20836,S5,Low utilisation
+20840,S3,"High utilisation, weak payment (no negative-bill months)"
+20842,S5,Low utilisation
+20845,S4,Lower credit-limit segment
+20847,S2,Moderate delinquency
+20855,S1,Severe delinquency
+20856,S1,Severe delinquency
+20857,S5,Low utilisation
+20859,S2,Moderate delinquency
+20883,S5,Low utilisation
+20885,S6,Other behavioural profiles
+20887,S6,Other behavioural profiles
+20894,S5,Low utilisation
+20896,S5,Low utilisation
+20906,S3,"High utilisation, weak payment (no negative-bill months)"
+20909,S6,Other behavioural profiles
+20911,S6,Other behavioural profiles
+20916,S6,Other behavioural profiles
+20920,S1,Severe delinquency
+20924,S6,Other behavioural profiles
+20929,S5,Low utilisation
+20938,S1,Severe delinquency
+20960,S3,"High utilisation, weak payment (no negative-bill months)"
+20963,S1,Severe delinquency
+20966,S6,Other behavioural profiles
+20967,S6,Other behavioural profiles
+20968,S1,Severe delinquency
+20979,S4,Lower credit-limit segment
+20980,S5,Low utilisation
+20981,S6,Other behavioural profiles
+20986,S5,Low utilisation
+20988,S1,Severe delinquency
+20989,S3,"High utilisation, weak payment (no negative-bill months)"
+20993,S1,Severe delinquency
+21001,S2,Moderate delinquency
+21010,S3,"High utilisation, weak payment (no negative-bill months)"
+21017,S1,Severe delinquency
+21022,S5,Low utilisation
+21030,S3,"High utilisation, weak payment (no negative-bill months)"
+21033,S2,Moderate delinquency
+21037,S1,Severe delinquency
+21042,S4,Lower credit-limit segment
+21051,S1,Severe delinquency
+21079,S1,Severe delinquency
+21085,S5,Low utilisation
+21097,S6,Other behavioural profiles
+21098,S1,Severe delinquency
+21100,S5,Low utilisation
+21114,S5,Low utilisation
+21129,S5,Low utilisation
+21131,S6,Other behavioural profiles
+21141,S6,Other behavioural profiles
+21142,S3,"High utilisation, weak payment (no negative-bill months)"
+21148,S2,Moderate delinquency
+21151,S3,"High utilisation, weak payment (no negative-bill months)"
+21156,S5,Low utilisation
+21164,S5,Low utilisation
+21165,S5,Low utilisation
+21193,S5,Low utilisation
+21195,S6,Other behavioural profiles
+21210,S5,Low utilisation
+21211,S4,Lower credit-limit segment
+21225,S1,Severe delinquency
+21227,S5,Low utilisation
+21229,S4,Lower credit-limit segment
+21231,S3,"High utilisation, weak payment (no negative-bill months)"
+21234,S2,Moderate delinquency
+21254,S6,Other behavioural profiles
+21255,S3,"High utilisation, weak payment (no negative-bill months)"
+21269,S1,Severe delinquency
+21271,S6,Other behavioural profiles
+21281,S6,Other behavioural profiles
+21285,S1,Severe delinquency
+21288,S6,Other behavioural profiles
+21293,S1,Severe delinquency
+21310,S3,"High utilisation, weak payment (no negative-bill months)"
+21312,S1,Severe delinquency
+21315,S4,Lower credit-limit segment
+21318,S1,Severe delinquency
+21321,S5,Low utilisation
+21326,S2,Moderate delinquency
+21343,S1,Severe delinquency
+21349,S1,Severe delinquency
+21361,S2,Moderate delinquency
+21365,S6,Other behavioural profiles
+21377,S1,Severe delinquency
+21397,S2,Moderate delinquency
+21404,S1,Severe delinquency
+21409,S6,Other behavioural profiles
+21417,S1,Severe delinquency
+21436,S1,Severe delinquency
+21447,S2,Moderate delinquency
+21448,S1,Severe delinquency
+21458,S5,Low utilisation
+21469,S6,Other behavioural profiles
+21485,S3,"High utilisation, weak payment (no negative-bill months)"
+21490,S5,Low utilisation
+21493,S1,Severe delinquency
+21503,S6,Other behavioural profiles
+21510,S1,Severe delinquency
+21513,S6,Other behavioural profiles
+21522,S4,Lower credit-limit segment
+21527,S6,Other behavioural profiles
+21537,S1,Severe delinquency
+21554,S4,Lower credit-limit segment
+21557,S1,Severe delinquency
+21565,S1,Severe delinquency
+21583,S1,Severe delinquency
+21587,S3,"High utilisation, weak payment (no negative-bill months)"
+21604,S5,Low utilisation
+21609,S5,Low utilisation
+21612,S1,Severe delinquency
+21613,S1,Severe delinquency
+21615,S3,"High utilisation, weak payment (no negative-bill months)"
+21622,S6,Other behavioural profiles
+21624,S5,Low utilisation
+21625,S1,Severe delinquency
+21626,S5,Low utilisation
+21629,S1,Severe delinquency
+21633,S6,Other behavioural profiles
+21638,S1,Severe delinquency
+21639,S1,Severe delinquency
+21642,S1,Severe delinquency
+21648,S1,Severe delinquency
+21657,S6,Other behavioural profiles
+21660,S1,Severe delinquency
+21662,S5,Low utilisation
+21667,S4,Lower credit-limit segment
+21671,S5,Low utilisation
+21683,S5,Low utilisation
+21695,S5,Low utilisation
+21698,S4,Lower credit-limit segment
+21699,S1,Severe delinquency
+21701,S6,Other behavioural profiles
+21702,S1,Severe delinquency
+21721,S4,Lower credit-limit segment
+21724,S4,Lower credit-limit segment
+21736,S4,Lower credit-limit segment
+21757,S6,Other behavioural profiles
+21774,S4,Lower credit-limit segment
+21775,S1,Severe delinquency
+21784,S5,Low utilisation
+21795,S5,Low utilisation
+21796,S6,Other behavioural profiles
+21802,S4,Lower credit-limit segment
+21804,S5,Low utilisation
+21805,S3,"High utilisation, weak payment (no negative-bill months)"
+21840,S5,Low utilisation
+21841,S1,Severe delinquency
+21850,S5,Low utilisation
+21851,S5,Low utilisation
+21853,S1,Severe delinquency
+21856,S3,"High utilisation, weak payment (no negative-bill months)"
+21870,S6,Other behavioural profiles
+21873,S6,Other behavioural profiles
+21880,S1,Severe delinquency
+21881,S1,Severe delinquency
+21895,S1,Severe delinquency
+21896,S1,Severe delinquency
+21902,S5,Low utilisation
+21909,S5,Low utilisation
+21911,S5,Low utilisation
+21912,S1,Severe delinquency
+21920,S3,"High utilisation, weak payment (no negative-bill months)"
+21922,S5,Low utilisation
+21925,S6,Other behavioural profiles
+21950,S5,Low utilisation
+21954,S6,Other behavioural profiles
+21956,S5,Low utilisation
+21957,S4,Lower credit-limit segment
+21966,S3,"High utilisation, weak payment (no negative-bill months)"
+21975,S1,Severe delinquency
+21982,S1,Severe delinquency
+21984,S1,Severe delinquency
+21990,S5,Low utilisation
+21991,S3,"High utilisation, weak payment (no negative-bill months)"
+22002,S5,Low utilisation
+22010,S5,Low utilisation
+22013,S1,Severe delinquency
+22050,S6,Other behavioural profiles
+22052,S2,Moderate delinquency
+22063,S6,Other behavioural profiles
+22072,S3,"High utilisation, weak payment (no negative-bill months)"
+22079,S1,Severe delinquency
+22081,S1,Severe delinquency
+22083,S1,Severe delinquency
+22093,S6,Other behavioural profiles
+22100,S5,Low utilisation
+22106,S5,Low utilisation
+22110,S5,Low utilisation
+22111,S5,Low utilisation
+22112,S1,Severe delinquency
+22120,S1,Severe delinquency
+22129,S1,Severe delinquency
+22132,S1,Severe delinquency
+22136,S4,Lower credit-limit segment
+22139,S3,"High utilisation, weak payment (no negative-bill months)"
+22143,S1,Severe delinquency
+22158,S2,Moderate delinquency
+22164,S1,Severe delinquency
+22170,S1,Severe delinquency
+22175,S3,"High utilisation, weak payment (no negative-bill months)"
+22181,S5,Low utilisation
+22188,S5,Low utilisation
+22191,S3,"High utilisation, weak payment (no negative-bill months)"
+22192,S5,Low utilisation
+22201,S4,Lower credit-limit segment
+22203,S1,Severe delinquency
+22206,S6,Other behavioural profiles
+22211,S3,"High utilisation, weak payment (no negative-bill months)"
+22222,S5,Low utilisation
+22238,S6,Other behavioural profiles
+22239,S5,Low utilisation
+22241,S4,Lower credit-limit segment
+22242,S5,Low utilisation
+22243,S5,Low utilisation
+22248,S1,Severe delinquency
+22254,S5,Low utilisation
+22262,S2,Moderate delinquency
+22277,S5,Low utilisation
+22288,S1,Severe delinquency
+22293,S3,"High utilisation, weak payment (no negative-bill months)"
+22297,S6,Other behavioural profiles
+22298,S5,Low utilisation
+22299,S6,Other behavioural profiles
+22302,S5,Low utilisation
+22309,S3,"High utilisation, weak payment (no negative-bill months)"
+22316,S1,Severe delinquency
+22328,S2,Moderate delinquency
+22333,S5,Low utilisation
+22334,S5,Low utilisation
+22338,S5,Low utilisation
+22341,S5,Low utilisation
+22357,S5,Low utilisation
+22360,S5,Low utilisation
+22373,S6,Other behavioural profiles
+22385,S6,Other behavioural profiles
+22389,S5,Low utilisation
+22392,S1,Severe delinquency
+22396,S5,Low utilisation
+22397,S6,Other behavioural profiles
+22406,S6,Other behavioural profiles
+22412,S3,"High utilisation, weak payment (no negative-bill months)"
+22413,S4,Lower credit-limit segment
+22422,S1,Severe delinquency
+22424,S6,Other behavioural profiles
+22426,S5,Low utilisation
+22444,S1,Severe delinquency
+22445,S5,Low utilisation
+22447,S5,Low utilisation
+22448,S4,Lower credit-limit segment
+22453,S4,Lower credit-limit segment
+22459,S3,"High utilisation, weak payment (no negative-bill months)"
+22463,S1,Severe delinquency
+22464,S6,Other behavioural profiles
+22475,S1,Severe delinquency
+22479,S1,Severe delinquency
+22485,S5,Low utilisation
+22486,S4,Lower credit-limit segment
+22492,S4,Lower credit-limit segment
+22498,S6,Other behavioural profiles
+22501,S5,Low utilisation
+22531,S6,Other behavioural profiles
+22550,S1,Severe delinquency
+22554,S2,Moderate delinquency
+22560,S5,Low utilisation
+22562,S5,Low utilisation
+22567,S1,Severe delinquency
+22570,S6,Other behavioural profiles
+22580,S5,Low utilisation
+22581,S1,Severe delinquency
+22586,S1,Severe delinquency
+22588,S6,Other behavioural profiles
+22589,S3,"High utilisation, weak payment (no negative-bill months)"
+22591,S5,Low utilisation
+22596,S1,Severe delinquency
+22612,S5,Low utilisation
+22614,S5,Low utilisation
+22617,S5,Low utilisation
+22622,S3,"High utilisation, weak payment (no negative-bill months)"
+22623,S1,Severe delinquency
+22625,S6,Other behavioural profiles
+22632,S5,Low utilisation
+22648,S1,Severe delinquency
+22653,S5,Low utilisation
+22655,S5,Low utilisation
+22659,S5,Low utilisation
+22675,S6,Other behavioural profiles
+22676,S5,Low utilisation
+22698,S6,Other behavioural profiles
+22699,S5,Low utilisation
+22700,S1,Severe delinquency
+22704,S1,Severe delinquency
+22710,S5,Low utilisation
+22722,S3,"High utilisation, weak payment (no negative-bill months)"
+22754,S1,Severe delinquency
+22758,S5,Low utilisation
+22765,S3,"High utilisation, weak payment (no negative-bill months)"
+22773,S2,Moderate delinquency
+22793,S3,"High utilisation, weak payment (no negative-bill months)"
+22794,S6,Other behavioural profiles
+22797,S3,"High utilisation, weak payment (no negative-bill months)"
+22800,S6,Other behavioural profiles
+22802,S5,Low utilisation
+22803,S5,Low utilisation
+22810,S6,Other behavioural profiles
+22812,S1,Severe delinquency
+22816,S1,Severe delinquency
+22820,S5,Low utilisation
+22822,S6,Other behavioural profiles
+22829,S4,Lower credit-limit segment
+22833,S1,Severe delinquency
+22842,S5,Low utilisation
+22844,S3,"High utilisation, weak payment (no negative-bill months)"
+22851,S6,Other behavioural profiles
+22855,S5,Low utilisation
+22858,S6,Other behavioural profiles
+22860,S5,Low utilisation
+22877,S4,Lower credit-limit segment
+22878,S3,"High utilisation, weak payment (no negative-bill months)"
+22887,S2,Moderate delinquency
+22890,S5,Low utilisation
+22892,S6,Other behavioural profiles
+22907,S5,Low utilisation
+22934,S3,"High utilisation, weak payment (no negative-bill months)"
+22935,S5,Low utilisation
+22970,S2,Moderate delinquency
+22971,S6,Other behavioural profiles
+22973,S1,Severe delinquency
+22976,S1,Severe delinquency
+22990,S3,"High utilisation, weak payment (no negative-bill months)"
+22992,S3,"High utilisation, weak payment (no negative-bill months)"
+22998,S5,Low utilisation
+23002,S2,Moderate delinquency
+23005,S5,Low utilisation
+23014,S5,Low utilisation
+23022,S5,Low utilisation
+23025,S6,Other behavioural profiles
+23030,S5,Low utilisation
+23036,S5,Low utilisation
+23037,S5,Low utilisation
+23041,S6,Other behavioural profiles
+23042,S5,Low utilisation
+23043,S6,Other behavioural profiles
+23046,S2,Moderate delinquency
+23049,S1,Severe delinquency
+23051,S5,Low utilisation
+23054,S4,Lower credit-limit segment
+23055,S1,Severe delinquency
+23060,S1,Severe delinquency
+23062,S6,Other behavioural profiles
+23080,S5,Low utilisation
+23108,S6,Other behavioural profiles
+23114,S5,Low utilisation
+23115,S6,Other behavioural profiles
+23120,S5,Low utilisation
+23126,S5,Low utilisation
+23140,S5,Low utilisation
+23141,S5,Low utilisation
+23145,S5,Low utilisation
+23148,S5,Low utilisation
+23156,S1,Severe delinquency
+23162,S3,"High utilisation, weak payment (no negative-bill months)"
+23163,S6,Other behavioural profiles
+23164,S5,Low utilisation
+23167,S1,Severe delinquency
+23178,S3,"High utilisation, weak payment (no negative-bill months)"
+23180,S2,Moderate delinquency
+23181,S5,Low utilisation
+23190,S6,Other behavioural profiles
+23193,S5,Low utilisation
+23198,S3,"High utilisation, weak payment (no negative-bill months)"
+23215,S5,Low utilisation
+23220,S3,"High utilisation, weak payment (no negative-bill months)"
+23228,S4,Lower credit-limit segment
+23230,S6,Other behavioural profiles
+23238,S5,Low utilisation
+23243,S5,Low utilisation
+23250,S5,Low utilisation
+23267,S5,Low utilisation
+23273,S2,Moderate delinquency
+23278,S5,Low utilisation
+23293,S1,Severe delinquency
+23296,S5,Low utilisation
+23298,S6,Other behavioural profiles
+23308,S6,Other behavioural profiles
+23309,S5,Low utilisation
+23314,S5,Low utilisation
+23321,S5,Low utilisation
+23322,S5,Low utilisation
+23323,S1,Severe delinquency
+23324,S1,Severe delinquency
+23334,S6,Other behavioural profiles
+23343,S1,Severe delinquency
+23350,S1,Severe delinquency
+23352,S4,Lower credit-limit segment
+23354,S5,Low utilisation
+23356,S1,Severe delinquency
+23359,S6,Other behavioural profiles
+23369,S2,Moderate delinquency
+23378,S1,Severe delinquency
+23384,S5,Low utilisation
+23389,S5,Low utilisation
+23401,S5,Low utilisation
+23416,S1,Severe delinquency
+23424,S5,Low utilisation
+23427,S1,Severe delinquency
+23428,S1,Severe delinquency
+23429,S5,Low utilisation
+23432,S5,Low utilisation
+23457,S5,Low utilisation
+23461,S1,Severe delinquency
+23462,S5,Low utilisation
+23463,S5,Low utilisation
+23475,S6,Other behavioural profiles
+23489,S5,Low utilisation
+23493,S5,Low utilisation
+23495,S5,Low utilisation
+23508,S5,Low utilisation
+23517,S5,Low utilisation
+23533,S1,Severe delinquency
+23534,S5,Low utilisation
+23536,S5,Low utilisation
+23541,S1,Severe delinquency
+23543,S5,Low utilisation
+23546,S4,Lower credit-limit segment
+23560,S6,Other behavioural profiles
+23562,S5,Low utilisation
+23568,S2,Moderate delinquency
+23572,S5,Low utilisation
+23579,S3,"High utilisation, weak payment (no negative-bill months)"
+23590,S6,Other behavioural profiles
+23593,S1,Severe delinquency
+23594,S5,Low utilisation
+23604,S1,Severe delinquency
+23622,S5,Low utilisation
+23627,S6,Other behavioural profiles
+23637,S5,Low utilisation
+23644,S5,Low utilisation
+23645,S2,Moderate delinquency
+23657,S1,Severe delinquency
+23668,S5,Low utilisation
+23673,S1,Severe delinquency
+23676,S2,Moderate delinquency
+23680,S2,Moderate delinquency
+23696,S6,Other behavioural profiles
+23698,S3,"High utilisation, weak payment (no negative-bill months)"
+23708,S1,Severe delinquency
+23712,S3,"High utilisation, weak payment (no negative-bill months)"
+23716,S1,Severe delinquency
+23724,S4,Lower credit-limit segment
+23732,S4,Lower credit-limit segment
+23734,S3,"High utilisation, weak payment (no negative-bill months)"
+23744,S5,Low utilisation
+23747,S5,Low utilisation
+23752,S1,Severe delinquency
+23754,S5,Low utilisation
+23759,S6,Other behavioural profiles
+23761,S2,Moderate delinquency
+23782,S1,Severe delinquency
+23790,S2,Moderate delinquency
+23796,S3,"High utilisation, weak payment (no negative-bill months)"
+23797,S3,"High utilisation, weak payment (no negative-bill months)"
+23798,S1,Severe delinquency
+23799,S5,Low utilisation
+23817,S4,Lower credit-limit segment
+23839,S4,Lower credit-limit segment
+23840,S5,Low utilisation
+23846,S5,Low utilisation
+23859,S6,Other behavioural profiles
+23865,S1,Severe delinquency
+23866,S1,Severe delinquency
+23881,S5,Low utilisation
+23883,S5,Low utilisation
+23884,S1,Severe delinquency
+23886,S5,Low utilisation
+23889,S4,Lower credit-limit segment
+23892,S1,Severe delinquency
+23897,S6,Other behavioural profiles
+23898,S4,Lower credit-limit segment
+23901,S4,Lower credit-limit segment
+23927,S1,Severe delinquency
+23929,S3,"High utilisation, weak payment (no negative-bill months)"
+23936,S4,Lower credit-limit segment
+23946,S4,Lower credit-limit segment
+23951,S1,Severe delinquency
+23974,S4,Lower credit-limit segment
+23979,S1,Severe delinquency
+23990,S5,Low utilisation
+24005,S4,Lower credit-limit segment
+24011,S6,Other behavioural profiles
+24015,S4,Lower credit-limit segment
+24016,S5,Low utilisation
+24019,S5,Low utilisation
+24021,S1,Severe delinquency
+24024,S6,Other behavioural profiles
+24038,S6,Other behavioural profiles
+24044,S5,Low utilisation
+24082,S2,Moderate delinquency
+24083,S1,Severe delinquency
+24085,S5,Low utilisation
+24086,S6,Other behavioural profiles
+24096,S3,"High utilisation, weak payment (no negative-bill months)"
+24097,S4,Lower credit-limit segment
+24099,S6,Other behavioural profiles
+24106,S4,Lower credit-limit segment
+24108,S6,Other behavioural profiles
+24109,S1,Severe delinquency
+24111,S5,Low utilisation
+24116,S4,Lower credit-limit segment
+24124,S4,Lower credit-limit segment
+24129,S3,"High utilisation, weak payment (no negative-bill months)"
+24133,S1,Severe delinquency
+24138,S5,Low utilisation
+24166,S1,Severe delinquency
+24186,S2,Moderate delinquency
+24188,S6,Other behavioural profiles
+24192,S4,Lower credit-limit segment
+24194,S1,Severe delinquency
+24198,S1,Severe delinquency
+24204,S6,Other behavioural profiles
+24206,S1,Severe delinquency
+24215,S2,Moderate delinquency
+24218,S1,Severe delinquency
+24240,S1,Severe delinquency
+24255,S6,Other behavioural profiles
+24268,S1,Severe delinquency
+24274,S5,Low utilisation
+24279,S5,Low utilisation
+24281,S4,Lower credit-limit segment
+24299,S1,Severe delinquency
+24304,S1,Severe delinquency
+24332,S6,Other behavioural profiles
+24350,S4,Lower credit-limit segment
+24355,S1,Severe delinquency
+24356,S5,Low utilisation
+24373,S1,Severe delinquency
+24374,S4,Lower credit-limit segment
+24378,S6,Other behavioural profiles
+24385,S5,Low utilisation
+24392,S5,Low utilisation
+24393,S6,Other behavioural profiles
+24394,S5,Low utilisation
+24398,S1,Severe delinquency
+24403,S5,Low utilisation
+24411,S4,Lower credit-limit segment
+24413,S1,Severe delinquency
+24416,S4,Lower credit-limit segment
+24417,S6,Other behavioural profiles
+24422,S3,"High utilisation, weak payment (no negative-bill months)"
+24425,S2,Moderate delinquency
+24432,S6,Other behavioural profiles
+24437,S5,Low utilisation
+24446,S3,"High utilisation, weak payment (no negative-bill months)"
+24452,S4,Lower credit-limit segment
+24459,S1,Severe delinquency
+24484,S2,Moderate delinquency
+24487,S5,Low utilisation
+24503,S1,Severe delinquency
+24517,S5,Low utilisation
+24548,S5,Low utilisation
+24551,S1,Severe delinquency
+24562,S3,"High utilisation, weak payment (no negative-bill months)"
+24563,S6,Other behavioural profiles
+24568,S5,Low utilisation
+24570,S1,Severe delinquency
+24575,S6,Other behavioural profiles
+24584,S3,"High utilisation, weak payment (no negative-bill months)"
+24589,S3,"High utilisation, weak payment (no negative-bill months)"
+24593,S5,Low utilisation
+24594,S5,Low utilisation
+24596,S5,Low utilisation
+24619,S4,Lower credit-limit segment
+24623,S6,Other behavioural profiles
+24624,S5,Low utilisation
+24626,S5,Low utilisation
+24635,S1,Severe delinquency
+24655,S5,Low utilisation
+24660,S6,Other behavioural profiles
+24670,S2,Moderate delinquency
+24675,S1,Severe delinquency
+24683,S5,Low utilisation
+24690,S5,Low utilisation
+24691,S3,"High utilisation, weak payment (no negative-bill months)"
+24694,S5,Low utilisation
+24695,S6,Other behavioural profiles
+24711,S3,"High utilisation, weak payment (no negative-bill months)"
+24720,S6,Other behavioural profiles
+24737,S5,Low utilisation
+24742,S4,Lower credit-limit segment
+24745,S6,Other behavioural profiles
+24748,S2,Moderate delinquency
+24750,S1,Severe delinquency
+24799,S1,Severe delinquency
+24804,S1,Severe delinquency
+24809,S1,Severe delinquency
+24812,S3,"High utilisation, weak payment (no negative-bill months)"
+24815,S3,"High utilisation, weak payment (no negative-bill months)"
+24850,S5,Low utilisation
+24851,S3,"High utilisation, weak payment (no negative-bill months)"
+24854,S5,Low utilisation
+24855,S3,"High utilisation, weak payment (no negative-bill months)"
+24869,S5,Low utilisation
+24882,S6,Other behavioural profiles
+24891,S1,Severe delinquency
+24896,S5,Low utilisation
+24898,S6,Other behavioural profiles
+24914,S1,Severe delinquency
+24926,S4,Lower credit-limit segment
+24935,S5,Low utilisation
+24941,S1,Severe delinquency
+24942,S5,Low utilisation
+24944,S6,Other behavioural profiles
+24953,S4,Lower credit-limit segment
+24967,S1,Severe delinquency
+24984,S2,Moderate delinquency
+24987,S4,Lower credit-limit segment
+24988,S5,Low utilisation
+24993,S2,Moderate delinquency
+24998,S6,Other behavioural profiles
+25000,S4,Lower credit-limit segment
+25001,S5,Low utilisation
+25025,S1,Severe delinquency
+25028,S1,Severe delinquency
+25032,S6,Other behavioural profiles
+25033,S1,Severe delinquency
+25035,S1,Severe delinquency
+25040,S3,"High utilisation, weak payment (no negative-bill months)"
+25061,S4,Lower credit-limit segment
+25072,S1,Severe delinquency
+25082,S5,Low utilisation
+25085,S1,Severe delinquency
+25086,S4,Lower credit-limit segment
+25089,S5,Low utilisation
+25101,S5,Low utilisation
+25105,S6,Other behavioural profiles
+25109,S6,Other behavioural profiles
+25111,S4,Lower credit-limit segment
+25128,S4,Lower credit-limit segment
+25133,S6,Other behavioural profiles
+25145,S5,Low utilisation
+25148,S6,Other behavioural profiles
+25151,S6,Other behavioural profiles
+25152,S5,Low utilisation
+25154,S1,Severe delinquency
+25166,S6,Other behavioural profiles
+25167,S2,Moderate delinquency
+25172,S4,Lower credit-limit segment
+25176,S1,Severe delinquency
+25197,S1,Severe delinquency
+25204,S4,Lower credit-limit segment
+25207,S5,Low utilisation
+25210,S3,"High utilisation, weak payment (no negative-bill months)"
+25219,S4,Lower credit-limit segment
+25221,S1,Severe delinquency
+25226,S1,Severe delinquency
+25229,S3,"High utilisation, weak payment (no negative-bill months)"
+25231,S4,Lower credit-limit segment
+25232,S5,Low utilisation
+25239,S5,Low utilisation
+25240,S3,"High utilisation, weak payment (no negative-bill months)"
+25243,S4,Lower credit-limit segment
+25249,S1,Severe delinquency
+25265,S3,"High utilisation, weak payment (no negative-bill months)"
+25270,S3,"High utilisation, weak payment (no negative-bill months)"
+25276,S3,"High utilisation, weak payment (no negative-bill months)"
+25285,S3,"High utilisation, weak payment (no negative-bill months)"
+25303,S1,Severe delinquency
+25309,S5,Low utilisation
+25310,S1,Severe delinquency
+25315,S3,"High utilisation, weak payment (no negative-bill months)"
+25326,S3,"High utilisation, weak payment (no negative-bill months)"
+25330,S1,Severe delinquency
+25333,S5,Low utilisation
+25337,S3,"High utilisation, weak payment (no negative-bill months)"
+25340,S1,Severe delinquency
+25341,S5,Low utilisation
+25342,S4,Lower credit-limit segment
+25362,S5,Low utilisation
+25364,S1,Severe delinquency
+25378,S1,Severe delinquency
+25381,S6,Other behavioural profiles
+25382,S1,Severe delinquency
+25383,S5,Low utilisation
+25386,S5,Low utilisation
+25387,S4,Lower credit-limit segment
+25391,S1,Severe delinquency
+25401,S1,Severe delinquency
+25402,S6,Other behavioural profiles
+25410,S6,Other behavioural profiles
+25419,S3,"High utilisation, weak payment (no negative-bill months)"
+25427,S1,Severe delinquency
+25429,S1,Severe delinquency
+25441,S1,Severe delinquency
+25442,S5,Low utilisation
+25445,S5,Low utilisation
+25451,S4,Lower credit-limit segment
+25452,S5,Low utilisation
+25453,S3,"High utilisation, weak payment (no negative-bill months)"
+25454,S1,Severe delinquency
+25457,S3,"High utilisation, weak payment (no negative-bill months)"
+25459,S6,Other behavioural profiles
+25463,S4,Lower credit-limit segment
+25465,S6,Other behavioural profiles
+25466,S1,Severe delinquency
+25469,S5,Low utilisation
+25482,S5,Low utilisation
+25486,S5,Low utilisation
+25489,S6,Other behavioural profiles
+25495,S3,"High utilisation, weak payment (no negative-bill months)"
+25498,S5,Low utilisation
+25506,S5,Low utilisation
+25524,S3,"High utilisation, weak payment (no negative-bill months)"
+25532,S5,Low utilisation
+25534,S3,"High utilisation, weak payment (no negative-bill months)"
+25541,S1,Severe delinquency
+25544,S2,Moderate delinquency
+25552,S3,"High utilisation, weak payment (no negative-bill months)"
+25559,S6,Other behavioural profiles
+25561,S6,Other behavioural profiles
+25572,S5,Low utilisation
+25573,S6,Other behavioural profiles
+25578,S6,Other behavioural profiles
+25580,S5,Low utilisation
+25581,S1,Severe delinquency
+25582,S1,Severe delinquency
+25592,S5,Low utilisation
+25602,S6,Other behavioural profiles
+25618,S5,Low utilisation
+25621,S3,"High utilisation, weak payment (no negative-bill months)"
+25635,S4,Lower credit-limit segment
+25641,S5,Low utilisation
+25643,S4,Lower credit-limit segment
+25645,S5,Low utilisation
+25646,S1,Severe delinquency
+25682,S1,Severe delinquency
+25691,S4,Lower credit-limit segment
+25717,S2,Moderate delinquency
+25767,S6,Other behavioural profiles
+25772,S5,Low utilisation
+25776,S6,Other behavioural profiles
+25777,S6,Other behavioural profiles
+25780,S6,Other behavioural profiles
+25786,S5,Low utilisation
+25791,S4,Lower credit-limit segment
+25794,S6,Other behavioural profiles
+25798,S1,Severe delinquency
+25806,S5,Low utilisation
+25808,S5,Low utilisation
+25817,S5,Low utilisation
+25820,S5,Low utilisation
+25827,S5,Low utilisation
+25852,S1,Severe delinquency
+25858,S5,Low utilisation
+25860,S4,Lower credit-limit segment
+25865,S3,"High utilisation, weak payment (no negative-bill months)"
+25868,S4,Lower credit-limit segment
+25874,S2,Moderate delinquency
+25876,S6,Other behavioural profiles
+25898,S1,Severe delinquency
+25899,S3,"High utilisation, weak payment (no negative-bill months)"
+25907,S6,Other behavioural profiles
+25908,S5,Low utilisation
+25913,S1,Severe delinquency
+25920,S5,Low utilisation
+25925,S5,Low utilisation
+25936,S5,Low utilisation
+25938,S3,"High utilisation, weak payment (no negative-bill months)"
+25943,S1,Severe delinquency
+25956,S1,Severe delinquency
+25970,S5,Low utilisation
+25975,S1,Severe delinquency
+25985,S1,Severe delinquency
+25997,S5,Low utilisation
+26000,S4,Lower credit-limit segment
+26002,S1,Severe delinquency
+26008,S1,Severe delinquency
+26015,S3,"High utilisation, weak payment (no negative-bill months)"
+26017,S5,Low utilisation
+26033,S2,Moderate delinquency
+26036,S3,"High utilisation, weak payment (no negative-bill months)"
+26041,S3,"High utilisation, weak payment (no negative-bill months)"
+26052,S6,Other behavioural profiles
+26069,S5,Low utilisation
+26081,S5,Low utilisation
+26091,S5,Low utilisation
+26103,S5,Low utilisation
+26113,S2,Moderate delinquency
+26120,S6,Other behavioural profiles
+26121,S4,Lower credit-limit segment
+26122,S1,Severe delinquency
+26126,S4,Lower credit-limit segment
+26135,S5,Low utilisation
+26137,S5,Low utilisation
+26138,S6,Other behavioural profiles
+26143,S6,Other behavioural profiles
+26144,S2,Moderate delinquency
+26150,S1,Severe delinquency
+26151,S1,Severe delinquency
+26154,S5,Low utilisation
+26162,S6,Other behavioural profiles
+26167,S5,Low utilisation
+26168,S1,Severe delinquency
+26187,S5,Low utilisation
+26193,S5,Low utilisation
+26199,S1,Severe delinquency
+26208,S5,Low utilisation
+26211,S6,Other behavioural profiles
+26226,S6,Other behavioural profiles
+26242,S5,Low utilisation
+26257,S5,Low utilisation
+26276,S5,Low utilisation
+26280,S2,Moderate delinquency
+26283,S5,Low utilisation
+26289,S1,Severe delinquency
+26292,S6,Other behavioural profiles
+26295,S1,Severe delinquency
+26301,S1,Severe delinquency
+26312,S5,Low utilisation
+26317,S6,Other behavioural profiles
+26340,S6,Other behavioural profiles
+26343,S6,Other behavioural profiles
+26350,S5,Low utilisation
+26362,S5,Low utilisation
+26367,S3,"High utilisation, weak payment (no negative-bill months)"
+26373,S1,Severe delinquency
+26376,S2,Moderate delinquency
+26398,S6,Other behavioural profiles
+26421,S5,Low utilisation
+26431,S5,Low utilisation
+26434,S5,Low utilisation
+26442,S2,Moderate delinquency
+26446,S2,Moderate delinquency
+26464,S1,Severe delinquency
+26465,S4,Lower credit-limit segment
+26469,S4,Lower credit-limit segment
+26471,S5,Low utilisation
+26493,S5,Low utilisation
+26497,S5,Low utilisation
+26506,S3,"High utilisation, weak payment (no negative-bill months)"
+26511,S1,Severe delinquency
+26517,S2,Moderate delinquency
+26518,S5,Low utilisation
+26523,S6,Other behavioural profiles
+26525,S1,Severe delinquency
+26530,S3,"High utilisation, weak payment (no negative-bill months)"
+26534,S2,Moderate delinquency
+26538,S5,Low utilisation
+26539,S4,Lower credit-limit segment
+26540,S2,Moderate delinquency
+26543,S5,Low utilisation
+26545,S6,Other behavioural profiles
+26553,S6,Other behavioural profiles
+26556,S4,Lower credit-limit segment
+26563,S6,Other behavioural profiles
+26566,S6,Other behavioural profiles
+26579,S2,Moderate delinquency
+26584,S5,Low utilisation
+26591,S3,"High utilisation, weak payment (no negative-bill months)"
+26603,S1,Severe delinquency
+26607,S4,Lower credit-limit segment
+26623,S4,Lower credit-limit segment
+26629,S3,"High utilisation, weak payment (no negative-bill months)"
+26636,S1,Severe delinquency
+26639,S4,Lower credit-limit segment
+26648,S1,Severe delinquency
+26651,S1,Severe delinquency
+26653,S4,Lower credit-limit segment
+26654,S1,Severe delinquency
+26657,S4,Lower credit-limit segment
+26660,S1,Severe delinquency
+26661,S6,Other behavioural profiles
+26667,S4,Lower credit-limit segment
+26669,S4,Lower credit-limit segment
+26693,S5,Low utilisation
+26695,S1,Severe delinquency
+26699,S3,"High utilisation, weak payment (no negative-bill months)"
+26703,S1,Severe delinquency
+26705,S5,Low utilisation
+26714,S5,Low utilisation
+26719,S4,Lower credit-limit segment
+26722,S6,Other behavioural profiles
+26725,S5,Low utilisation
+26731,S4,Lower credit-limit segment
+26735,S4,Lower credit-limit segment
+26737,S1,Severe delinquency
+26741,S1,Severe delinquency
+26749,S5,Low utilisation
+26750,S1,Severe delinquency
+26752,S6,Other behavioural profiles
+26758,S1,Severe delinquency
+26762,S1,Severe delinquency
+26763,S2,Moderate delinquency
+26764,S6,Other behavioural profiles
+26776,S4,Lower credit-limit segment
+26777,S1,Severe delinquency
+26796,S6,Other behavioural profiles
+26805,S5,Low utilisation
+26808,S5,Low utilisation
+26815,S2,Moderate delinquency
+26819,S2,Moderate delinquency
+26843,S5,Low utilisation
+26859,S1,Severe delinquency
+26861,S5,Low utilisation
+26867,S5,Low utilisation
+26880,S1,Severe delinquency
+26889,S6,Other behavioural profiles
+26893,S1,Severe delinquency
+26898,S2,Moderate delinquency
+26905,S6,Other behavioural profiles
+26907,S6,Other behavioural profiles
+26925,S6,Other behavioural profiles
+26929,S1,Severe delinquency
+26962,S5,Low utilisation
+26969,S5,Low utilisation
+26974,S5,Low utilisation
+26981,S5,Low utilisation
+27008,S5,Low utilisation
+27009,S1,Severe delinquency
+27015,S3,"High utilisation, weak payment (no negative-bill months)"
+27022,S1,Severe delinquency
+27025,S1,Severe delinquency
+27026,S5,Low utilisation
+27032,S1,Severe delinquency
+27042,S5,Low utilisation
+27046,S5,Low utilisation
+27068,S1,Severe delinquency
+27090,S6,Other behavioural profiles
+27094,S6,Other behavioural profiles
+27100,S6,Other behavioural profiles
+27108,S6,Other behavioural profiles
+27111,S1,Severe delinquency
+27119,S5,Low utilisation
+27127,S5,Low utilisation
+27135,S5,Low utilisation
+27140,S1,Severe delinquency
+27141,S3,"High utilisation, weak payment (no negative-bill months)"
+27151,S1,Severe delinquency
+27159,S4,Lower credit-limit segment
+27161,S1,Severe delinquency
+27176,S6,Other behavioural profiles
+27183,S6,Other behavioural profiles
+27184,S6,Other behavioural profiles
+27185,S1,Severe delinquency
+27192,S5,Low utilisation
+27193,S1,Severe delinquency
+27211,S5,Low utilisation
+27212,S1,Severe delinquency
+27214,S1,Severe delinquency
+27228,S5,Low utilisation
+27244,S5,Low utilisation
+27247,S1,Severe delinquency
+27257,S5,Low utilisation
+27293,S5,Low utilisation
+27294,S4,Lower credit-limit segment
+27297,S4,Lower credit-limit segment
+27306,S6,Other behavioural profiles
+27308,S4,Lower credit-limit segment
+27309,S1,Severe delinquency
+27315,S3,"High utilisation, weak payment (no negative-bill months)"
+27318,S6,Other behavioural profiles
+27321,S1,Severe delinquency
+27328,S4,Lower credit-limit segment
+27336,S5,Low utilisation
+27346,S5,Low utilisation
+27348,S1,Severe delinquency
+27356,S5,Low utilisation
+27364,S5,Low utilisation
+27376,S5,Low utilisation
+27377,S5,Low utilisation
+27382,S5,Low utilisation
+27383,S5,Low utilisation
+27403,S3,"High utilisation, weak payment (no negative-bill months)"
+27411,S6,Other behavioural profiles
+27418,S5,Low utilisation
+27424,S4,Lower credit-limit segment
+27428,S1,Severe delinquency
+27436,S6,Other behavioural profiles
+27442,S1,Severe delinquency
+27447,S4,Lower credit-limit segment
+27464,S1,Severe delinquency
+27468,S1,Severe delinquency
+27478,S1,Severe delinquency
+27480,S5,Low utilisation
+27495,S1,Severe delinquency
+27498,S1,Severe delinquency
+27507,S3,"High utilisation, weak payment (no negative-bill months)"
+27508,S3,"High utilisation, weak payment (no negative-bill months)"
+27515,S5,Low utilisation
+27516,S5,Low utilisation
+27517,S3,"High utilisation, weak payment (no negative-bill months)"
+27519,S3,"High utilisation, weak payment (no negative-bill months)"
+27525,S5,Low utilisation
+27532,S5,Low utilisation
+27534,S1,Severe delinquency
+27542,S6,Other behavioural profiles
+27557,S1,Severe delinquency
+27558,S6,Other behavioural profiles
+27564,S3,"High utilisation, weak payment (no negative-bill months)"
+27565,S4,Lower credit-limit segment
+27569,S1,Severe delinquency
+27570,S3,"High utilisation, weak payment (no negative-bill months)"
+27572,S4,Lower credit-limit segment
+27580,S1,Severe delinquency
+27583,S1,Severe delinquency
+27586,S1,Severe delinquency
+27592,S1,Severe delinquency
+27599,S5,Low utilisation
+27615,S6,Other behavioural profiles
+27635,S5,Low utilisation
+27650,S4,Lower credit-limit segment
+27651,S1,Severe delinquency
+27661,S1,Severe delinquency
+27665,S1,Severe delinquency
+27668,S4,Lower credit-limit segment
+27675,S4,Lower credit-limit segment
+27678,S4,Lower credit-limit segment
+27680,S4,Lower credit-limit segment
+27682,S1,Severe delinquency
+27683,S1,Severe delinquency
+27712,S1,Severe delinquency
+27719,S1,Severe delinquency
+27720,S4,Lower credit-limit segment
+27728,S1,Severe delinquency
+27731,S1,Severe delinquency
+27738,S4,Lower credit-limit segment
+27749,S1,Severe delinquency
+27756,S4,Lower credit-limit segment
+27759,S1,Severe delinquency
+27762,S4,Lower credit-limit segment
+27764,S4,Lower credit-limit segment
+27768,S1,Severe delinquency
+27769,S4,Lower credit-limit segment
+27778,S3,"High utilisation, weak payment (no negative-bill months)"
+27779,S1,Severe delinquency
+27781,S3,"High utilisation, weak payment (no negative-bill months)"
+27789,S5,Low utilisation
+27795,S6,Other behavioural profiles
+27799,S6,Other behavioural profiles
+27800,S1,Severe delinquency
+27804,S5,Low utilisation
+27808,S6,Other behavioural profiles
+27814,S2,Moderate delinquency
+27820,S4,Lower credit-limit segment
+27822,S5,Low utilisation
+27833,S6,Other behavioural profiles
+27837,S3,"High utilisation, weak payment (no negative-bill months)"
+27839,S1,Severe delinquency
+27853,S1,Severe delinquency
+27864,S1,Severe delinquency
+27865,S5,Low utilisation
+27867,S6,Other behavioural profiles
+27872,S5,Low utilisation
+27876,S1,Severe delinquency
+27884,S1,Severe delinquency
+27894,S3,"High utilisation, weak payment (no negative-bill months)"
+27903,S6,Other behavioural profiles
+27905,S1,Severe delinquency
+27908,S6,Other behavioural profiles
+27909,S5,Low utilisation
+27911,S1,Severe delinquency
+27922,S3,"High utilisation, weak payment (no negative-bill months)"
+27923,S1,Severe delinquency
+27928,S5,Low utilisation
+27933,S1,Severe delinquency
+27934,S3,"High utilisation, weak payment (no negative-bill months)"
+27944,S5,Low utilisation
+27948,S1,Severe delinquency
+27956,S1,Severe delinquency
+27972,S1,Severe delinquency
+27995,S6,Other behavioural profiles
+27996,S5,Low utilisation
+28013,S5,Low utilisation
+28017,S5,Low utilisation
+28018,S5,Low utilisation
+28034,S1,Severe delinquency
+28057,S1,Severe delinquency
+28060,S1,Severe delinquency
+28062,S1,Severe delinquency
+28068,S5,Low utilisation
+28076,S5,Low utilisation
+28083,S6,Other behavioural profiles
+28092,S4,Lower credit-limit segment
+28115,S6,Other behavioural profiles
+28118,S6,Other behavioural profiles
+28143,S3,"High utilisation, weak payment (no negative-bill months)"
+28154,S6,Other behavioural profiles
+28158,S6,Other behavioural profiles
+28164,S1,Severe delinquency
+28175,S5,Low utilisation
+28177,S1,Severe delinquency
+28180,S3,"High utilisation, weak payment (no negative-bill months)"
+28182,S2,Moderate delinquency
+28185,S3,"High utilisation, weak payment (no negative-bill months)"
+28189,S6,Other behavioural profiles
+28195,S5,Low utilisation
+28198,S5,Low utilisation
+28205,S5,Low utilisation
+28211,S5,Low utilisation
+28213,S6,Other behavioural profiles
+28217,S6,Other behavioural profiles
+28218,S3,"High utilisation, weak payment (no negative-bill months)"
+28219,S4,Lower credit-limit segment
+28225,S5,Low utilisation
+28242,S1,Severe delinquency
+28251,S2,Moderate delinquency
+28260,S1,Severe delinquency
+28270,S1,Severe delinquency
+28271,S5,Low utilisation
+28272,S6,Other behavioural profiles
+28301,S4,Lower credit-limit segment
+28303,S6,Other behavioural profiles
+28311,S5,Low utilisation
+28312,S1,Severe delinquency
+28322,S5,Low utilisation
+28327,S5,Low utilisation
+28344,S2,Moderate delinquency
+28345,S1,Severe delinquency
+28352,S1,Severe delinquency
+28359,S5,Low utilisation
+28369,S5,Low utilisation
+28370,S6,Other behavioural profiles
+28376,S6,Other behavioural profiles
+28392,S1,Severe delinquency
+28395,S5,Low utilisation
+28400,S5,Low utilisation
+28403,S1,Severe delinquency
+28405,S4,Lower credit-limit segment
+28415,S5,Low utilisation
+28416,S6,Other behavioural profiles
+28434,S1,Severe delinquency
+28441,S6,Other behavioural profiles
+28453,S1,Severe delinquency
+28468,S5,Low utilisation
+28471,S5,Low utilisation
+28474,S2,Moderate delinquency
+28482,S1,Severe delinquency
+28487,S1,Severe delinquency
+28489,S1,Severe delinquency
+28514,S5,Low utilisation
+28516,S5,Low utilisation
+28522,S1,Severe delinquency
+28532,S1,Severe delinquency
+28541,S2,Moderate delinquency
+28544,S3,"High utilisation, weak payment (no negative-bill months)"
+28551,S4,Lower credit-limit segment
+28560,S5,Low utilisation
+28568,S4,Lower credit-limit segment
+28569,S5,Low utilisation
+28575,S2,Moderate delinquency
+28584,S4,Lower credit-limit segment
+28585,S5,Low utilisation
+28597,S5,Low utilisation
+28598,S1,Severe delinquency
+28608,S5,Low utilisation
+28612,S1,Severe delinquency
+28614,S2,Moderate delinquency
+28623,S5,Low utilisation
+28633,S6,Other behavioural profiles
+28634,S1,Severe delinquency
+28635,S5,Low utilisation
+28644,S2,Moderate delinquency
+28645,S1,Severe delinquency
+28646,S6,Other behavioural profiles
+28648,S5,Low utilisation
+28651,S4,Lower credit-limit segment
+28655,S1,Severe delinquency
+28660,S5,Low utilisation
+28661,S6,Other behavioural profiles
+28691,S6,Other behavioural profiles
+28698,S6,Other behavioural profiles
+28706,S5,Low utilisation
+28718,S5,Low utilisation
+28720,S6,Other behavioural profiles
+28723,S6,Other behavioural profiles
+28726,S5,Low utilisation
+28736,S5,Low utilisation
+28738,S5,Low utilisation
+28749,S1,Severe delinquency
+28753,S6,Other behavioural profiles
+28764,S5,Low utilisation
+28767,S1,Severe delinquency
+28771,S2,Moderate delinquency
+28777,S1,Severe delinquency
+28779,S5,Low utilisation
+28787,S5,Low utilisation
+28807,S5,Low utilisation
+28825,S5,Low utilisation
+28837,S6,Other behavioural profiles
+28845,S5,Low utilisation
+28849,S1,Severe delinquency
+28850,S5,Low utilisation
+28854,S5,Low utilisation
+28855,S6,Other behavioural profiles
+28858,S6,Other behavioural profiles
+28864,S5,Low utilisation
+28873,S5,Low utilisation
+28875,S2,Moderate delinquency
+28878,S6,Other behavioural profiles
+28889,S4,Lower credit-limit segment
+28891,S1,Severe delinquency
+28892,S5,Low utilisation
+28904,S6,Other behavioural profiles
+28909,S5,Low utilisation
+28913,S3,"High utilisation, weak payment (no negative-bill months)"
+28942,S5,Low utilisation
+28958,S4,Lower credit-limit segment
+28961,S3,"High utilisation, weak payment (no negative-bill months)"
+28972,S1,Severe delinquency
+28981,S5,Low utilisation
+28984,S5,Low utilisation
+28986,S2,Moderate delinquency
+28991,S5,Low utilisation
+28992,S3,"High utilisation, weak payment (no negative-bill months)"
+29012,S1,Severe delinquency
+29013,S3,"High utilisation, weak payment (no negative-bill months)"
+29024,S6,Other behavioural profiles
+29025,S5,Low utilisation
+29027,S5,Low utilisation
+29032,S4,Lower credit-limit segment
+29033,S4,Lower credit-limit segment
+29040,S5,Low utilisation
+29049,S5,Low utilisation
+29065,S1,Severe delinquency
+29068,S3,"High utilisation, weak payment (no negative-bill months)"
+29088,S1,Severe delinquency
+29091,S1,Severe delinquency
+29114,S3,"High utilisation, weak payment (no negative-bill months)"
+29123,S1,Severe delinquency
+29128,S1,Severe delinquency
+29129,S5,Low utilisation
+29133,S5,Low utilisation
+29135,S5,Low utilisation
+29137,S5,Low utilisation
+29138,S1,Severe delinquency
+29146,S6,Other behavioural profiles
+29147,S3,"High utilisation, weak payment (no negative-bill months)"
+29157,S6,Other behavioural profiles
+29159,S4,Lower credit-limit segment
+29160,S5,Low utilisation
+29161,S1,Severe delinquency
+29169,S3,"High utilisation, weak payment (no negative-bill months)"
+29180,S5,Low utilisation
+29182,S3,"High utilisation, weak payment (no negative-bill months)"
+29192,S5,Low utilisation
+29196,S1,Severe delinquency
+29207,S4,Lower credit-limit segment
+29211,S1,Severe delinquency
+29214,S1,Severe delinquency
+29216,S4,Lower credit-limit segment
+29219,S6,Other behavioural profiles
+29220,S4,Lower credit-limit segment
+29232,S2,Moderate delinquency
+29240,S4,Lower credit-limit segment
+29243,S4,Lower credit-limit segment
+29253,S6,Other behavioural profiles
+29254,S3,"High utilisation, weak payment (no negative-bill months)"
+29276,S1,Severe delinquency
+29278,S6,Other behavioural profiles
+29288,S1,Severe delinquency
+29299,S1,Severe delinquency
+29301,S1,Severe delinquency
+29305,S5,Low utilisation
+29313,S1,Severe delinquency
+29317,S2,Moderate delinquency
+29321,S6,Other behavioural profiles
+29322,S6,Other behavioural profiles
+29327,S4,Lower credit-limit segment
+29330,S5,Low utilisation
+29337,S4,Lower credit-limit segment
+29345,S6,Other behavioural profiles
+29358,S1,Severe delinquency
+29362,S1,Severe delinquency
+29365,S4,Lower credit-limit segment
+29376,S5,Low utilisation
+29378,S6,Other behavioural profiles
+29381,S1,Severe delinquency
+29388,S5,Low utilisation
+29426,S5,Low utilisation
+29427,S6,Other behavioural profiles
+29428,S1,Severe delinquency
+29437,S1,Severe delinquency
+29457,S1,Severe delinquency
+29459,S5,Low utilisation
+29461,S1,Severe delinquency
+29466,S5,Low utilisation
+29467,S1,Severe delinquency
+29469,S5,Low utilisation
+29484,S5,Low utilisation
+29488,S4,Lower credit-limit segment
+29504,S1,Severe delinquency
+29509,S5,Low utilisation
+29514,S1,Severe delinquency
+29524,S1,Severe delinquency
+29525,S1,Severe delinquency
+29529,S3,"High utilisation, weak payment (no negative-bill months)"
+29537,S5,Low utilisation
+29555,S3,"High utilisation, weak payment (no negative-bill months)"
+29568,S6,Other behavioural profiles
+29570,S1,Severe delinquency
+29590,S5,Low utilisation
+29593,S1,Severe delinquency
+29595,S5,Low utilisation
+29599,S3,"High utilisation, weak payment (no negative-bill months)"
+29605,S3,"High utilisation, weak payment (no negative-bill months)"
+29615,S1,Severe delinquency
+29616,S1,Severe delinquency
+29623,S1,Severe delinquency
+29638,S4,Lower credit-limit segment
+29640,S5,Low utilisation
+29642,S6,Other behavioural profiles
+29647,S6,Other behavioural profiles
+29649,S5,Low utilisation
+29652,S1,Severe delinquency
+29655,S4,Lower credit-limit segment
+29661,S4,Lower credit-limit segment
+29667,S5,Low utilisation
+29677,S4,Lower credit-limit segment
+29680,S3,"High utilisation, weak payment (no negative-bill months)"
+29732,S2,Moderate delinquency
+29740,S5,Low utilisation
+29751,S4,Lower credit-limit segment
+29779,S1,Severe delinquency
+29787,S5,Low utilisation
+29798,S6,Other behavioural profiles
+29805,S1,Severe delinquency
+29806,S3,"High utilisation, weak payment (no negative-bill months)"
+29808,S4,Lower credit-limit segment
+29832,S3,"High utilisation, weak payment (no negative-bill months)"
+29833,S4,Lower credit-limit segment
+29835,S4,Lower credit-limit segment
+29836,S5,Low utilisation
+29839,S6,Other behavioural profiles
+29846,S1,Severe delinquency
+29852,S2,Moderate delinquency
+29859,S1,Severe delinquency
+29871,S3,"High utilisation, weak payment (no negative-bill months)"
+29872,S3,"High utilisation, weak payment (no negative-bill months)"
+29888,S5,Low utilisation
+29898,S6,Other behavioural profiles
+29906,S1,Severe delinquency
+29908,S1,Severe delinquency
+29918,S1,Severe delinquency
+29919,S6,Other behavioural profiles
+29934,S1,Severe delinquency
+29941,S1,Severe delinquency
+29945,S1,Severe delinquency
+29949,S5,Low utilisation
+29954,S5,Low utilisation
+29962,S5,Low utilisation
+29967,S1,Severe delinquency
+29985,S4,Lower credit-limit segment
+29992,S1,Severe delinquency
+29996,S6,Other behavioural profiles
+29999,S2,Moderate delinquency
